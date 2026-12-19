@@ -1,0 +1,2343 @@
+{
+  "formatVersion": 1,
+  "exportedAt": "2026-12-19T12:00:00.000Z",
+  "appVersion": "grf-lessons-1.0",
+  "stage": {
+    "name": "GRF · Tema 2 · Gestión del riesgo de crédito",
+    "description": "Definizione e tipi di rischio di credito, fattori, rating e prima de riesgo, modelli (scoring, rating), Z-Score di Altman, pérdida esperada (EAD·PD·LGD), LTV, HHI e matrice di transizione. Con calcolatori e domande tipo esame.",
+    "language": "Italiano, con i termini tecnici in spagnolo usati all'esame",
+    "createdAt": 1797681600000,
+    "updatedAt": 1797681600000
+  },
+  "agents": [
+    {
+      "name": "Prof. Riesgos",
+      "role": "teacher",
+      "persona": "Docente di Gestión de Riesgos Financieros (Universidad de León). Spiega in italiano usando i termini spagnoli dell'esame, insiste su calcolo + interpretazione e sulle trappole tipiche.",
+      "avatar": "/avatars/teacher.png",
+      "color": "#1d4ed8",
+      "priority": 10
+    },
+    {
+      "name": "Compagno curioso",
+      "role": "student",
+      "persona": "Studente che prepara lo stesso esame e fa le domande che farebbe chi studia per la prima volta.",
+      "avatar": "/avatars/curious.png",
+      "color": "#0284c7",
+      "priority": 5
+    }
+  ],
+  "scenes": [
+    {
+      "type": "slide",
+      "title": "Gestión del riesgo de crédito",
+      "order": 0,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-4z",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-4q",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 562.5,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f2a4a"
+            },
+            {
+              "id": "s-4r",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 14,
+              "height": 562.5,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f766e"
+            },
+            {
+              "id": "t-4s",
+              "type": "text",
+              "left": 70,
+              "top": 60,
+              "width": 860,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:15px;letter-spacing:3px;color:#93c5fd;font-weight:bold\">GESTIÓN DE RIESGOS FINANCIEROS · TEMA 2</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-4t",
+              "type": "text",
+              "left": 70,
+              "top": 100,
+              "width": 860,
+              "height": 120,
+              "rotate": 0,
+              "content": "<p style=\"font-size:44px;font-weight:bold;line-height:1.15\">Gestión del riesgo de crédito</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-4u",
+              "type": "text",
+              "left": 70,
+              "top": 230,
+              "width": 860,
+              "height": 60,
+              "rotate": 0,
+              "content": "<p style=\"font-size:19px;color:#cbd5e1\">Il debitore pagherà? Come lo misuriamo (Z-Score, PD, LGD, rating) e come ci proteggiamo.</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "s-4v",
+              "type": "shape",
+              "left": 70,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Esercizio quasi certo</p><p style=\"font-size:14px;color:#e2e8f0\">Z-Score de Altman: calcolo di X1…X5 e interpretazione della zona</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-4w",
+              "type": "shape",
+              "left": 288.5,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Formula chiave</p><p style=\"font-size:14px;color:#e2e8f0\">Pérdida esperada = EAD × PD × LGD</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-4x",
+              "type": "shape",
+              "left": 507,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Test / V/F</p><p style=\"font-size:14px;color:#e2e8f0\">Garantías (relazione inversa) · morosidad · PE vs PI</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-4y",
+              "type": "shape",
+              "left": 725.5,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Domanda aperta</p><p style=\"font-size:14px;color:#e2e8f0\">Traccia 4: il modello Z-Score di Altman</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-50",
+          "type": "speech",
+          "text": "Benvenuto al Tema 2, il rischio di credito: il rischio più importante per le banche."
+        },
+        {
+          "id": "a-51",
+          "type": "spotlight",
+          "elementId": "s-4v",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-52",
+          "type": "speech",
+          "text": "Il professore ha detto che lo Z-Score di Altman è quasi certo: ti darà i dati di bilancio e i coefficienti, tu devi sapere cosa sono X1, X2, X3, X4 e X5 e, soprattutto, interpretare il risultato."
+        },
+        {
+          "id": "a-53",
+          "type": "spotlight",
+          "elementId": "s-4w",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-54",
+          "type": "speech",
+          "text": "La formula più importante del tema è la perdita attesa: EAD per PD per LGD."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Cos'è il riesgo de crédito",
+      "order": 1,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-5d",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-55",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f766e"
+            },
+            {
+              "id": "t-56",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#0f766e;font-weight:bold\">TEMA 2 · RIESGO DE CRÉDITO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-57",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Cos'è il riesgo de crédito</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-58",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 230,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdfa",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#5eead4"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#0f766e;margin-bottom:6px\">1 · Composición y evolución</p><p style=\"font-size:15px\">Concentración del crédito (ICI, HHI)</p><p style=\"font-size:15px\">Crecimiento de la cartera (crédito privado / PIB)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-59",
+              "type": "shape",
+              "left": 351.3333333333333,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 230,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#1d4ed8;margin-bottom:6px\">2 · Calidad del crédito</p><p style=\"font-size:15px\">Morosidad (riflette il rischio concesso <b>nel passato</b>)</p><p style=\"font-size:15px\">Características: LTV > 80%, credito in valuta = negativo</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-5a",
+              "type": "shape",
+              "left": 662.6666666666666,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 230,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdf4",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#86efac"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#15803d;margin-bottom:6px\">3 · Absorción de pérdidas</p><p style=\"font-size:15px\">Provisiones y cobertura</p><p style=\"font-size:15px\">Margen de las operaciones; capitale (APR = attivo × ponderazione)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-5b",
+              "type": "shape",
+              "left": 40,
+              "top": 356,
+              "width": 920,
+              "height": 156,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#b45309;margin-bottom:6px\">⭐ DA RICORDARE</p><p style=\"font-size:15px\">Banco de España: possibilità di subire perdite per l'<b>incumplimiento</b> del debitore dei suoi obblighi contrattuali. Perdita possibile = <b>principal + intereses</b>; inadempimento <b>temporal</b> (mora) o <b>definitivo</b>.</p><p style=\"font-size:15px\">Un <b>declassamento</b> del rating → prima de riesgo più alta → il nuovo debito costa di più (gli investitori chiedono compenso per una PD maggiore).</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-5c",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 2 · Riesgo de crédito</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-5e",
+          "type": "spotlight",
+          "elementId": "s-5b",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-5f",
+          "type": "speech",
+          "text": "Il rischio di credito è la possibilità di perdere perché il debitore non paga: capitale più interessi, in modo temporaneo o definitivo."
+        },
+        {
+          "id": "a-5g",
+          "type": "spotlight",
+          "elementId": "s-58",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-5h",
+          "type": "speech",
+          "text": "Per analizzarlo si guardano tre aspetti: composizione ed evoluzione del portafoglio, cioè concentrazione e crescita; qualità del credito, cioè morosità e caratteristiche; e capacità di assorbire perdite con accantonamenti, margini e capitale."
+        },
+        {
+          "id": "a-5i",
+          "type": "spotlight",
+          "elementId": "s-59",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-5j",
+          "type": "speech",
+          "text": "Attenzione a una frase da vero o falso: una morosità bassa non garantisce che il rischio attuale sia basso, perché riflette crediti concessi in passato."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Tipos de riesgo de crédito",
+      "order": 2,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-6a",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-5k",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f766e"
+            },
+            {
+              "id": "t-5l",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#0f766e;font-weight:bold\">TEMA 2 · RIESGO DE CRÉDITO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-5m",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Tipos de riesgo de crédito</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-5n",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 190,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f766e",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Tipo</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-5o",
+              "type": "shape",
+              "left": 230,
+              "top": 112,
+              "width": 430,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f766e",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Definizione</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-5p",
+              "type": "shape",
+              "left": 660,
+              "top": 112,
+              "width": 300,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f766e",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Esempio</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-5q",
+              "type": "shape",
+              "left": 40,
+              "top": 156,
+              "width": 190,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Contraparte</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-5r",
+              "type": "shape",
+              "left": 230,
+              "top": 156,
+              "width": 430,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Una parte non adempie i suoi obblighi (insolvenza, fallimento)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-5s",
+              "type": "shape",
+              "left": 660,
+              "top": 156,
+              "width": 300,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">swap in cui l'altra parte non consegna; carta rifiutata per fondi</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-5t",
+              "type": "shape",
+              "left": 40,
+              "top": 200,
+              "width": 190,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Liquidación</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-5u",
+              "type": "shape",
+              "left": 230,
+              "top": 200,
+              "width": 430,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Nella fase finale lo scambio non si completa per problemi tecnici o dei sistemi di pagamento</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-5v",
+              "type": "shape",
+              "left": 660,
+              "top": 200,
+              "width": 300,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">ordine eseguito ma non regolato</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-5w",
+              "type": "shape",
+              "left": 40,
+              "top": 244,
+              "width": 190,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Sustitución de activos</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-5x",
+              "type": "shape",
+              "left": 230,
+              "top": 244,
+              "width": 430,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Il bene in garanzia viene sostituito con uno di valore inferiore</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-5y",
+              "type": "shape",
+              "left": 660,
+              "top": 244,
+              "width": 300,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">macchinario sostituito con uno peggiore</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-5z",
+              "type": "shape",
+              "left": 40,
+              "top": 288,
+              "width": 190,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">País – transferencia</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-60",
+              "type": "shape",
+              "left": 230,
+              "top": 288,
+              "width": 430,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Il debitore non può pagare <b>nella divisa del contratto</b></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-61",
+              "type": "shape",
+              "left": 660,
+              "top": 288,
+              "width": 300,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">scarsità di dollari (Bolivia)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-62",
+              "type": "shape",
+              "left": 40,
+              "top": 332,
+              "width": 190,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">País – soberano</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-63",
+              "type": "shape",
+              "left": 230,
+              "top": 332,
+              "width": 430,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Inadempimento dei debiti di uno <b>Stato</b></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-64",
+              "type": "shape",
+              "left": 660,
+              "top": 332,
+              "width": 300,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">default del Venezuela</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-65",
+              "type": "shape",
+              "left": 40,
+              "top": 376,
+              "width": 190,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">País – macroeconómico</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-66",
+              "type": "shape",
+              "left": 230,
+              "top": 376,
+              "width": 430,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Difficoltà dei residenti a pagare all'estero dopo una forte correzione monetaria</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-67",
+              "type": "shape",
+              "left": 660,
+              "top": 376,
+              "width": 300,
+              "height": 44,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">svalutazione, rialzo dei tassi (India)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-68",
+              "type": "shape",
+              "left": 40,
+              "top": 434,
+              "width": 920,
+              "height": 78,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f5f3ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#c4b5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#6d28d9;margin-bottom:6px\">🎯 ALL'ESAME</p><p style=\"font-size:15px\">Test tipico: «el país del deudor no tiene divisas» → riesgo país <b>de transferencia</b>, non soberano (il debitore è privato, manca la valuta).</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-69",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 2 · Riesgo de crédito</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-6b",
+          "type": "spotlight",
+          "elementId": "s-67",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-6c",
+          "type": "speech",
+          "text": "Ecco i sottotipi del rischio di credito. Sono perfetti per il blocco relacionar e per il test."
+        },
+        {
+          "id": "a-6d",
+          "type": "spotlight",
+          "elementId": "s-68",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-6e",
+          "type": "speech",
+          "text": "Occhio a non confondere: se il debitore privato vuole pagare ma il suo paese non ha valuta estera, è rischio paese di trasferimento. Se è lo Stato a non pagare, è sovrano."
+        }
+      ]
+    },
+    {
+      "type": "interactive",
+      "title": "Gioco: che tipo di rischio di credito?",
+      "order": 3,
+      "content": {
+        "type": "interactive",
+        "html": "<!doctype html>\n<html lang=\"it\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Gioco: che tipo di rischio di credito?</title>\n<style>\n:root{--a:#0f766e;--ink:#1f2937;--mut:#64748b;--line:#e2e8f0}\n*{box-sizing:border-box}\nbody{margin:0;font-family:Inter,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#f1f5f9;padding:18px;line-height:1.45}\nh1{font-size:22px;margin:0 0 6px;color:#0f2a4a;border-left:6px solid var(--a);padding-left:10px}\nh2{font-size:17px;margin:4px 0 10px;color:#0f2a4a}\n.lead{color:#334155;margin:4px 0 14px}\n.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}\n.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}\n.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}\n.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}\nlabel{display:block;font-size:13px;color:#334155;margin:6px 0}\ninput,select,textarea{display:block;width:100%;margin-top:3px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;font-size:14px;background:#fff}\ntextarea{font-family:Menlo,Consolas,monospace;font-size:13px}\n.inline input,.inline select{display:inline-block;width:auto}\n.btn{background:var(--a);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer;font-size:14px;margin-top:8px}\n.btn.ghost{background:#fff;color:var(--a);border:1.5px solid var(--a)}\n.opt{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:8px;padding:9px;cursor:pointer;font:inherit;font-size:14px;text-align:center}\n.opt:hover{border-color:var(--a)}\n.opt.right{background:#dcfce7;border-color:#16a34a}.opt.wrong{background:#fee2e2;border-color:#dc2626}\n.pill{background:#e2e8f0;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}.pill.ok{background:#dcfce7;color:#166534}\n.res{padding:7px 10px;border-radius:8px;background:#f8fafc;margin:5px 0;font-size:14px;border:1px solid var(--line)}\n.good{background:#f0fdf4;border-color:#86efac;color:#14532d}.bad{background:#fef2f2;border-color:#fca5a5;color:#7f1d1d}\n.fb .good,.fb .bad{padding:10px;border-radius:8px;border:1px solid;margin-top:10px}\n.tip{background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:9px 11px;margin-top:10px;font-size:13.5px}\n.big{font-size:26px;font-weight:800}\ntable{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:5px 7px;text-align:right}th{background:#f1f5f9}\ntd.l,th.l{text-align:left}\n.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tab{border:1.5px solid var(--a);background:#fff;color:var(--a);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}.tab.on{background:var(--a);color:#fff}\n.hide{display:none}\nsvg text{font-family:inherit}\n</style></head><body>\n<h1>Gioco: che tipo di rischio di credito?</h1>\n\n<p class=\"lead\">Soluzione dell'<b>actividad 3</b> e dintorni. Scegli il sottotipo corretto.</p>\n<div class=\"card\" id=\"g\"><div class=\"row between\"><span class=\"pill\" id=\"pr\"></span><span class=\"pill ok\" id=\"sc\"></span></div><h2 id=\"q\"></h2><div class=\"grid3\" id=\"o\"></div><div class=\"fb\" id=\"fb\"></div><button class=\"btn\" id=\"nx\" style=\"display:none\">Prossima ➜</button></div>\n<script>\nconst C=['Contraparte','Liquidación','Sustitución de activos','País – transferencia','País – soberano','País – macroeconómico'];\nconst Q=[['Bolivia ha scarsità di moneta estera: il debitore non riesce a pagare in dollari.','País – transferencia'],['ANSUR sostituisce il macchinario dato in garanzia con uno di valore inferiore.','Sustitución de activos'],['El Corte Inglés non riceve la conferma di esecuzione di un pagamento per un guasto del sistema.','Liquidación'],['L\\'India alza molto i tassi dopo una forte correzione monetaria e i residenti faticano a pagare all\\'estero.','País – macroeconómico'],['La ricevuta della carta torna indietro per mancanza di fondi del cliente.','Contraparte'],['Il Venezuela non paga i debiti con le grandi imprese.','País – soberano'],['In uno swap di valute l\\'altra parte fallisce e non consegna.','Contraparte']];\nlet i=0,ok=0,d=false;const $=x=>document.getElementById(x);\nfunction r(){d=false;$('pr').textContent=(i+1)+' / '+Q.length;$('sc').textContent='Punti: '+ok;$('q').textContent=Q[i][0];$('fb').innerHTML='';$('nx').style.display='none';$('o').innerHTML='';C.forEach(c=>{const b=document.createElement('button');b.className='opt';b.textContent=c;b.onclick=()=>{if(d)return;d=true;[...$('o').children].forEach(x=>{if(x.textContent===Q[i][1])x.classList.add('right')});if(c===Q[i][1]){ok++;$('fb').innerHTML='<div class=\"good\">✅ Giusto!</div>'}else{b.classList.add('wrong');$('fb').innerHTML='<div class=\"bad\">❌ Era <b>'+Q[i][1]+'</b></div>'}$('sc').textContent='Punti: '+ok;$('nx').style.display='inline-block'};$('o').appendChild(b)})}\n$('nx').onclick=()=>{i++;if(i<Q.length)r();else $('g').innerHTML='<h2>Risultato: '+ok+' / '+Q.length+'</h2><button class=\"btn\" onclick=\"location.reload()\">Ricomincia</button>'};r();\n</script>\n</body></html>",
+        "widgetType": "simulation"
+      },
+      "actions": [
+        {
+          "id": "a-6f",
+          "type": "speech",
+          "text": "Mettiti alla prova con i casi dell'attività 3."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Factores, garantías, rating y prima de riesgo",
+      "order": 4,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-6n",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-6g",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f766e"
+            },
+            {
+              "id": "t-6h",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#0f766e;font-weight:bold\">TEMA 2 · RIESGO DE CRÉDITO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-6i",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Factores, garantías, rating y prima de riesgo</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-6j",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdfa",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#5eead4"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#0f766e;margin-bottom:6px\">📏 Factores</p><p style=\"font-size:15px\"><b>Plazo</b> → relazione <b>directa</b> con il rischio</p><p style=\"font-size:15px\"><b>Importe</b> → <b>directa</b></p><p style=\"font-size:15px\"><b>Garantías</b> → <b>inversa</b> (più garanzie, meno perdita)</p><p style=\"font-size:15px\">Modalidad: coerente con i flussi</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-6k",
+              "type": "shape",
+              "left": 351.3333333333333,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b45309;margin-bottom:6px\">🏠 LTV</p><p style=\"font-size:15px\">LTV = préstamo / valor de tasación</p><p style=\"font-size:15px\">> 80% → garanzia con poco margine, rischio alto</p><p style=\"font-size:15px\">200.000 su 220.000 = 90,9% · 30.000 su 43.000 = 69,8%</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-6l",
+              "type": "shape",
+              "left": 662.6666666666666,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#1d4ed8;margin-bottom:6px\">⭐ Rating y prima</p><p style=\"font-size:15px\">Moody's, S&P, Fitch: AAA … D</p><p style=\"font-size:15px\">Sopra BBB− = <b>grado de inversión</b>, sotto = especulativo (bono basura)</p><p style=\"font-size:15px\">Prima de riesgo = bono 10 anni − <b>Bund tedesco</b> (in pb): 3,20% − 2,60% = 60 pb</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-6m",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 2 · Riesgo de crédito</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-6o",
+          "type": "spotlight",
+          "elementId": "s-6j",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-6p",
+          "type": "speech",
+          "text": "Le domande sul rischio per il prestatore ruotano attorno a tre fattori. Scadenza e importo hanno relazione diretta con il rischio. Le garanzie, invece, inversa: è una trappola classica nel vero o falso."
+        },
+        {
+          "id": "a-6q",
+          "type": "spotlight",
+          "elementId": "s-6k",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-6r",
+          "type": "speech",
+          "text": "Il loan to value misura quanto la garanzia copre il prestito. Oltre l'ottanta per cento il margine è poco."
+        },
+        {
+          "id": "a-6s",
+          "type": "spotlight",
+          "elementId": "s-6l",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-6t",
+          "type": "speech",
+          "text": "Ricorda anche la scala di rating e la prima di rischio: differenza con il bund tedesco a dieci anni, in punti base."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Modelos del riesgo de crédito",
+      "order": 5,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-72",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-6u",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f766e"
+            },
+            {
+              "id": "t-6v",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#0f766e;font-weight:bold\">TEMA 2 · RIESGO DE CRÉDITO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-6w",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Modelos del riesgo de crédito</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-6x",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#1d4ed8;margin-bottom:6px\">Económico-financiero</p><p style=\"font-size:15px\">Ratios di bilancio confrontati con il settore: cuenta de resultados, coste de financiación, flujos de tesorería.</p><p style=\"font-size:15px\"><i>Importi elevati, imprese.</i></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-6y",
+              "type": "shape",
+              "left": 351.3333333333333,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f5f3ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#c4b5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#6d28d9;margin-bottom:6px\">Tradicional-relacional</p><p style=\"font-size:15px\">Storia delle relazioni con il cliente: analisi relacional, de finalidad, de capacidad de devolución, de garantías.</p><p style=\"font-size:15px\"><i>Solo clienti già noti.</i></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-6z",
+              "type": "shape",
+              "left": 662.6666666666666,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdfa",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#5eead4"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#0f766e;margin-bottom:6px\">Valoración automática</p><p style=\"font-size:15px\"><b>Credit scoring</b> e rating interno: punteggio ponderato vs soglia.</p><p style=\"font-size:15px\">Scoring: 0–70 denegar · 71–100 dudosa · > 100 otorgar.</p><p style=\"font-size:15px\"><i>Grandi volumi, privati.</i></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-70",
+              "type": "shape",
+              "left": 40,
+              "top": 406,
+              "width": 920,
+              "height": 106,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#b45309;margin-bottom:6px\">⭐ DA RICORDARE</p><p style=\"font-size:15px\">Le <b>5 C</b>: carácter, capacidad, capital, colateral, condiciones. Logit/Probit stimano la PD (variabile dicotomica: al corriente / moroso). Modelli di portafoglio: CreditRisk+, KMV (Merton), Credit Portfolio View (ciclo).</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-71",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 2 · Riesgo de crédito</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-73",
+          "type": "spotlight",
+          "elementId": "s-6x",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-74",
+          "type": "speech",
+          "text": "Tre famiglie di modelli. Quello economico finanziario usa i ratio di bilancio; quello relazionale la storia del cliente; la valutazione automatica usa scoring e rating per grandi volumi."
+        },
+        {
+          "id": "a-75",
+          "type": "spotlight",
+          "elementId": "s-70",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-76",
+          "type": "speech",
+          "text": "Logit e Probit stimano direttamente la probabilità di default, e tra i modelli di portafoglio ricorda CreditRisk più, KMV basato su Merton, e Credit Portfolio View legato al ciclo economico."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Z-Score de Altman",
+      "order": 6,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-7d",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-77",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f766e"
+            },
+            {
+              "id": "t-78",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#0f766e;font-weight:bold\">TEMA 2 · RIESGO DE CRÉDITO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-79",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Z-Score de Altman</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-7a",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 430,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#0f172a",
+              "text": {
+                "content": "<p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">QUOTATE (1968)</p><p style=\"font-size:15px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">Z = 1,2·X1 + 1,4·X2 + 3,3·X3 + 0,6·X4 + 0,99·X5</p><p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">LE VARIABILI (DA SAPERE!)</p><p style=\"font-size:15px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">X1 = (AC − PC) / AT   liquidez</p><p style=\"font-size:15px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">X2 = Reservas / AT    autofinanciación</p><p style=\"font-size:15px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">X3 = BAI / AT         rentabilidad</p><p style=\"font-size:15px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">X4 = Capitalización / Deuda total</p><p style=\"font-size:15px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">X5 = Ventas / AT      rotación</p><p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">ZONE</p><p style=\"font-size:15px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">< 1,81 quiebra · 1,81–2,99 gris · > 2,99 sana</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#e2e8f0",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-7b",
+              "type": "shape",
+              "left": 490,
+              "top": 112,
+              "width": 470,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#1d4ed8;margin-bottom:6px\">🧮 CASO SVOLTO</p><p style=\"font-size:13.5px\">AT 1.000 · AC 400 · PC 250 · Reservas 120 · BAI 80 · Capitalización 600 · Deuda 500 · Ventas 1.100</p><p style=\"font-size:13.5px\">X1 = 0,15 · X2 = 0,12 · X3 = 0,08 · X4 = 1,2 · X5 = 1,1</p><p style=\"font-size:13.5px\">Z = 0,180 + 0,168 + 0,264 + 0,720 + 1,089 = <b>2,421</b></p><p style=\"font-size:13.5px\">→ <b>zona gris</b>: non in pericolo immediato ma non sicura; analizzare prima di concedere credito. Punto debole: X3 (redditività).</p><p style=\"font-size:13.5px\">«Un Z de 3,27» → zona segura: bassa probabilità di insolvenza.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-7c",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 2 · Riesgo de crédito</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-7e",
+          "type": "spotlight",
+          "elementId": "s-7a",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-7f",
+          "type": "speech",
+          "text": "Lo Z-Score di Altman è un indice multivariato, nato dall'analisi discriminante, che combina cinque ratio per prevedere l'insolvenza. All'esame i coefficienti te li danno, ma devi sapere a cosa corrispondono X1, X2, X3, X4 e X5."
+        },
+        {
+          "id": "a-7g",
+          "type": "spotlight",
+          "elementId": "s-7b",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-7h",
+          "type": "speech",
+          "text": "Nel caso svolto lo Z vale due virgola quattro due uno: zona grigia. E ricorda: anche se il calcolo è giusto, senza l'interpretazione della zona perdi metà dei punti."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Pérdida esperada e inesperada",
+      "order": 7,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-7o",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-7i",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f766e"
+            },
+            {
+              "id": "t-7j",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#0f766e;font-weight:bold\">TEMA 2 · RIESGO DE CRÉDITO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-7k",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Pérdida esperada e inesperada</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-7l",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 430,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#0f172a",
+              "text": {
+                "content": "<p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">PÉRDIDA ESPERADA → PROVISIONES</p><p style=\"font-size:18px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">PE = EAD × PD × LGD</p><p style=\"font-size:18px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">LGD = 1 − tasa de recuperación</p><p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">PÉRDIDA INESPERADA → CAPITAL</p><p style=\"font-size:18px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">PI = EAD × σ_PD × LGD × k</p><p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">MATRIZ DE TRANSICIÓN</p><p style=\"font-size:16px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">riga = rating iniziale</p><p style=\"font-size:16px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">colonna = rating a fine anno</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#e2e8f0",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-7m",
+              "type": "shape",
+              "left": 490,
+              "top": 112,
+              "width": 470,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#1d4ed8;margin-bottom:6px\">🧮 CASO SVOLTO</p><p style=\"font-size:14px\">Prestito 1 M€, rating BB, PD 1,06%, recupero 40% → PE = 1.000.000 × 0,0106 × 0,60 = <b>6.360 €</b>.</p><p style=\"font-size:14px\">Prestito 500.000 €, PD 2%, recupero 60% → PE = 500.000 × 0,02 × 0,40 = <b>4.000 €</b> di provisiones.</p><p style=\"font-size:14px\">Matrice (actividad 7): BB → default = colonna DF = <b>1,06%</b> · B che resta B = diagonale <b>83,46%</b> · AA → CCC = <b>0,02%</b>.</p><p style=\"font-size:14px\">⚠️ V/F: «la esperada se cubre con capital» → FALSO (è al contrario).</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-7n",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 2 · Riesgo de crédito</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-7p",
+          "type": "spotlight",
+          "elementId": "s-7l",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-7q",
+          "type": "speech",
+          "text": "Perdita attesa uguale esposizione per probabilità di default per perdita in caso di default. La LGD è uno meno il tasso di recupero."
+        },
+        {
+          "id": "a-7r",
+          "type": "spotlight",
+          "elementId": "s-7m",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-7s",
+          "type": "speech",
+          "text": "La perdita attesa si copre con accantonamenti, quella inattesa con il capitale. Nella matrice di transizione leggi sempre la riga come rating di partenza e la colonna come rating di arrivo."
+        }
+      ]
+    },
+    {
+      "type": "interactive",
+      "title": "Laboratorio rischio di credito",
+      "order": 8,
+      "content": {
+        "type": "interactive",
+        "html": "<!doctype html>\n<html lang=\"it\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Laboratorio rischio di credito</title>\n<style>\n:root{--a:#0f766e;--ink:#1f2937;--mut:#64748b;--line:#e2e8f0}\n*{box-sizing:border-box}\nbody{margin:0;font-family:Inter,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#f1f5f9;padding:18px;line-height:1.45}\nh1{font-size:22px;margin:0 0 6px;color:#0f2a4a;border-left:6px solid var(--a);padding-left:10px}\nh2{font-size:17px;margin:4px 0 10px;color:#0f2a4a}\n.lead{color:#334155;margin:4px 0 14px}\n.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}\n.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}\n.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}\n.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}\nlabel{display:block;font-size:13px;color:#334155;margin:6px 0}\ninput,select,textarea{display:block;width:100%;margin-top:3px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;font-size:14px;background:#fff}\ntextarea{font-family:Menlo,Consolas,monospace;font-size:13px}\n.inline input,.inline select{display:inline-block;width:auto}\n.btn{background:var(--a);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer;font-size:14px;margin-top:8px}\n.btn.ghost{background:#fff;color:var(--a);border:1.5px solid var(--a)}\n.opt{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:8px;padding:9px;cursor:pointer;font:inherit;font-size:14px;text-align:center}\n.opt:hover{border-color:var(--a)}\n.opt.right{background:#dcfce7;border-color:#16a34a}.opt.wrong{background:#fee2e2;border-color:#dc2626}\n.pill{background:#e2e8f0;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}.pill.ok{background:#dcfce7;color:#166534}\n.res{padding:7px 10px;border-radius:8px;background:#f8fafc;margin:5px 0;font-size:14px;border:1px solid var(--line)}\n.good{background:#f0fdf4;border-color:#86efac;color:#14532d}.bad{background:#fef2f2;border-color:#fca5a5;color:#7f1d1d}\n.fb .good,.fb .bad{padding:10px;border-radius:8px;border:1px solid;margin-top:10px}\n.tip{background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:9px 11px;margin-top:10px;font-size:13.5px}\n.big{font-size:26px;font-weight:800}\ntable{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:5px 7px;text-align:right}th{background:#f1f5f9}\ntd.l,th.l{text-align:left}\n.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tab{border:1.5px solid var(--a);background:#fff;color:var(--a);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}.tab.on{background:var(--a);color:#fff}\n.hide{display:none}\nsvg text{font-family:inherit}\n</style></head><body>\n<h1>Laboratorio rischio di credito</h1>\n\n<div class=\"tabs\">\n <button class=\"tab on\" data-t=\"z\">Z-Score de Altman</button>\n <button class=\"tab\" data-t=\"pe\">Pérdida esperada</button>\n <button class=\"tab\" data-t=\"ltv\">LTV</button>\n <button class=\"tab\" data-t=\"hhi\">HHI (concentración)</button>\n <button class=\"tab\" data-t=\"sc\">Credit scoring</button>\n</div>\n\n<section id=\"z\">\n<p class=\"lead\">Inserisci i dati di bilancio (stessa unità, es. migliaia di €). Valori iniziali = esercizio svolto del riassunto (Z = 2,421). All'esame i <b>coefficienti te li danno</b>: devi sapere cosa sono X1…X5 e <b>interpretare la zona</b>.</p>\n<div class=\"grid2\">\n <div class=\"card\">\n  <label>Modello <select id=\"zm\"><option value=\"q\">Imprese quotate (Altman 1968)</option><option value=\"nq\">Grandi non quotate</option><option value=\"py\">PYMES</option></select></label>\n  <label>Activo total <input id=\"at\" type=\"number\" value=\"1000\"></label>\n  <label>Activo corriente <input id=\"ac\" type=\"number\" value=\"400\"></label>\n  <label>Pasivo corriente <input id=\"pc\" type=\"number\" value=\"250\"></label>\n  <label>Beneficios retenidos (reservas) <input id=\"rs\" type=\"number\" value=\"120\"></label>\n  <label>BAI / BAII (EBIT) <input id=\"bai\" type=\"number\" value=\"80\"></label>\n  <label id=\"l4\">Capitalización bursátil (nº acciones × precio) <input id=\"cap\" type=\"number\" value=\"600\"></label>\n  <label>Deuda total (valor contable) <input id=\"dt\" type=\"number\" value=\"500\"></label>\n  <label>Ventas <input id=\"vt\" type=\"number\" value=\"1100\"></label>\n </div>\n <div class=\"card\"><div id=\"zres\"></div><svg id=\"gauge\" viewBox=\"0 0 420 90\" width=\"100%\"></svg></div>\n</div>\n</section>\n\n<section id=\"pe\" class=\"hide\"><div class=\"grid2\"><div class=\"card\">\n <label>EAD – exposición al default (€) <input id=\"ead\" type=\"number\" value=\"1000000\"></label>\n <label>PD – probabilidad de default (%) <input id=\"pd\" type=\"number\" value=\"1.06\" step=\"0.01\"></label>\n <label>Tasa de recuperación (%) <input id=\"rec\" type=\"number\" value=\"40\"></label>\n</div><div class=\"card\" id=\"peres\"></div></div></section>\n\n<section id=\"ltv\" class=\"hide\"><div class=\"grid2\"><div class=\"card\">\n <label>Importe del préstamo <input id=\"lp\" type=\"number\" value=\"200000\"></label>\n <label>Valor de tasación de la garantía <input id=\"lg\" type=\"number\" value=\"220000\"></label>\n</div><div class=\"card\" id=\"ltvres\"></div></div></section>\n\n<section id=\"hhi\" class=\"hide\"><div class=\"grid2\"><div class=\"card\">\n <p>Quote o importi di ogni partita (uno per riga). Valori = Santander 2021 per zona geografica.</p>\n <textarea id=\"hv\" rows=\"9\">28\n15\n18\n14\n4\n13\n6\n2</textarea>\n</div><div class=\"card\" id=\"hhires\"></div></div></section>\n\n<section id=\"sc\" class=\"hide\"><div class=\"grid2\"><div class=\"card\">\n <p>Esempio slide 80: valore × coefficiente per variabile.</p>\n <table id=\"sct\"><tr><th class=\"l\">Variabile</th><th>Valore</th><th>Coef.</th></tr></table>\n</div><div class=\"card\" id=\"scres\"></div></div></section>\n\n<script>\nconst $=id=>document.getElementById(id), v=id=>parseFloat($(id).value)||0;\nconst f=(x,d=3)=>Number(x).toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d});\ndocument.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');document.querySelectorAll('section').forEach(s=>s.classList.add('hide'));$(t.dataset.t).classList.remove('hide');});\nconst MODELS={\n q:{c:[1.2,1.4,3.3,0.6,0.99],lo:1.81,hi:2.99,x4:'Capitalización bursátil (nº acciones × precio)',x4d:'valor de mercado / deuda total'},\n nq:{c:[0.717,0.847,3.107,0.42,0.998],lo:1.23,hi:2.9,x4:'Fondos propios (valor contable)',x4d:'fondos propios / deuda total'},\n py:{c:[6.56,3.26,6.72,1.05],lo:1.1,hi:2.6,x4:'Fondos propios (valor contable)',x4d:'fondos propios / activo total'}};\nfunction z(){\n const m=MODELS[$('zm').value]; $('l4').firstChild.textContent=m.x4+' ';\n const at=v('at'); const X=[(v('ac')-v('pc'))/at, v('rs')/at, v('bai')/at, $('zm').value==='py'? v('cap')/at : v('cap')/v('dt'), v('vt')/at];\n const names=['X1 = fondo de maniobra / AT','X2 = beneficios retenidos / AT','X3 = BAI (EBIT) / AT','X4 = '+m.x4d,'X5 = ventas / AT'];\n let Z=0,h='<h2>Calcolo</h2>';\n m.c.forEach((c,i)=>{Z+=c*X[i];h+='<div class=\"res\">'+names[i]+' = <b>'+f(X[i])+'</b> → '+c+' × '+f(X[i])+' = '+f(c*X[i])+'</div>';});\n if(m.c.length===4)h+='<div class=\"res\" style=\"opacity:.6\">X5 non usato nel modello PYMES</div>';\n const zone=Z<m.lo?['bad','Zona de quiebra / distress: alta probabilità di insolvenza']:Z>m.hi?['good','Zona sana / segura: bassa probabilità di insolvenza']:['','Zona gris: non si può classificare con certezza, serve analisi più approfondita'];\n h+='<div class=\"res '+zone[0]+'\"><span class=\"big\">Z = '+f(Z)+'</span><br>'+zone[1]+' (soglie '+f(m.lo,2)+' – '+f(m.hi,2)+')</div>';\n h+='<div class=\"tip\">✍️ «Según el modelo Z de Altman, la empresa se sitúa en <b>'+(Z<m.lo?'zona de quiebra':Z>m.hi?'zona segura':'zona gris')+'</b>…» + indica la variabile più debole e cosa la migliorerebbe.</div>';\n $('zres').innerHTML=h;\n const max=Math.max(5,Z+0.5), sx=x=>10+400*Math.min(x,max)/max;\n $('gauge').innerHTML='<rect x=\"10\" y=\"30\" width=\"'+(sx(m.lo)-10)+'\" height=\"22\" fill=\"#fecaca\"/><rect x=\"'+sx(m.lo)+'\" y=\"30\" width=\"'+(sx(m.hi)-sx(m.lo))+'\" height=\"22\" fill=\"#fde68a\"/><rect x=\"'+sx(m.hi)+'\" y=\"30\" width=\"'+(410-sx(m.hi))+'\" height=\"22\" fill=\"#bbf7d0\"/>'+\n  '<text x=\"'+sx(m.lo)+'\" y=\"68\" font-size=\"11\" text-anchor=\"middle\">'+m.lo+'</text><text x=\"'+sx(m.hi)+'\" y=\"68\" font-size=\"11\" text-anchor=\"middle\">'+m.hi+'</text>'+\n  '<polygon points=\"'+(sx(Z)-7)+',10 '+(sx(Z)+7)+',10 '+sx(Z)+',28\" fill=\"#0f172a\"/><text x=\"'+sx(Z)+'\" y=\"86\" font-size=\"12\" font-weight=\"700\" text-anchor=\"middle\">Z</text>';\n}\nfunction pe(){\n const lgd=1-v('rec')/100, P=v('ead')*v('pd')/100*lgd;\n $('peres').innerHTML='<div class=\"res\">LGD = 1 − tasa de recuperación = <b>'+f(lgd*100,1)+'%</b></div><div class=\"res\">PE = EAD × PD × LGD = '+f(v('ead'),0)+' × '+f(v('pd')/100,4)+' × '+f(lgd,2)+'</div><div class=\"res good\"><span class=\"big\">PE = '+f(P,2)+' €</span></div><div class=\"tip\">La <b>pérdida esperada</b> si copre con <b>provisiones</b>; la <b>inesperada</b> (PI = EAD × σ<sub>PD</sub> × LGD × k) con <b>capital</b>. Trappola V/F: è al contrario se dicono il contrario!</div>';\n}\nfunction ltv(){\n const r=v('lp')/v('lg');\n $('ltvres').innerHTML='<div class=\"res\">LTV = préstamo / tasación = <b>'+f(r*100,1)+'%</b></div><div class=\"res '+(r>0.8?'bad':'good')+'\">'+(r>0.8?'> 80%: garanzia con poco margine, rischio alto. Se l\\'immobile perde più del '+f((1-r)*100,1)+'% la banca non recupera tutto.':'≤ 80%: la garanzia copre il prestito con margine.')+'</div><div class=\"tip\">Confronta: 200.000 su 220.000 → 90,9% · 30.000 su 43.000 → 69,8% (migliore per la banca, ma un terreno è meno liquido).</div>';\n}\nfunction hhi(){\n const x=$('hv').value.split(/[\\n;]+/).map(s=>parseFloat(s.replace(',','.'))).filter(a=>!isNaN(a)&&a>0);\n const n=x.length,t=x.reduce((a,b)=>a+b,0),s=x.map(a=>a/t),SS=s.reduce((a,b)=>a+b*b,0),H=(SS-1/n)/(1-1/n);\n $('hhires').innerHTML='<div class=\"res\">n = '+n+' · SS = Σ s² = <b>'+f(SS,4)+'</b></div><div class=\"res\">HHI = (SS − 1/n) / (1 − 1/n) = ('+f(SS,4)+' − '+f(1/n,4)+') / '+f(1-1/n,4)+'</div><div class=\"res '+(H<0.2?'good':H>0.4?'bad':'')+'\"><span class=\"big\">HHI = '+f(H,3)+'</span><br>'+(H<0.1?'Concentrazione molto bassa (diversificato)':H<0.2?'Concentrazione bassa':H<0.4?'Concentrazione media':'Concentrazione alta')+'</div><div class=\"tip\">⚠️ Non sommare le righe “del cual”: sono già incluse. Vicino a 0 = diversificato, vicino a 1 = concentrato.</div>';\n}\nconst SC=[['Edad',42,0.5],['Estado civil (casado=10)',10,1],['Profesión',10,3],['Antigüedad laboral',16,0.5],['Ingresos (miles)',60,0.15],['Vivienda propia (=20)',20,3],['Zona (A=3)',3,10]];\nSC.forEach((r,i)=>{$('sct').insertAdjacentHTML('beforeend','<tr><td class=\"l\">'+r[0]+'</td><td><input id=\"sv'+i+'\" type=\"number\" value=\"'+r[1]+'\" style=\"width:80px;display:inline\"></td><td>'+r[2]+'</td></tr>');});\nfunction sc(){let T=0;SC.forEach((r,i)=>T+=v('sv'+i)*r[2]);\n $('scres').innerHTML='<div class=\"res\"><span class=\"big\">Punteggio = '+f(T,1)+'</span></div><div class=\"res '+(T>100?'good':T>70?'':'bad')+'\">'+(T>100?'> 100: solvente → otorgar crédito':T>70?'71–100: dudosa → pedir más datos (circuito tradicional / comité)':'0–70: insolvente → denegar')+'</div>';}\ndocument.querySelectorAll('input,select,textarea').forEach(x=>x.addEventListener('input',()=>{z();pe();ltv();hhi();sc();}));\nz();pe();ltv();hhi();sc();\n</script>\n</body></html>",
+        "widgetType": "simulation"
+      },
+      "actions": [
+        {
+          "id": "a-7t",
+          "type": "speech",
+          "text": "Usa il laboratorio: prova a cambiare il BAI nello Z-Score e osserva quando l'impresa esce dalla zona grigia."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Verifica Tema 2 · stile esame",
+      "order": 9,
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "q1",
+            "type": "single",
+            "question": "Verdadero o falso? «La pérdida esperada se cubre con capital y la inesperada con provisiones.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "FALSO. È al contrario: la esperada (EAD·PD·LGD) con provisiones, la inesperada con capital.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q2",
+            "type": "single",
+            "question": "Verdadero o falso? «Un Z-Score de Altman de 1,5 indica alta probabilidad de quiebra.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "analysis": "VERDADERO. È sotto 1,81: zona de quiebra / alto rischio (modello per quotate).",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q3",
+            "type": "single",
+            "question": "Verdadero o falso? «Las garantías tienen una relación directa con el riesgo de crédito.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "FALSO. Relazione inversa: più garanzie, meno perdita in caso di impago. Plazo e importe sì, diretta.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q4",
+            "type": "single",
+            "question": "Verdadero o falso? «Una morosidad baja garantiza que el riesgo de crédito actual es bajo.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "FALSO. La morosidad riflette il rischio concesso nel passato; quello attuale può crescere.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q5",
+            "type": "single",
+            "question": "La pérdida esperada se calcula como:",
+            "options": [
+              {
+                "label": "EAD + PD + LGD",
+                "value": "A"
+              },
+              {
+                "label": "EAD · PD · LGD",
+                "value": "B"
+              },
+              {
+                "label": "PD / LGD",
+                "value": "C"
+              },
+              {
+                "label": "EAD · (1 − PD)",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "PE = EAD × PD × LGD.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q6",
+            "type": "single",
+            "question": "En el Z-Score de Altman, X1 es:",
+            "options": [
+              {
+                "label": "Ventas / activo total",
+                "value": "A"
+              },
+              {
+                "label": "Fondo de maniobra / activo total",
+                "value": "B"
+              },
+              {
+                "label": "BAI / activo total",
+                "value": "C"
+              },
+              {
+                "label": "Reservas / activo total",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "X1 = (activo corriente − pasivo corriente) / activo total: liquidez a corto.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q7",
+            "type": "single",
+            "question": "Que un banco no pueda cobrar porque el país del deudor no tiene divisas es riesgo:",
+            "options": [
+              {
+                "label": "De liquidación",
+                "value": "A"
+              },
+              {
+                "label": "De contraparte",
+                "value": "B"
+              },
+              {
+                "label": "País de transferencia",
+                "value": "C"
+              },
+              {
+                "label": "Soberano",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "analysis": "Il debitore non può pagare nella divisa del contratto: país – transferencia.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q8",
+            "type": "single",
+            "question": "Un LTV del 95% en una hipoteca indica:",
+            "options": [
+              {
+                "label": "Poco riesgo",
+                "value": "A"
+              },
+              {
+                "label": "Garantía con poco margen, riesgo alto (> 80%)",
+                "value": "B"
+              },
+              {
+                "label": "Que no hay garantía",
+                "value": "C"
+              },
+              {
+                "label": "Un rating AAA",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "Oltre l'80% la garanzia ha poco margine.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q9",
+            "type": "single",
+            "question": "Un Z-Score de 2,40 (modelo de cotizadas) sitúa a la empresa en:",
+            "options": [
+              {
+                "label": "Zona de quiebra",
+                "value": "A"
+              },
+              {
+                "label": "Zona gris",
+                "value": "B"
+              },
+              {
+                "label": "Zona segura",
+                "value": "C"
+              },
+              {
+                "label": "No se puede saber sin X5",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "Tra 1,81 e 2,99 → zona gris.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q10",
+            "type": "single",
+            "question": "Según la matriz de transición, la probabilidad de que un BB caiga en default en un año (columna DF = 1,06%) se lee:",
+            "options": [
+              {
+                "label": "Columna BB, fila DF",
+                "value": "A"
+              },
+              {
+                "label": "Fila BB, columna DF",
+                "value": "B"
+              },
+              {
+                "label": "En la diagonal",
+                "value": "C"
+              },
+              {
+                "label": "Sumando la fila",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "Riga = rating iniziale, colonna = rating finale.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q11",
+            "type": "short_answer",
+            "question": "Un empresa tiene un Z-Score de Altman de 3,27. ¿Qué significa?",
+            "analysis": "Está por encima de 2,99: zona segura/sana. Baja probabilidad de insolvencia y buena solidez financiera según el modelo de Altman (combinación ponderada de liquidez, autofinanciación, rentabilidad, valor de mercado/deuda y rotación de activos).",
+            "commentPrompt": "Está por encima de 2,99: zona segura/sana. Baja probabilidad de insolvencia y buena solidez financiera según el modelo de Altman (combinación ponderada de liquidez, autofinanciación, rentabilidad, valor de mercado/deuda y rotación de activos).",
+            "hasAnswer": false,
+            "points": 2
+          },
+          {
+            "id": "q12",
+            "type": "short_answer",
+            "question": "Explica qué mide cada variable X1…X5 del Z-Score.",
+            "analysis": "X1 = fondo de maniobra/AT (liquidez a corto); X2 = beneficios retenidos/AT (autofinanciación y edad de la empresa); X3 = BAI o EBIT/AT (rentabilidad económica); X4 = valor de mercado del patrimonio/deuda total (solvencia: cuánto puede caer el valor antes de que las deudas superen al activo); X5 = ventas/AT (rotación de activos, eficiencia).",
+            "commentPrompt": "X1 = fondo de maniobra/AT (liquidez a corto); X2 = beneficios retenidos/AT (autofinanciación y edad de la empresa); X3 = BAI o EBIT/AT (rentabilidad económica); X4 = valor de mercado del patrimonio/deuda total (solvencia: cuánto puede caer el valor antes de que las deudas superen al activo); X5 = ventas/AT (rotación de activos, eficiencia).",
+            "hasAnswer": false,
+            "points": 2
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "a-7u",
+          "type": "speech",
+          "text": "Verifica finale sul rischio di credito."
+        }
+      ]
+    }
+  ],
+  "mediaIndex": {}
+}

@@ -1,0 +1,2542 @@
+{
+  "formatVersion": 1,
+  "exportedAt": "2026-12-19T12:00:00.000Z",
+  "appVersion": "grf-lessons-1.0",
+  "stage": {
+    "name": "GRF · Tema 4 · Gestión del riesgo de cambio",
+    "description": "Divise e mercato Forex, quotazione diretta/indiretta, apprezzamento e deprezzamento, tipo reale, PPA, parità dei tassi e Fisher, tipi di esposizione (transaccional, contable, económico), posizioni, forward, FXA, futures, opzioni e swap. Con laboratorio e casi Atlántica/Órbigo.",
+    "language": "Italiano, con i termini tecnici in spagnolo usati all'esame",
+    "createdAt": 1797681600000,
+    "updatedAt": 1797681600000
+  },
+  "agents": [
+    {
+      "name": "Prof. Riesgos",
+      "role": "teacher",
+      "persona": "Docente di Gestión de Riesgos Financieros (Universidad de León). Spiega in italiano usando i termini spagnoli dell'esame, insiste su calcolo + interpretazione e sulle trappole tipiche.",
+      "avatar": "/avatars/teacher.png",
+      "color": "#1d4ed8",
+      "priority": 10
+    },
+    {
+      "name": "Compagno curioso",
+      "role": "student",
+      "persona": "Studente che prepara lo stesso esame e fa le domande che farebbe chi studia per la prima volta.",
+      "avatar": "/avatars/curious.png",
+      "color": "#0284c7",
+      "priority": 5
+    }
+  ],
+  "scenes": [
+    {
+      "type": "slide",
+      "title": "Gestión del riesgo de cambio",
+      "order": 0,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-bb",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-b2",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 562.5,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f2a4a"
+            },
+            {
+              "id": "s-b3",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 14,
+              "height": 562.5,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#6d28d9"
+            },
+            {
+              "id": "t-b4",
+              "type": "text",
+              "left": 70,
+              "top": 60,
+              "width": 860,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:15px;letter-spacing:3px;color:#93c5fd;font-weight:bold\">GESTIÓN DE RIESGOS FINANCIEROS · TEMA 4</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-b5",
+              "type": "text",
+              "left": 70,
+              "top": 100,
+              "width": 860,
+              "height": 120,
+              "rotate": 0,
+              "content": "<p style=\"font-size:44px;font-weight:bold;line-height:1.15\">Gestión del riesgo de cambio</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-b6",
+              "type": "text",
+              "left": 70,
+              "top": 230,
+              "width": 860,
+              "height": 60,
+              "rotate": 0,
+              "content": "<p style=\"font-size:19px;color:#cbd5e1\">Quanto mi costa il movimento di una valuta, e come mi copro? Il tema con più casi pratici.</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "s-b7",
+              "type": "shape",
+              "left": 70,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Esercizio probabile</p><p style=\"font-size:14px;color:#e2e8f0\">Fattura in USD: apprezzamento %, nuovo valore, chi ci perde</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-b8",
+              "type": "shape",
+              "left": 288.5,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Calcolo</p><p style=\"font-size:14px;color:#e2e8f0\">Tipo forward · effetto dell'inflazione (PPA)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-b9",
+              "type": "shape",
+              "left": 507,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Copertura</p><p style=\"font-size:14px;color:#e2e8f0\">Forward vs opzioni (call/put) · swap · futures</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ba",
+              "type": "shape",
+              "left": 725.5,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Trappola</p><p style=\"font-size:14px;color:#e2e8f0\">«Un'azione è una divisa?» → NO</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-bc",
+          "type": "speech",
+          "text": "Tema 4, il rischio di cambio. È il tema con più casi pratici: il professore ha insistito su apprezzamento e deprezzamento, forward, inflazione e coperture."
+        },
+        {
+          "id": "a-bd",
+          "type": "spotlight",
+          "elementId": "s-ba",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-be",
+          "type": "speech",
+          "text": "E c'è una domanda trappola annunciata: non tutto ciò che è in valuta estera è una divisa. Un'azione non lo è."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Divisa, mercato e quotazione",
+      "order": 1,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-bn",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-bf",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#6d28d9"
+            },
+            {
+              "id": "t-bg",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#6d28d9;font-weight:bold\">TEMA 4 · RIESGO DE CAMBIO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-bh",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Divisa, mercato e quotazione</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-bi",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f5f3ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#c4b5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#6d28d9;margin-bottom:6px\">💶 Cos'è una divisa</p><p style=\"font-size:14px\">Attivo in moneta diversa da quella del paese di <b>residenza</b>: <b>depósitos bancarios</b> in valuta e mezzi di pagamento (assegni, bonifici).</p><p style=\"font-size:14px\"><b>NO</b>: acciones, obligaciones, pagarés, letras, conti dei non residenti.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-bj",
+              "type": "shape",
+              "left": 351.3333333333333,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#1d4ed8;margin-bottom:6px\">🌍 Forex</p><p style=\"font-size:14px\">Decentralizzato, mondiale, 24 ore, ~5 trilioni $ al giorno. USD 60%, EUR 24%.</p><p style=\"font-size:14px\">Spot: entro 2 giorni lavorativi · Forward: oltre 2 giorni, data fissata.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-bk",
+              "type": "shape",
+              "left": 662.6666666666666,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b45309;margin-bottom:6px\">🔁 Quotazione</p><p style=\"font-size:14px\"><b>Directa</b>: moneta nazionale per 1 estera (0,9091 €/USD).</p><p style=\"font-size:14px\"><b>Indirecta</b>: estera per 1 nazionale (1,10 USD/€, quella del BCE).</p><p style=\"font-size:14px\">Inverso: 1/1,10 = 0,9091.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-bl",
+              "type": "shape",
+              "left": 40,
+              "top": 406,
+              "width": 920,
+              "height": 106,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fef2f2",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fca5a5"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#b91c1c;margin-bottom:6px\">⚠️ TRAPPOLA</p><p style=\"font-size:15px\">Apreciación/depreciación = decisa dal <b>mercato</b> (cambio flessibile); revaluación/devaluación = decisa dall'<b>autorità</b> (cambio fisso). Prima di dire chi si apprezza chiediti: «quante unità di COSA per 1 unità di COSA?»</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-bm",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 4 · Riesgo de cambio</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-bo",
+          "type": "spotlight",
+          "elementId": "s-bi",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-bp",
+          "type": "speech",
+          "text": "Una divisa è un deposito bancario in valuta estera, o un mezzo di pagamento che lo muove, posseduto da un residente. Azioni, obbligazioni e cambiali non sono divise."
+        },
+        {
+          "id": "a-bq",
+          "type": "spotlight",
+          "elementId": "s-bk",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-br",
+          "type": "speech",
+          "text": "La quotazione diretta esprime quante unità nazionali servono per una estera; l'indiretta il contrario. Per l'euro il BCE usa l'indiretta: dollari per un euro."
+        },
+        {
+          "id": "a-bs",
+          "type": "spotlight",
+          "elementId": "s-bl",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-bt",
+          "type": "speech",
+          "text": "È qui che si sbaglia di più: prima di dire chi si apprezza, chiediti sempre quante unità di cosa per una unità di cosa."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Esercizio base: fattura da 250.000 USD",
+      "order": 2,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-c0",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-bu",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#6d28d9"
+            },
+            {
+              "id": "t-bv",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#6d28d9;font-weight:bold\">TEMA 4 · RIESGO DE CAMBIO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-bw",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Esercizio base: fattura da 250.000 USD</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-bx",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 430,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#0f172a",
+              "text": {
+                "content": "<p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">DATI</p><p style=\"font-size:17px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">1,08 USD/€ → 1,15 USD/€</p><p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">1 · VALORE INIZIALE</p><p style=\"font-size:16px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">250.000 / 1,08 = 231.481,48 €</p><p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">2 · APPREZZAMENTO EURO</p><p style=\"font-size:16px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">(1,15 − 1,08) / 1,08 = +6,48%</p><p style=\"font-size:15px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">dollaro: 0,9259 → 0,8696 €/$ = −6,09%</p><p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">3 · NUOVO VALORE</p><p style=\"font-size:16px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">250.000 / 1,15 = 217.391,30 €</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#e2e8f0",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-by",
+              "type": "shape",
+              "left": 490,
+              "top": 112,
+              "width": 470,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdf4",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#86efac"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#15803d;margin-bottom:6px\">✍️ COME RISPONDERE</p><p style=\"font-size:14px\">Servono <b>più dollari</b> per 1 €: l'<b>euro si apprezza</b>, il dollaro si deprezza.</p><p style=\"font-size:14px\">La fattura vale <b>14.090,18 € in meno</b>.</p><p style=\"font-size:14px\"><b>Esportatore spagnolo</b> (incassa 250.000 $): <b>svantaggiato</b>, riceve meno euro.</p><p style=\"font-size:14px\"><b>Importatore spagnolo</b> (paga 250.000 $): <b>favorito</b>, spende meno euro.</p><p style=\"font-size:14px\">Effetto <b>inflazione</b>: il paese con più inflazione vede la sua moneta <b>deprezzarsi</b> (PPA).</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-bz",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 4 · Riesgo de cambio</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-c1",
+          "type": "spotlight",
+          "elementId": "s-bx",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-c2",
+          "type": "speech",
+          "text": "Questo è esattamente l'esempio del professore. Il cambio passa da uno virgola zero otto a uno virgola quindici dollari per euro. Il valore iniziale è duecentotrentunomila euro; l'euro si apprezza del sei virgola quarantotto per cento; e la fattura passa a duecentodiciassettemila euro."
+        },
+        {
+          "id": "a-c3",
+          "type": "spotlight",
+          "elementId": "s-by",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-c4",
+          "type": "speech",
+          "text": "L'interpretazione è fondamentale: l'esportatore che incassa dollari ci perde, l'importatore che paga in dollari ci guadagna."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Cosa muove il cambio: teorie",
+      "order": 3,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-cs",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-c5",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#6d28d9"
+            },
+            {
+              "id": "t-c6",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#6d28d9;font-weight:bold\">TEMA 4 · RIESGO DE CAMBIO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-c7",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Cosa muove il cambio: teorie</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-c8",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 210,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#6d28d9",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Teoria / fattore</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-c9",
+              "type": "shape",
+              "left": 250,
+              "top": 112,
+              "width": 430,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#6d28d9",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Idea</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ca",
+              "type": "shape",
+              "left": 680,
+              "top": 112,
+              "width": 280,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#6d28d9",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Formula</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-cb",
+              "type": "shape",
+              "left": 40,
+              "top": 162,
+              "width": 210,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">PPA (paridad poder adquisitivo)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-cc",
+              "type": "shape",
+              "left": 250,
+              "top": 162,
+              "width": 430,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Ley del precio único: più inflazione → la moneta si <b>deprezza</b></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-cd",
+              "type": "shape",
+              "left": 680,
+              "top": 162,
+              "width": 280,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">S₁ = S₀ × (1+π_naz) / (1+π_est)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ce",
+              "type": "shape",
+              "left": 40,
+              "top": 212,
+              "width": 210,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Paridad de tipos de interés</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-cf",
+              "type": "shape",
+              "left": 250,
+              "top": 212,
+              "width": 430,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Differenza forward − spot = differenziale dei tassi</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-cg",
+              "type": "shape",
+              "left": 680,
+              "top": 212,
+              "width": 280,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">TF = S × (1+i_A·n/360) / (1+i_B·n/360)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ch",
+              "type": "shape",
+              "left": 40,
+              "top": 262,
+              "width": 210,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Fisher</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ci",
+              "type": "shape",
+              "left": 250,
+              "top": 262,
+              "width": 430,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Cerrada: rendimenti reali uguali. Abierta: la moneta col tasso alto a lungo si indebolisce</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-cj",
+              "type": "shape",
+              "left": 680,
+              "top": 262,
+              "width": 280,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">i ≈ i_real + π</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ck",
+              "type": "shape",
+              "left": 40,
+              "top": 312,
+              "width": 210,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Tipo real</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-cl",
+              "type": "shape",
+              "left": 250,
+              "top": 312,
+              "width": 430,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Prezzo relativo dei beni: competitività</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-cm",
+              "type": "shape",
+              "left": 680,
+              "top": 312,
+              "width": 280,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Tr = Tn × D* / D</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-cn",
+              "type": "shape",
+              "left": 40,
+              "top": 362,
+              "width": 210,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Fattori</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-co",
+              "type": "shape",
+              "left": 250,
+              "top": 362,
+              "width": 430,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Inflazione ↑ → si deprezza · tassi ↑ → si apprezza (a breve) · reddito ↑ → più import → si deprezza</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-cp",
+              "type": "shape",
+              "left": 680,
+              "top": 362,
+              "width": 280,
+              "height": 50,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">—</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-cq",
+              "type": "shape",
+              "left": 40,
+              "top": 426,
+              "width": 920,
+              "height": 86,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#1d4ed8;margin-bottom:6px\">🧮 CASO SVOLTO</p><p style=\"font-size:15px\">1 € = 35 TRY, inflazione Turchia 30%, Eurozona 2% → S₁ = 35 × 1,30 / 1,02 = <b>44,61 TRY/€</b>: la lira si deprezza; male per l'esportatore spagnolo che incassa in lire.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-cr",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 4 · Riesgo de cambio</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-ct",
+          "type": "spotlight",
+          "elementId": "s-cp",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-cu",
+          "type": "speech",
+          "text": "Le teorie che spiegano il cambio. Domanda sicura: cosa succede al cambio se un paese ha più inflazione? Per la parità del potere d'acquisto, la sua moneta si deprezza."
+        },
+        {
+          "id": "a-cv",
+          "type": "spotlight",
+          "elementId": "s-cq",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-cw",
+          "type": "speech",
+          "text": "Esempio con la lira turca: con il trenta per cento di inflazione contro il due, servono quarantaquattro lire per un euro invece di trentacinque."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Tipi di esposizione e posizioni",
+      "order": 4,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-d5",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-cx",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#6d28d9"
+            },
+            {
+              "id": "t-cy",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#6d28d9;font-weight:bold\">TEMA 4 · RIESGO DE CAMBIO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-cz",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Tipi di esposizione e posizioni</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-d0",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 230,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f5f3ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#c4b5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#6d28d9;margin-bottom:6px\">Transaccional</p><p style=\"font-size:15px\">Operazioni in valuta <b>firmate ma non eseguite</b> (incassi o pagamenti futuri).</p><p style=\"font-size:15px\"><i>Vendita firmata ieri, incasso tra 6 mesi.</i></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-d1",
+              "type": "shape",
+              "left": 351.3333333333333,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 230,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#1d4ed8;margin-bottom:6px\">Contable (traslación)</p><p style=\"font-size:15px\"><b>Consolidamento</b> dei bilanci di filiali in altre valute.</p><p style=\"font-size:15px\"><i>Filiale USA nel consolidato in euro.</i></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-d2",
+              "type": "shape",
+              "left": 662.6666666666666,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 230,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b45309;margin-bottom:6px\">Económico</p><p style=\"font-size:15px\">Diverse posizioni di <b>attivi e passivi</b> in valuta; competitività.</p><p style=\"font-size:15px\"><i>4 M USD attivi, 6,5 M USD passivi.</i></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-d3",
+              "type": "shape",
+              "left": 40,
+              "top": 356,
+              "width": 920,
+              "height": 156,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#b45309;margin-bottom:6px\">⭐ DA RICORDARE</p><p style=\"font-size:14px\"><b>Larga</b>: attivi > passivi in valuta → la danneggia il <b>deprezzamento</b> della valuta. <b>Corta</b>: attivi < passivi → la danneggia l'<b>apprezzamento</b>. <b>Neutra</b>: uguali.</p><p style=\"font-size:14px\"><b>Desfase de vencimientos</b>: se gli attivi scadono dopo i passivi, nel periodo intermedio c'è una posizione larga (e viceversa).</p><p style=\"font-size:14px\">⚠️ A07 situazione C: scrivi <b>económico</b> (non contable) e motiva con la definizione.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-d4",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 4 · Riesgo de cambio</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-d6",
+          "type": "spotlight",
+          "elementId": "s-d0",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-d7",
+          "type": "speech",
+          "text": "Tre tipi di esposizione: transazionale, per operazioni già firmate; contabile, per il consolidamento delle filiali; economica, per la differenza tra attivi e passivi in valuta."
+        },
+        {
+          "id": "a-d8",
+          "type": "spotlight",
+          "elementId": "s-d3",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-d9",
+          "type": "speech",
+          "text": "Poi la posizione: larga se ho più attivi che passivi in valuta, e allora temo che la valuta si deprezzi; corta nel caso opposto, e temo che si apprezzi."
+        }
+      ]
+    },
+    {
+      "type": "interactive",
+      "title": "Gioco: esposizione, posizione e copertura",
+      "order": 5,
+      "content": {
+        "type": "interactive",
+        "html": "<!doctype html>\n<html lang=\"it\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Gioco: esposizione, posizione e copertura</title>\n<style>\n:root{--a:#6d28d9;--ink:#1f2937;--mut:#64748b;--line:#e2e8f0}\n*{box-sizing:border-box}\nbody{margin:0;font-family:Inter,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#f1f5f9;padding:18px;line-height:1.45}\nh1{font-size:22px;margin:0 0 6px;color:#0f2a4a;border-left:6px solid var(--a);padding-left:10px}\nh2{font-size:17px;margin:4px 0 10px;color:#0f2a4a}\n.lead{color:#334155;margin:4px 0 14px}\n.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}\n.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}\n.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}\n.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}\nlabel{display:block;font-size:13px;color:#334155;margin:6px 0}\ninput,select,textarea{display:block;width:100%;margin-top:3px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;font-size:14px;background:#fff}\ntextarea{font-family:Menlo,Consolas,monospace;font-size:13px}\n.inline input,.inline select{display:inline-block;width:auto}\n.btn{background:var(--a);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer;font-size:14px;margin-top:8px}\n.btn.ghost{background:#fff;color:var(--a);border:1.5px solid var(--a)}\n.opt{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:8px;padding:9px;cursor:pointer;font:inherit;font-size:14px;text-align:center}\n.opt:hover{border-color:var(--a)}\n.opt.right{background:#dcfce7;border-color:#16a34a}.opt.wrong{background:#fee2e2;border-color:#dc2626}\n.pill{background:#e2e8f0;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}.pill.ok{background:#dcfce7;color:#166534}\n.res{padding:7px 10px;border-radius:8px;background:#f8fafc;margin:5px 0;font-size:14px;border:1px solid var(--line)}\n.good{background:#f0fdf4;border-color:#86efac;color:#14532d}.bad{background:#fef2f2;border-color:#fca5a5;color:#7f1d1d}\n.fb .good,.fb .bad{padding:10px;border-radius:8px;border:1px solid;margin-top:10px}\n.tip{background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:9px 11px;margin-top:10px;font-size:13.5px}\n.big{font-size:26px;font-weight:800}\ntable{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:5px 7px;text-align:right}th{background:#f1f5f9}\ntd.l,th.l{text-align:left}\n.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tab{border:1.5px solid var(--a);background:#fff;color:var(--a);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}.tab.on{background:var(--a);color:#fff}\n.hide{display:none}\nsvg text{font-family:inherit}\n</style></head><body>\n<h1>Gioco: esposizione, posizione e copertura</h1>\n\n<p class=\"lead\">Per ogni situazione: <b>che tipo di rischio di cambio</b>? (lo schema vincente: quotazione → esposizione → posizione → strumento).</p>\n<div class=\"card\" id=\"g\"><div class=\"row between\"><span class=\"pill\" id=\"pr\"></span><span class=\"pill ok\" id=\"sc\"></span></div><h2 id=\"q\"></h2><div class=\"grid3\" id=\"o\"></div><div class=\"fb\" id=\"fb\"></div><button class=\"btn\" id=\"nx\" style=\"display:none\">Prossima ➜</button></div>\n<script>\nconst Q=[\n['Atlántica vende a Chicago, incasso in USD tra 6 mesi.',['Transaccional','Contable','Económico'],0,'Operazione firmata e non ancora eseguita. Posizione larga in USD → teme il deprezzamento del dollaro → vendere USD a termine o comprare put.'],\n['Atlántica deve consolidare in euro il bilancio della filiale USA.',['Transaccional','Contable','Económico'],1,'Contable o de traslación: consolidamento dei bilanci di filiali in altre valute.'],\n['Attivi in USD 4 M, passivi in USD 6,5 M.',['Transaccional','Contable','Económico'],2,'Económico (posición abierta). −2,5 M USD = posición CORTA → la danneggia l\\'apprezzamento del dollaro. ⚠️ La soluzione consegnata diceva “contable”: scrivi económico e motiva.'],\n['Un\\'impresa ha più attivi che passivi in dollari. Che posizione ha?',['Larga: teme il deprezzamento del USD','Corta: teme l\\'apprezzamento del USD','Neutra'],0,'Attivi > passivi = larga → la danneggia la depreciación della valuta.'],\n['Attivi 5 M USD a 9 mesi, passivi 5 M USD a 3 mesi. Tra il mese 3 e il 9?',['Neutra','Larga di 5 M USD','Corta di 5 M USD'],1,'Desfase de vencimientos: dopo aver pagato i passivi restano gli attivi → posizione larga, teme il deprezzamento del USD.'],\n['Un importatore spagnolo pagherà 2 M USD tra 6 mesi. Come si copre?',['Vende USD a termine / compra put','Compra USD a termine / compra call','Non serve copertura'],1,'Posizione corta in USD: teme l\\'apprezzamento → comprar USD a plazo o call.'],\n['Temo che il cambio salga: futures?',['Compro futures','Vendo futures','Non si usano i futures'],0,'Regola: se temo che salga compro futures; se temo che scenda vendo futures.'],\n['Un\\'azione Apple quotata in dollari, posseduta da un residente in Spagna, è una divisa?',['Sì','No'],1,'No: azioni, obbligazioni, pagarés e letras NON sono divise. Divisa = depositi bancari in valuta e mezzi di pagamento che li muovono.'],\n];\nlet i=0,ok=0,d=false;const $=x=>document.getElementById(x);\nfunction r(){d=false;$('pr').textContent=(i+1)+' / '+Q.length;$('sc').textContent='Punti: '+ok;$('q').textContent=Q[i][0];$('fb').innerHTML='';$('nx').style.display='none';$('o').innerHTML='';Q[i][1].forEach((c,j)=>{const b=document.createElement('button');b.className='opt';b.textContent=c;b.onclick=()=>{if(d)return;d=true;$('o').children[Q[i][2]].classList.add('right');if(j===Q[i][2]){ok++;$('fb').innerHTML='<div class=\"good\">✅ '+Q[i][3]+'</div>'}else{b.classList.add('wrong');$('fb').innerHTML='<div class=\"bad\">❌ '+Q[i][3]+'</div>'}$('sc').textContent='Punti: '+ok;$('nx').style.display='inline-block'};$('o').appendChild(b)})}\n$('nx').onclick=()=>{i++;if(i<Q.length)r();else $('g').innerHTML='<h2>Risultato: '+ok+' / '+Q.length+'</h2><button class=\"btn\" onclick=\"location.reload()\">Ricomincia</button>'};r();\n</script>\n</body></html>",
+        "widgetType": "simulation"
+      },
+      "actions": [
+        {
+          "id": "a-da",
+          "type": "speech",
+          "text": "Allenati con le situazioni dei casi Atlántica e Órbigo."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Instrumentos de cobertura",
+      "order": 6,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-e0",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-db",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#6d28d9"
+            },
+            {
+              "id": "t-dc",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#6d28d9;font-weight:bold\">TEMA 4 · RIESGO DE CAMBIO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-dd",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Instrumentos de cobertura</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-de",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 170,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#6d28d9",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Strumento</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-df",
+              "type": "shape",
+              "left": 210,
+              "top": 112,
+              "width": 470,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#6d28d9",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Come funziona</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dg",
+              "type": "shape",
+              "left": 680,
+              "top": 112,
+              "width": 280,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#6d28d9",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Regola / nota</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dh",
+              "type": "shape",
+              "left": 40,
+              "top": 168,
+              "width": 170,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px;font-weight:bold\">Forward</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-di",
+              "type": "shape",
+              "left": 210,
+              "top": 168,
+              "width": 470,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Accordo OTC che fissa <b>oggi</b> il cambio di un'operazione futura</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dj",
+              "type": "shape",
+              "left": 680,
+              "top": 168,
+              "width": 280,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Elimina il rischio e anche il guadagno</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dk",
+              "type": "shape",
+              "left": 40,
+              "top": 224,
+              "width": 170,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px;font-weight:bold\">Futuros</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dl",
+              "type": "shape",
+              "left": 210,
+              "top": 224,
+              "width": 470,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Mercato organizzato, ajuste diario, cámara de compensación</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dm",
+              "type": "shape",
+              "left": 680,
+              "top": 224,
+              "width": 280,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Temo che salga → compro; che scenda → vendo</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dn",
+              "type": "shape",
+              "left": 40,
+              "top": 280,
+              "width": 170,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px;font-weight:bold\">Opciones</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-do",
+              "type": "shape",
+              "left": 210,
+              "top": 280,
+              "width": 470,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Diritto, non obbligo, di comprare (call) o vendere (put) a uno strike pagando una <b>prima</b></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dp",
+              "type": "shape",
+              "left": 680,
+              "top": 280,
+              "width": 280,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Importatore → call · Esportatore → put</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dq",
+              "type": "shape",
+              "left": 40,
+              "top": 336,
+              "width": 170,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px;font-weight:bold\">Swap de divisas</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dr",
+              "type": "shape",
+              "left": 210,
+              "top": 336,
+              "width": 470,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Scambio dei principali, ognuno paga gli interessi dell'altro, a scadenza si riscambiano allo stesso cambio iniziale</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ds",
+              "type": "shape",
+              "left": 680,
+              "top": 336,
+              "width": 280,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Copertura di lungo periodo; rischio di controparte</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dt",
+              "type": "shape",
+              "left": 40,
+              "top": 392,
+              "width": 170,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px;font-weight:bold\">FXA</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-du",
+              "type": "shape",
+              "left": 210,
+              "top": 392,
+              "width": 470,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Forward-forward: si liquida solo la <b>differenza</b>, senza scambiare divise</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dv",
+              "type": "shape",
+              "left": 680,
+              "top": 392,
+              "width": 280,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Positivo: paga la banca</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dw",
+              "type": "shape",
+              "left": 40,
+              "top": 448,
+              "width": 170,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px;font-weight:bold\">Break / range / participating fwd</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dx",
+              "type": "shape",
+              "left": 210,
+              "top": 448,
+              "width": 470,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Forward cancellabile · banda di cambi a costo zero · copre il 100% e condivide il guadagno</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-dy",
+              "type": "shape",
+              "left": 680,
+              "top": 448,
+              "width": 280,
+              "height": 56,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Derivati a plazo (A07, d. 8)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-dz",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 4 · Riesgo de cambio</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-e1",
+          "type": "spotlight",
+          "elementId": "s-dy",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-e2",
+          "type": "speech",
+          "text": "Gli strumenti di copertura. Il forward fissa oggi un cambio certo: elimina il rischio ma anche il possibile guadagno. Le opzioni proteggono e lasciano il guadagno, pagando una prima: l'importatore compra call, l'esportatore compra put."
+        },
+        {
+          "id": "a-e3",
+          "type": "speech",
+          "text": "Lo swap di divise è la traccia cinque della domanda aperta: scambio dei capitali, degli interessi, e riscambio finale allo stesso cambio iniziale. Il rischio principale è quello di controparte."
+        }
+      ]
+    },
+    {
+      "type": "interactive",
+      "title": "Laboratorio divise",
+      "order": 7,
+      "content": {
+        "type": "interactive",
+        "html": "<!doctype html>\n<html lang=\"it\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Laboratorio divise</title>\n<style>\n:root{--a:#6d28d9;--ink:#1f2937;--mut:#64748b;--line:#e2e8f0}\n*{box-sizing:border-box}\nbody{margin:0;font-family:Inter,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#f1f5f9;padding:18px;line-height:1.45}\nh1{font-size:22px;margin:0 0 6px;color:#0f2a4a;border-left:6px solid var(--a);padding-left:10px}\nh2{font-size:17px;margin:4px 0 10px;color:#0f2a4a}\n.lead{color:#334155;margin:4px 0 14px}\n.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}\n.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}\n.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}\n.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}\nlabel{display:block;font-size:13px;color:#334155;margin:6px 0}\ninput,select,textarea{display:block;width:100%;margin-top:3px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;font-size:14px;background:#fff}\ntextarea{font-family:Menlo,Consolas,monospace;font-size:13px}\n.inline input,.inline select{display:inline-block;width:auto}\n.btn{background:var(--a);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer;font-size:14px;margin-top:8px}\n.btn.ghost{background:#fff;color:var(--a);border:1.5px solid var(--a)}\n.opt{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:8px;padding:9px;cursor:pointer;font:inherit;font-size:14px;text-align:center}\n.opt:hover{border-color:var(--a)}\n.opt.right{background:#dcfce7;border-color:#16a34a}.opt.wrong{background:#fee2e2;border-color:#dc2626}\n.pill{background:#e2e8f0;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}.pill.ok{background:#dcfce7;color:#166534}\n.res{padding:7px 10px;border-radius:8px;background:#f8fafc;margin:5px 0;font-size:14px;border:1px solid var(--line)}\n.good{background:#f0fdf4;border-color:#86efac;color:#14532d}.bad{background:#fef2f2;border-color:#fca5a5;color:#7f1d1d}\n.fb .good,.fb .bad{padding:10px;border-radius:8px;border:1px solid;margin-top:10px}\n.tip{background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:9px 11px;margin-top:10px;font-size:13.5px}\n.big{font-size:26px;font-weight:800}\ntable{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:5px 7px;text-align:right}th{background:#f1f5f9}\ntd.l,th.l{text-align:left}\n.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tab{border:1.5px solid var(--a);background:#fff;color:var(--a);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}.tab.on{background:var(--a);color:#fff}\n.hide{display:none}\nsvg text{font-family:inherit}\n</style></head><body>\n<h1>Laboratorio divise</h1>\n\n<div class=\"tabs\">\n <button class=\"tab on\" data-t=\"ap\">Apprezzamento e fattura</button>\n <button class=\"tab\" data-t=\"fw\">Tipo forward</button>\n <button class=\"tab\" data-t=\"inf\">Inflazione (PPA) e tipo reale</button>\n <button class=\"tab\" data-t=\"hd\">Copertura: forward vs opzione</button>\n</div>\n\n<section id=\"ap\"><p class=\"lead\">Esercizio base del professore: fattura in USD, cambio quotato <b>USD per 1 €</b> (indiretto per la Spagna).</p>\n<div class=\"grid2\"><div class=\"card\">\n <label>Importo fattura (USD) <input id=\"fa\" type=\"number\" value=\"250000\"></label>\n <label>Cambio iniziale (USD/€) <input id=\"c0\" type=\"number\" value=\"1.08\" step=\"0.01\"></label>\n <label>Cambio finale (USD/€) <input id=\"c1\" type=\"number\" value=\"1.15\" step=\"0.01\"></label>\n</div><div class=\"card\" id=\"apo\"></div></div></section>\n\n<section id=\"fw\" class=\"hide\"><p class=\"lead\">TF = T<sub>A/B</sub> × (1 + i<sub>A</sub>·n/360) / (1 + i<sub>B</sub>·n/360), dove T<sub>A/B</sub> = unità di A per 1 unità di B e <b>i<sub>A</sub> va al numeratore</b>.</p>\n<div class=\"grid2\"><div class=\"card\">\n <label>Valuta A (numeratore della quotazione) <input id=\"na\" value=\"USD\"></label>\n <label>Valuta B (1 unità di…) <input id=\"nb\" value=\"EUR\"></label>\n <label>Spot T (A per 1 B) <input id=\"sp\" type=\"number\" value=\"1.10\" step=\"0.0001\"></label>\n <label>Tasso i_A (%) <input id=\"ia\" type=\"number\" value=\"5.40\" step=\"0.01\"></label>\n <label>Tasso i_B (%) <input id=\"ib\" type=\"number\" value=\"3.00\" step=\"0.01\"></label>\n <label>Giorni n <input id=\"nd\" type=\"number\" value=\"90\"></label>\n</div><div class=\"card\" id=\"fwo\"></div></div></section>\n\n<section id=\"inf\" class=\"hide\"><div class=\"grid2\"><div class=\"card\">\n <h2>PPA relativa</h2>\n <label>Spot S₀ (unità nazionali per 1 estera) <input id=\"s0\" type=\"number\" value=\"35\" step=\"0.01\"></label>\n <label>Inflazione paese nazionale (%) <input id=\"pn\" type=\"number\" value=\"30\" step=\"0.1\"></label>\n <label>Inflazione paese estero (%) <input id=\"pe\" type=\"number\" value=\"2\" step=\"0.1\"></label>\n <label>Anni (o frazione: 0,5 = 6 mesi) <input id=\"yr\" type=\"number\" value=\"1\" step=\"0.5\"></label>\n <div id=\"info\"></div>\n</div><div class=\"card\">\n <h2>Tipo de cambio real</h2>\n <label>Tn nominale <input id=\"tn\" type=\"number\" value=\"1.10\" step=\"0.0001\"></label>\n <label>D* deflattore paese estero <input id=\"ds\" type=\"number\" value=\"104.0\" step=\"0.1\"></label>\n <label>D deflattore paese nazionale <input id=\"dn\" type=\"number\" value=\"108.2\" step=\"0.1\"></label>\n <div id=\"treo\"></div>\n</div></div></section>\n\n<section id=\"hd\" class=\"hide\"><p class=\"lead\">Esportatore che <b>incassa</b> o importatore che <b>paga</b> in USD tra qualche mese. Cambio in <b>€ per 1 USD</b> (diretto). Valori = caso Atlántica, domanda 7.</p>\n<div class=\"grid2\"><div class=\"card\">\n <label>Ruolo <select id=\"role\"><option value=\"exp\">Esportatore (incassa USD) → teme deprezzamento USD → put</option><option value=\"imp\">Importatore (paga USD) → teme apprezzamento USD → call</option></select></label>\n <label>Importo (USD) <input id=\"amt\" type=\"number\" value=\"1500000\"></label>\n <label>Cambio forward (€/USD) <input id=\"fwd\" type=\"number\" value=\"0.920\" step=\"0.001\"></label>\n <label>Strike opzione (€/USD) <input id=\"k\" type=\"number\" value=\"0.940\" step=\"0.001\"></label>\n <label>Prima dell'opzione (€) <input id=\"pr\" type=\"number\" value=\"25000\"></label>\n <label>Strategia <select id=\"st\"><option value=\"combo\">Forward + opzione per partecipare (esportatore: call, caso Atlántica · importatore: put)</option><option value=\"fw\">Solo forward</option><option value=\"opt\">Solo opzione protettiva</option><option value=\"none\">Nessuna copertura</option></select></label>\n <label>Spot alla scadenza (€/USD) <input id=\"sT\" type=\"range\" min=\"0.80\" max=\"1.05\" step=\"0.005\" value=\"0.98\"><span id=\"sTv\"></span></label>\n</div><div class=\"card\"><div id=\"hdo\"></div><svg id=\"hg\" viewBox=\"0 0 420 220\" width=\"100%\"></svg></div></div></section>\n\n<script>\nconst $=id=>document.getElementById(id),v=id=>parseFloat($(id).value)||0;\nconst f=(x,d=2)=>Number(x).toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d});\ndocument.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');document.querySelectorAll('section').forEach(s=>s.classList.add('hide'));$(t.dataset.t).classList.remove('hide');});\nfunction ap(){\n const F=v('fa'),a=v('c0'),b=v('c1'),e0=F/a,e1=F/b,ch=(b-a)/a,inv0=1/a,inv1=1/b,chu=(inv1-inv0)/inv0;\n const eurUp=b>a;\n $('apo').innerHTML='<div class=\"res\">1) Valore iniziale = '+f(F,0)+' / '+a+' = <b>'+f(e0)+' €</b></div>'+\n '<div class=\"res\">2) Servono '+(eurUp?'più':'meno')+' dollari per 1 € → l\\'euro si <b>'+(eurUp?'apprezza':'deprezza')+'</b> del ('+b+' − '+a+') / '+a+' = <b>'+f(ch*100)+'%</b></div>'+\n '<div class=\"res\">Cambio inverso: 1/'+a+' = '+f(inv0,4)+' €/$ → 1/'+b+' = '+f(inv1,4)+' €/$ · il dollaro varia del <b>'+f(chu*100)+'%</b> (si '+(chu<0?'deprezza':'apprezza')+')</div>'+\n '<div class=\"res\">3) Nuovo valore = '+f(F,0)+' / '+b+' = <b>'+f(e1)+' €</b> (differenza '+f(e1-e0)+' €)</div>'+\n '<div class=\"res '+(eurUp?'bad':'good')+'\">4) <b>Esportatore</b> spagnolo (incassa $): '+(eurUp?'svantaggiato, riceve meno euro':'favorito, riceve più euro')+'</div>'+\n '<div class=\"res '+(eurUp?'good':'bad')+'\"><b>Importatore</b> spagnolo (paga $): '+(eurUp?'favorito, paga meno euro':'svantaggiato, paga più euro')+'</div>'+\n '<div class=\"tip\">⚠️ Chiediti sempre «quante unità di COSA per 1 unità di COSA?». Con USD/€ un numero più alto = euro più forte.</div>';\n}\nfunction fw(){\n const S=v('sp'),ia=v('ia')/100,ib=v('ib')/100,n=v('nd'),A=$('na').value,B=$('nb').value;\n const TF=S*(1+ia*n/360)/(1+ib*n/360);\n const prem=TF>S;\n $('fwo').innerHTML='<div class=\"res\">TF = '+S+' × (1 + '+f(ia,4)+'·'+n+'/360) / (1 + '+f(ib,4)+'·'+n+'/360)</div>'+\n '<div class=\"res good\"><span class=\"big\">TF = '+f(TF,4)+' '+A+'/'+B+'</span></div>'+\n '<div class=\"res\">Servono '+(prem?'più':'meno')+' '+A+' per 1 '+B+' a termine → '+B+' a <b>'+(prem?'premio':'sconto')+'</b> (si apprezza), '+A+' a <b>'+(prem?'sconto':'premio')+'</b>.</div>'+\n '<div class=\"tip\">Regola: la valuta con il <b>tasso più alto</b> quota a <b>sconto</b> a termine (si deprezza), per rendere indifferente l\\'investimento (parità dei tassi). Atlántica: 3 mesi 1,1066; 6 mesi 1,1130 USD/€.</div>';\n}\nfunction inf(){\n const S=v('s0'),pn=v('pn')/100,pe=v('pe')/100,y=v('yr');\n const S1=S*(1+pn*y)/(1+pe*y), dep=(S1-S)/S;\n $('info').innerHTML='<div class=\"res\">S₁ = S₀ × (1 + π_naz·t) / (1 + π_est·t) = '+S+' × '+f(1+pn*y,4)+' / '+f(1+pe*y,4)+' = <b>'+f(S1,4)+'</b></div>'+\n '<div class=\"res '+(S1>S?'bad':'good')+'\">Servono '+(S1>S?'più':'meno')+' unità nazionali per 1 estera: la moneta nazionale si <b>'+(S1>S?'deprezza':'apprezza')+'</b> ('+f(dep*100,1)+'% di unità in più; approssimazione: π_naz − π_est = '+f((pn-pe)*y*100,1)+' punti)</div>'+\n '<div class=\"tip\">Domanda sicura: «¿qué supone que un país tenga más inflación?» → per la PPA la sua moneta <b>se deprecia</b> (perde potere d\\'acquisto).</div>';\n const tr=v('tn')*v('ds')/v('dn');\n $('treo').innerHTML='<div class=\"res\">Tr = Tn × D* / D = '+v('tn')+' × '+v('ds')+' / '+v('dn')+' = <b>'+f(tr,4)+'</b></div><div class=\"res\">'+(tr<v('tn')?'Tr < Tn: in termini reali la valuta estera vale meno del nominale → i beni del paese estero sono più competitivi (caso Atlántica: euro più competitivo).':'Tr > Tn: in termini reali la valuta estera vale più del nominale.')+'</div>';\n}\nfunction hd(){\n const imp=$('role').value==='imp',Q=v('amt'),F=v('fwd'),K=v('k'),P=v('pr'),st=$('st').value;\n const val=s=>{ // euro result: exporter receives (+), importer pays (cost, shown positive)\n  if(st==='none')return Q*s;\n  if(st==='fw')return Q*F;\n  if(st==='combo'){return imp? Q*F - Math.max(0,K-s)*Q + P : Q*F + Math.max(0,s-K)*Q - P;}\n  // protective option: exporter put, importer call\n  if(imp)return Q*Math.min(s,K)+P;return Q*Math.max(s,K)-P;};\n const s=v('sT');$('sTv').textContent=' '+f(s,3)+' €/USD';\n const r=val(s);\n $('hdo').innerHTML='<div class=\"res good\"><span class=\"big\">'+(imp?'Costo':'Incasso')+' netto: '+f(r,0)+' €</span></div>'+\n  '<div class=\"res\">Senza copertura: '+f(Q*s,0)+' € · con forward: '+f(Q*F,0)+' €</div>'+\n  (st==='combo'?'<div class=\"res\">'+(imp?'Put':'Call')+' (strike '+K+'): '+((imp?s<K:s>K)?'si esercita, guadagno '+f(Math.abs(s-K)*Q,0)+' €':'non si esercita, si perde la prima')+' · prima '+f(P,0)+' €</div>':'')+\n  '<div class=\"tip\">'+(imp?'Importatore: teme l\\'apprezzamento del USD → compra USD a termine o una <b>call</b>.':'Esportatore: teme il deprezzamento del USD → vende USD a termine o compra una <b>put</b>.')+' Il forward elimina il rischio ma anche il guadagno; l\\'opzione protegge e lascia il guadagno, al costo della prima.</div>';\n const xs=[],lo=0.80,hi=1.05;for(let i=0;i<=50;i++)xs.push(lo+(hi-lo)*i/50);\n const lines=[['none','#94a3b8'],['fw','#6d28d9'],[st,'#b91c1c']];\n const all=[];lines.forEach(([k])=>{const save=$('st').value;$('st').value=k;xs.forEach(x=>all.push(val(x)));$('st').value=save;});\n const mn=Math.min(...all),mx=Math.max(...all),X=x=>30+380*(x-lo)/(hi-lo),Y=y=>190-170*(y-mn)/((mx-mn)||1);\n let g='<line x1=\"30\" x2=\"410\" y1=\"190\" y2=\"190\" stroke=\"#cbd5e1\"/>';\n lines.forEach(([k,col],j)=>{const save=$('st').value;$('st').value=k;let d='';xs.forEach((x,i)=>d+=(i?'L':'M')+X(x)+' '+Y(val(x)));$('st').value=save;g+='<path d=\"'+d+'\" fill=\"none\" stroke=\"'+col+'\" stroke-width=\"'+(j==2?3:2)+'\"'+(j==2?'':' stroke-dasharray=\"5 4\"')+'/>';});\n g+='<line x1=\"'+X(s)+'\" x2=\"'+X(s)+'\" y1=\"10\" y2=\"190\" stroke=\"#0f172a\" stroke-dasharray=\"2 3\"/><text x=\"30\" y=\"210\" font-size=\"11\">'+lo+'</text><text x=\"410\" y=\"210\" font-size=\"11\" text-anchor=\"end\">'+hi+' €/USD</text><text x=\"220\" y=\"210\" font-size=\"11\" text-anchor=\"middle\" fill=\"#475569\">grigio: senza · viola: forward · rosso: strategia scelta</text>';\n $('hg').innerHTML=g;\n}\ndocument.querySelectorAll('input,select').forEach(x=>x.addEventListener('input',()=>{ap();fw();inf();hd();}));ap();fw();inf();hd();\n</script>\n</body></html>",
+        "widgetType": "simulation"
+      },
+      "actions": [
+        {
+          "id": "a-e4",
+          "type": "speech",
+          "text": "Usa il laboratorio: calcola il forward del caso Atlántica e muovi il cursore del cambio per vedere quando conviene la call."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Verifica Tema 4 · stile esame",
+      "order": 8,
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "q1",
+            "type": "single",
+            "question": "Verdadero o falso? «Si un país tiene más inflación que otro, su moneda tiende a apreciarse.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "FALSO. Per la PPA tende a deprezzarsi, perché perde potere d'acquisto.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q2",
+            "type": "single",
+            "question": "Verdadero o falso? «Una empresa con más activos que pasivos en dólares tiene una posición corta.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "FALSO. È una posizione larga; la danneggia il deprezzamento del dollaro.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q3",
+            "type": "single",
+            "question": "Verdadero o falso? «La divisa con mayor tipo de interés cotiza con descuento en el mercado a plazo.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "analysis": "VERDADERO. Per la parità dei tassi il suo forward compensa il differenziale di interessi.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q4",
+            "type": "single",
+            "question": "Verdadero o falso? «Las acciones de Apple que posee un residente en España son divisas.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "FALSO. Azioni e obbligazioni non sono divise: lo sono i depositi bancari in valuta e i mezzi di pagamento.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q5",
+            "type": "single",
+            "question": "Un importador español que pagará en dólares dentro de 6 meses debe:",
+            "options": [
+              {
+                "label": "Vender dólares a plazo",
+                "value": "A"
+              },
+              {
+                "label": "Comprar dólares a plazo o una call sobre el dólar",
+                "value": "B"
+              },
+              {
+                "label": "Comprar una put",
+                "value": "C"
+              },
+              {
+                "label": "No hacer nada",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "Posizione corta in USD, teme l'apprezzamento del dollaro.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q6",
+            "type": "single",
+            "question": "Consolidar las cuentas de una filial en México genera riesgo de cambio:",
+            "options": [
+              {
+                "label": "Transaccional",
+                "value": "A"
+              },
+              {
+                "label": "Contable (de traslación)",
+                "value": "B"
+              },
+              {
+                "label": "Económico",
+                "value": "C"
+              },
+              {
+                "label": "De liquidación",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "Consolidamento = contable.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q7",
+            "type": "single",
+            "question": "Si el USD/EUR pasa de 1,25 a 1,10:",
+            "options": [
+              {
+                "label": "El euro se aprecia",
+                "value": "A"
+              },
+              {
+                "label": "El euro se deprecia y los exportadores europeos ganan competitividad",
+                "value": "B"
+              },
+              {
+                "label": "El dólar se deprecia",
+                "value": "C"
+              },
+              {
+                "label": "No cambia nada",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "Per 1 € ottengo meno dollari: l'euro si deprezza.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q8",
+            "type": "single",
+            "question": "La diferencia entre forward y futuro es que el futuro:",
+            "options": [
+              {
+                "label": "Es OTC",
+                "value": "A"
+              },
+              {
+                "label": "Cotiza en mercado organizado con ajuste diario y cámara de compensación",
+                "value": "B"
+              },
+              {
+                "label": "No tiene riesgo de mercado",
+                "value": "C"
+              },
+              {
+                "label": "Siempre acaba con entrega física",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "Il futuro è standardizzato e negoziato in mercato organizzato.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q9",
+            "type": "single",
+            "question": "1,10 USD/€, i_USD = 5,40%, i_EUR = 3,00%. El forward a 3 meses es:",
+            "options": [
+              {
+                "label": "1,0934 USD/€",
+                "value": "A"
+              },
+              {
+                "label": "1,1000 USD/€",
+                "value": "B"
+              },
+              {
+                "label": "1,1066 USD/€",
+                "value": "C"
+              },
+              {
+                "label": "1,1264 USD/€",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "analysis": "1,10 × (1 + 0,054·90/360) / (1 + 0,03·90/360) = 1,1066: euro a premio.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q10",
+            "type": "short_answer",
+            "question": "1 € = 1,08 USD y pasa a 1,15 USD. Una empresa tiene una factura de 250.000 USD. ¿Qué moneda se aprecia, en qué porcentaje, y quién sale perjudicado?",
+            "analysis": "Valor inicial 250.000/1,08 = 231.481,48 €; final 250.000/1,15 = 217.391,30 €. El euro se aprecia un (1,15−1,08)/1,08 = 6,48% y el dólar se deprecia un 6,09% (0,9259 → 0,8696 €/$). Sale perjudicado el exportador español que cobra en dólares (recibe 14.090 € menos) y favorecido el importador que paga en dólares.",
+            "commentPrompt": "Valor inicial 250.000/1,08 = 231.481,48 €; final 250.000/1,15 = 217.391,30 €. El euro se aprecia un (1,15−1,08)/1,08 = 6,48% y el dólar se deprecia un 6,09% (0,9259 → 0,8696 €/$). Sale perjudicado el exportador español que cobra en dólares (recibe 14.090 € menos) y favorecido el importador que paga en dólares.",
+            "hasAnswer": false,
+            "points": 2
+          },
+          {
+            "id": "q11",
+            "type": "short_answer",
+            "question": "Explica el funcionamiento, ventajas y riesgos de un swap de divisas.",
+            "analysis": "Contrato OTC en el que dos partes intercambian el principal inicial en dos monedas al tipo de contado, se pagan los intereses (fijos o variables) en la moneda recibida y al vencimiento se devuelven los principales al mismo tipo de cambio inicial. Ventajas: cobertura del riesgo de cambio a medio-largo plazo y acceso a financiación en divisa más barata aprovechando la ventaja de cada parte en su mercado. Riesgos: de contraparte (impago, típico OTC), de mercado (tipos de interés y de cambio) y menor liquidez si se quiere salir antes.",
+            "commentPrompt": "Contrato OTC en el que dos partes intercambian el principal inicial en dos monedas al tipo de contado, se pagan los intereses (fijos o variables) en la moneda recibida y al vencimiento se devuelven los principales al mismo tipo de cambio inicial. Ventajas: cobertura del riesgo de cambio a medio-largo plazo y acceso a financiación en divisa más barata aprovechando la ventaja de cada parte en su mercado. Riesgos: de contraparte (impago, típico OTC), de mercado (tipos de interés y de cambio) y menor liquidez si se quiere salir antes.",
+            "hasAnswer": false,
+            "points": 2
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "a-e5",
+          "type": "speech",
+          "text": "Verifica finale sul rischio di cambio."
+        }
+      ]
+    }
+  ],
+  "mediaIndex": {}
+}

@@ -131,4 +131,10 @@ export interface StandalonePlayerConfig {
    * workflow. Omitted when the exporting host provides none.
    */
   classroomUrl?: string;
+  /**
+   * Read lines that carry no narration file aloud with the browser's own
+   * speech synthesis, in this BCP 47 language (e.g. `it-IT`). Absent: such
+   * lines play on the reading timer with captions only.
+   */
+  browserSpeechLang?: string;
 }

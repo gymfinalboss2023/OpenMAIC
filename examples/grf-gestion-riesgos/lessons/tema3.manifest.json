@@ -1,0 +1,2446 @@
+{
+  "formatVersion": 1,
+  "exportedAt": "2026-12-19T12:00:00.000Z",
+  "appVersion": "grf-lessons-1.0",
+  "stage": {
+    "name": "GRF · Tema 3 · Gestión del riesgo de mercado (VaR)",
+    "description": "Rischio sistematico e specifico, tipi di rischio di mercato, sensibilità, VaR (interpretazione, parametrico, storico, Monte Carlo), confronto tra metodi, VaR di portafoglio, CeR, RORAC, stress test e backtesting, coperture. Con il laboratorio VaR per l'esercizio d'esame.",
+    "language": "Italiano, con i termini tecnici in spagnolo usati all'esame",
+    "createdAt": 1797681600000,
+    "updatedAt": 1797681600000
+  },
+  "agents": [
+    {
+      "name": "Prof. Riesgos",
+      "role": "teacher",
+      "persona": "Docente di Gestión de Riesgos Financieros (Universidad de León). Spiega in italiano usando i termini spagnoli dell'esame, insiste su calcolo + interpretazione e sulle trappole tipiche.",
+      "avatar": "/avatars/teacher.png",
+      "color": "#1d4ed8",
+      "priority": 10
+    },
+    {
+      "name": "Compagno curioso",
+      "role": "student",
+      "persona": "Studente che prepara lo stesso esame e fa le domande che farebbe chi studia per la prima volta.",
+      "avatar": "/avatars/curious.png",
+      "color": "#0284c7",
+      "priority": 5
+    }
+  ],
+  "scenes": [
+    {
+      "type": "slide",
+      "title": "Gestión del riesgo de mercado: el VaR",
+      "order": 0,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-84",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-7v",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 562.5,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f2a4a"
+            },
+            {
+              "id": "s-7w",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 14,
+              "height": 562.5,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b45309"
+            },
+            {
+              "id": "t-7x",
+              "type": "text",
+              "left": 70,
+              "top": 60,
+              "width": 860,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:15px;letter-spacing:3px;color:#93c5fd;font-weight:bold\">GESTIÓN DE RIESGOS FINANCIEROS · TEMA 3</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-7y",
+              "type": "text",
+              "left": 70,
+              "top": 100,
+              "width": 860,
+              "height": 120,
+              "rotate": 0,
+              "content": "<p style=\"font-size:44px;font-weight:bold;line-height:1.15\">Gestión del riesgo de mercado: el VaR</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-7z",
+              "type": "text",
+              "left": 70,
+              "top": 230,
+              "width": 860,
+              "height": 60,
+              "rotate": 0,
+              "content": "<p style=\"font-size:19px;color:#cbd5e1\">Quanto posso perdere per i movimenti dei prezzi? Il tema dell'esercizio che “ci sarà sicuramente”.</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "s-80",
+              "type": "shape",
+              "left": 70,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Esercizio al 100%</p><p style=\"font-size:14px;color:#e2e8f0\">VaR histórico + paramétrico sullo stesso caso, con orizzonte t</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-81",
+              "type": "shape",
+              "left": 288.5,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Domanda sicura</p><p style=\"font-size:14px;color:#e2e8f0\">Confronto: quale metodo è migliore e perché?</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-82",
+              "type": "shape",
+              "left": 507,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Interpretazione</p><p style=\"font-size:14px;color:#e2e8f0\">«VaR al 95% di 1.900 €: cosa significa?»</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-83",
+              "type": "shape",
+              "left": 725.5,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Domanda aperta</p><p style=\"font-size:14px;color:#e2e8f0\">Traccia 2: rischio di mercato · Traccia 3: metodi VaR</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-85",
+          "type": "speech",
+          "text": "Questo è il tema più importante per gli esercizi. Il professore ha detto senza esitazione che il VaR ci sarà sicuramente."
+        },
+        {
+          "id": "a-86",
+          "type": "spotlight",
+          "elementId": "s-80",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-87",
+          "type": "speech",
+          "text": "Ti chiederà di calcolare sia il VaR storico, con una tabella di rendimenti già ordinati, sia il parametrico, con media e deviazione standard. Monte Carlo no: solo teoria."
+        },
+        {
+          "id": "a-88",
+          "type": "spotlight",
+          "elementId": "s-81",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-89",
+          "type": "speech",
+          "text": "Subito dopo, quasi certamente, domande di confronto: perché i due risultati sono diversi, e quale metodo è migliore."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Concetto e tipi di rischio di mercato",
+      "order": 1,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-8h",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-8a",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b45309"
+            },
+            {
+              "id": "t-8b",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#b45309;font-weight:bold\">TEMA 3 · RIESGO DE MERCADO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-8c",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Concetto e tipi di rischio di mercato</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-8d",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 453,
+              "height": 190,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fef2f2",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fca5a5"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b91c1c;margin-bottom:6px\">Sistemático (de mercado)</p><p style=\"font-size:15px\">Dipende da fattori macro (crisi, tassi, inflazione, borsa, cambio).</p><p style=\"font-size:15px\"><b>NON</b> si elimina diversificando.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-8e",
+              "type": "shape",
+              "left": 507,
+              "top": 112,
+              "width": 453,
+              "height": 190,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdf4",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#86efac"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#15803d;margin-bottom:6px\">Específico (no sistemático)</p><p style=\"font-size:15px\">Riguarda la singola impresa o settore (risultati di GM).</p><p style=\"font-size:15px\">Si <b>elimina con la diversificación</b>: resta solo il sistematico.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-8f",
+              "type": "shape",
+              "left": 40,
+              "top": 316,
+              "width": 920,
+              "height": 196,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#b45309;margin-bottom:6px\">⭐ DA RICORDARE</p><p style=\"font-size:14px\"><b>Definizione</b>: perdite su posizioni in e fuori bilancio per <b>variaciones adversas de los precios de mercado</b>. Tipi: <b>tipo de interés</b>, <b>tipo de cambio</b>, <b>acciones</b>, <b>mercancías</b> (commodities).</p><p style=\"font-size:14px\">Investitore spagnolo con azioni General Motors: Bolsa de NY = sistemático · cambio EUR/USD = sistemático · risultati di GM = específico.</p><p style=\"font-size:14px\">Sensibilità di un bond (10 anni, cedola 5%): tasso al 6% → 926,40 € (−7,4%); al 4% → 1.081,11 € (+8,1%). Relazione inversa + convexidad.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-8g",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 3 · Riesgo de mercado</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-8i",
+          "type": "spotlight",
+          "elementId": "s-8d",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-8j",
+          "type": "speech",
+          "text": "Il rischio di mercato si divide in sistematico, che dipende dall'economia nel suo insieme e non si elimina diversificando, e specifico, che riguarda la singola impresa e si elimina con la diversificazione."
+        },
+        {
+          "id": "a-8k",
+          "type": "spotlight",
+          "elementId": "s-8f",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-8l",
+          "type": "speech",
+          "text": "Questa è anche la traccia due della domanda aperta: definizione, sistematico contro specifico, e i quattro tipi: tassi, cambio, azioni e materie prime."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Il VaR: definizione e interpretazione",
+      "order": 2,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-8t",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-8m",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b45309"
+            },
+            {
+              "id": "t-8n",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#b45309;font-weight:bold\">TEMA 3 · RIESGO DE MERCADO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-8o",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Il VaR: definizione e interpretazione</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "t-8p",
+              "type": "text",
+              "left": 40,
+              "top": 112,
+              "width": 540,
+              "height": 400,
+              "rotate": 0,
+              "content": "<p style=\"font-size:17px;margin-bottom:8px\"><span style=\"color:#94a3b8\">●</span>&nbsp; <b>VaR (Valor en Riesgo)</b>: la <b>máxima pérdida estimada</b> su un <b>horizonte temporal</b> con un dato <b>nivel de confianza</b>, in condizioni normali di mercato.</p><p style=\"font-size:17px;margin-bottom:8px\"><span style=\"color:#94a3b8\">●</span>&nbsp; «VaR de 50 M€ a 1 día al 95%» = la probabilità di perdere <b>più</b> di 50 M€ nelle prossime 24 ore è del 5% (circa 1 giorno su 20).</p><p style=\"font-size:17px;margin-bottom:8px\"><span style=\"color:#94a3b8\">●</span>&nbsp; Parametri: orizzonte 1, 10, 22, 65 giorni · confidenza 95–99% · metodo histórico, analítico, Montecarlo.</p><p style=\"font-size:17px;margin-bottom:8px\"><span style=\"color:#94a3b8\">●</span>&nbsp; Basilea / BdE: VaR obbligatorio, <b>calcolo giornaliero, percentil 99, 10 giorni, ≥ 1 anno di dati</b>.</p><p style=\"font-size:17px;margin-bottom:8px\"><span style=\"color:#94a3b8\">●</span>&nbsp; Limiti: non dice quanto si perde oltre la soglia (→ <b>Expected Shortfall</b>), ipotesi di normalità, il passato può non ripetersi, ignora la liquidità.</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "s-8q",
+              "type": "shape",
+              "left": 600,
+              "top": 112,
+              "width": 360,
+              "height": 230,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdf4",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#86efac"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#15803d;margin-bottom:6px\">✍️ COME RISPONDERE</p><p style=\"font-size:15px\">«VaR al 95% = 1.900 €» → con un 95% de confianza la pérdida no superará 1.900 € en el horizonte indicado; existe un 5% de probabilidad de perder 1.900 € o más.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-8r",
+              "type": "shape",
+              "left": 600,
+              "top": 356,
+              "width": 360,
+              "height": 156,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fef2f2",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fca5a5"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#b91c1c;margin-bottom:6px\">⚠️ TRAPPOLA</p><p style=\"font-size:15px\">Il VaR <b>non</b> è la perdita massima assoluta! «Nunca se perderán más de…» → FALSO.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-8s",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 3 · Riesgo de mercado</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-8u",
+          "type": "spotlight",
+          "elementId": "t-8p",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-8v",
+          "type": "speech",
+          "text": "Il VaR è la perdita massima stimata, in un certo orizzonte e con un certo livello di confidenza."
+        },
+        {
+          "id": "a-8w",
+          "type": "spotlight",
+          "elementId": "s-8q",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-8x",
+          "type": "speech",
+          "text": "Ecco come rispondere alla domanda interpretativa del professore: con il novantacinque per cento di confidenza la perdita non supererà millenovecento euro; c'è un cinque per cento di probabilità di perdere quella cifra o di più."
+        },
+        {
+          "id": "a-8y",
+          "type": "spotlight",
+          "elementId": "s-8r",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-8z",
+          "type": "speech",
+          "text": "E la trappola classica: il VaR non è la perdita massima assoluta."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "VaR paramétrico e histórico: come si calcolano",
+      "order": 3,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-96",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-90",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b45309"
+            },
+            {
+              "id": "t-91",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#b45309;font-weight:bold\">TEMA 3 · RIESGO DE MERCADO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-92",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">VaR paramétrico e histórico: come si calcolano</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-93",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 430,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#0f172a",
+              "text": {
+                "content": "<p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">PARAMÉTRICO (ANALÍTICO)</p><p style=\"font-size:18px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">VaR = (R̄ − z·σ) · P</p><p style=\"font-size:14px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">z: 95% → 1,645 (1,65)  99% → 2,326 (2,33)</p><p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">ORIZZONTE t GIORNI</p><p style=\"font-size:18px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">VaR_t = (t·R̄ − z·σ·√t) · P</p><p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">HISTÓRICO</p><p style=\"font-size:16px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">ordina dal peggiore → percentile</p><p style=\"font-size:15px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">100 dati, 95% → 5° peggiore</p><p style=\"font-size:15px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">200 dati, 95% → 10° peggiore</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#e2e8f0",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-94",
+              "type": "shape",
+              "left": 490,
+              "top": 112,
+              "width": 470,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#1d4ed8;margin-bottom:6px\">🧮 CASO SVOLTO</p><p style=\"font-size:13.5px\">500 azioni XYZ a 40 $ = 20.000 $; R = 3,5%; σ = 8,23%; 95%:</p><p style=\"font-size:13.5px\">VaR = (0,035 − 1,65 × 0,0823) × 20.000 = −0,1008 × 20.000 = <b>−2.016 $</b></p><p style=\"font-size:13.5px\">Repsol 100.000 € (μ 0,09%, σ 0,87%): <b>−1.345,50 €</b> · Telefónica (μ 0,08%, σ 1,07%): <b>−1.685,50 €</b> → più rischio con Telefónica.</p><p style=\"font-size:13.5px\">IBEX mensile μ = 1,02%, σ = 5,65%: VaR 95% = 1,02 − 1,65·5,65 = <b>−8,30%</b>; 99% = <b>−11,98%</b>.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-95",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 3 · Riesgo de mercado</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-97",
+          "type": "spotlight",
+          "elementId": "s-93",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-98",
+          "type": "speech",
+          "text": "Il parametrico usa la normale: media meno z per sigma, moltiplicato per il valore del portafoglio. Per un orizzonte di t giorni, la media si moltiplica per t e la sigma per la radice di t."
+        },
+        {
+          "id": "a-99",
+          "type": "speech",
+          "text": "Lo storico invece ordina i rendimenti dal peggiore al migliore e prende il percentile: con cento dati al novantacinque per cento, la soglia del peggior cinque per cento."
+        },
+        {
+          "id": "a-9a",
+          "type": "spotlight",
+          "elementId": "s-94",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-9b",
+          "type": "speech",
+          "text": "Guarda gli esempi delle attività del corso, poi li rifarai nel laboratorio."
+        }
+      ]
+    },
+    {
+      "type": "interactive",
+      "title": "Laboratorio VaR: histórico vs paramétrico",
+      "order": 4,
+      "content": {
+        "type": "interactive",
+        "html": "<!doctype html>\n<html lang=\"it\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Laboratorio VaR: histórico vs paramétrico</title>\n<style>\n:root{--a:#b45309;--ink:#1f2937;--mut:#64748b;--line:#e2e8f0}\n*{box-sizing:border-box}\nbody{margin:0;font-family:Inter,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#f1f5f9;padding:18px;line-height:1.45}\nh1{font-size:22px;margin:0 0 6px;color:#0f2a4a;border-left:6px solid var(--a);padding-left:10px}\nh2{font-size:17px;margin:4px 0 10px;color:#0f2a4a}\n.lead{color:#334155;margin:4px 0 14px}\n.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}\n.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}\n.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}\n.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}\nlabel{display:block;font-size:13px;color:#334155;margin:6px 0}\ninput,select,textarea{display:block;width:100%;margin-top:3px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;font-size:14px;background:#fff}\ntextarea{font-family:Menlo,Consolas,monospace;font-size:13px}\n.inline input,.inline select{display:inline-block;width:auto}\n.btn{background:var(--a);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer;font-size:14px;margin-top:8px}\n.btn.ghost{background:#fff;color:var(--a);border:1.5px solid var(--a)}\n.opt{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:8px;padding:9px;cursor:pointer;font:inherit;font-size:14px;text-align:center}\n.opt:hover{border-color:var(--a)}\n.opt.right{background:#dcfce7;border-color:#16a34a}.opt.wrong{background:#fee2e2;border-color:#dc2626}\n.pill{background:#e2e8f0;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}.pill.ok{background:#dcfce7;color:#166534}\n.res{padding:7px 10px;border-radius:8px;background:#f8fafc;margin:5px 0;font-size:14px;border:1px solid var(--line)}\n.good{background:#f0fdf4;border-color:#86efac;color:#14532d}.bad{background:#fef2f2;border-color:#fca5a5;color:#7f1d1d}\n.fb .good,.fb .bad{padding:10px;border-radius:8px;border:1px solid;margin-top:10px}\n.tip{background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:9px 11px;margin-top:10px;font-size:13.5px}\n.big{font-size:26px;font-weight:800}\ntable{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:5px 7px;text-align:right}th{background:#f1f5f9}\ntd.l,th.l{text-align:left}\n.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tab{border:1.5px solid var(--a);background:#fff;color:var(--a);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}.tab.on{background:var(--a);color:#fff}\n.hide{display:none}\nsvg text{font-family:inherit}\n</style></head><body>\n<h1>Laboratorio VaR: histórico vs paramétrico</h1>\n\n<p class=\"lead\">L'esercizio che esce <b>sicuramente</b>. Inserisci i rendimenti (in %) e il valore del portafoglio. Valori iniziali = <b>Ejercicio 1</b> del riassunto (20 giorni, 100.000 €).</p>\n<div class=\"grid2\">\n<div class=\"card\">\n <label>Rendimenti diari in % (separati da spazio, virgola decimale ok)\n <textarea id=\"r\" rows=\"4\">0,8 -1,2 0,5 1,9 -0,4 -2,6 0,3 1,1 -0,7 0,2 -3,4 1,5 0,6 -0,9 0,4 2,2 -1,6 0,9 -0,3 1,7</textarea></label>\n <div class=\"row\">\n  <label style=\"flex:1\">Valore portafoglio (€) <input id=\"P\" type=\"number\" value=\"100000\"></label>\n  <label style=\"flex:1\">Orizzonte t (giorni) <input id=\"t\" type=\"number\" value=\"10\"></label>\n </div>\n <div class=\"row\">\n  <label style=\"flex:1\">Valori z <select id=\"zt\"><option value=\"x\">esatti (1,645 · 2,326)</option><option value=\"s\">tabella slide (1,65 · 2,3)</option></select></label>\n  <label style=\"flex:1\">Percentile storico <select id=\"pm\"><option value=\"inc\">PERCENTIL.INC (Excel)</option><option value=\"k\">k-esimo peggiore (n·(1−c))</option></select></label>\n </div>\n <button class=\"btn ghost\" id=\"rnd\">Genera 100 rendimenti con code grasse</button>\n <button class=\"btn ghost\" id=\"ex\">Ripristina esempio</button>\n <svg id=\"h\" viewBox=\"0 0 460 210\" width=\"100%\" style=\"margin-top:10px\"></svg>\n</div>\n<div class=\"card\" id=\"o\"></div>\n</div>\n<div class=\"card\"><h2>Rendimenti ordinati dal peggiore</h2><div id=\"sorted\" style=\"font-family:Menlo,monospace;font-size:12.5px;line-height:1.8\"></div></div>\n<script>\nconst $=id=>document.getElementById(id);\nconst f=(x,d=2)=>Number(x).toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d});\nconst EX=$('r').value;\nfunction parse(){return $('r').value.trim().split(/\\s+|;/).map(s=>parseFloat(s.replace(',','.'))).filter(x=>!isNaN(x)).map(x=>x/100);}\nfunction pinc(sorted,p){const n=sorted.length,h=(n-1)*p,lo=Math.floor(h);return sorted[lo]+(h-lo)*((sorted[lo+1]??sorted[lo])-sorted[lo]);}\nfunction run(){\n const R=parse(),n=R.length; if(n<5){$('o').innerHTML='<p class=\"bad\">Inserisci almeno 5 rendimenti.</p>';return;}\n const P=+$('P').value||0,t=+$('t').value||1,exact=$('zt').value==='x';\n const z95=exact?1.645:1.65,z99=exact?2.326:2.3;\n const m=R.reduce((a,b)=>a+b,0)/n,s=Math.sqrt(R.reduce((a,r)=>a+(r-m)**2,0)/(n-1));\n const sk=n/((n-1)*(n-2))*R.reduce((a,r)=>a+((r-m)/s)**3,0), ku=R.reduce((a,r)=>a+((r-m)/s)**4,0)/n-3;\n const S=[...R].sort((a,b)=>a-b);\n const hist=c=>{if($('pm').value==='inc')return pinc(S,1-c);const k=Math.max(1,Math.round(n*(1-c)));return S[k-1];};\n const h95=hist(0.95),h99=hist(0.99), p95=m-z95*s,p99=m-z99*s, p99t=m*t-z99*s*Math.sqrt(t);\n const eur=x=>f(Math.abs(x*P),0)+' €';\n let o='<h2>1 · Media e desviación típica</h2>';\n o+='<div class=\"res\">n = '+n+' · R̄ = Σ R / n = <b>'+f(m*100,3)+'%</b></div>';\n o+='<div class=\"res\">σ = √[Σ(R−R̄)² / (n−1)] = <b>'+f(s*100,4)+'%</b></div>';\n o+='<div class=\"res\">Asimetría = '+f(sk)+' · Curtosis (exceso) = '+f(ku)+'</div>';\n o+='<h2>2 · VaR paramétrico = (R̄ − z·σ) · P</h2>';\n o+='<div class=\"res\">95%: ('+f(m*100,3)+'% − '+z95+' × '+f(s*100,3)+'%) × P = '+f(p95*100,3)+'% → <b>'+eur(p95)+'</b></div>';\n o+='<div class=\"res\">99%: ('+f(m*100,3)+'% − '+z99+' × '+f(s*100,3)+'%) × P = '+f(p99*100,3)+'% → <b>'+eur(p99)+'</b></div>';\n o+='<h2>3 · VaR histórico (percentile)</h2>';\n o+='<div class=\"res\">95%: '+f(h95*100,3)+'% → <b>'+eur(h95)+'</b> · 99%: '+f(h99*100,3)+'% → <b>'+eur(h99)+'</b></div>';\n o+='<div class=\"res\" style=\"font-size:12.5px\">'+($('pm').value==='inc'?'PERCENTIL.INC interpola tra le osservazioni ordinate.':'Regola semplice: con n = '+n+', al 95% prendo il '+Math.max(1,Math.round(n*0.05))+'° peggiore; al 99% il '+Math.max(1,Math.round(n*0.01))+'° peggiore (su 100 dati: 5° e 1°; su 200: 10° e 2°).')+'</div>';\n o+='<h2>4 · Orizzonte '+t+' giorni (99%)</h2>';\n o+='<div class=\"res\">(t·R̄ − z·σ·√t) · P = ('+t+'×'+f(m*100,3)+'% − '+z99+'×'+f(s*100,3)+'%×√'+t+') → <b>'+eur(p99t)+'</b></div>';\n const histBigger=Math.abs(h99)>Math.abs(p99);\n o+='<h2>5 · Interpretazione (da scrivere!)</h2>';\n o+='<div class=\"res good\">«Con un 95% de confianza, la cartera no perderá más de <b>'+eur(p95)+'</b> (paramétrico) / <b>'+eur(h95)+'</b> (histórico) en un día; solo 1 día de cada 20 la pérdida será mayor.»</div>';\n o+='<div class=\"tip\"><b>Confronto</b>: al 99% lo storico è '+(histBigger?'<b>più alto</b> del parametrico → code più grasse/asimmetria negativa: la normale sottostima le perdite estreme, conviene fidarsi dello storico (+ stress test).':'<b>più basso</b> del parametrico → nel periodo osservato le perdite estreme sono state meno frequenti della normale (o ci sono pochi dati).')+(n<250?' Con soli '+n+' dati lo storico al 99% dipende da 1–2 osservazioni: poco affidabile (Basilea chiede ≥ 1 anno).':'')+'</div>';\n $('o').innerHTML=o;\n $('sorted').innerHTML=S.map((x,i)=>{const k95=Math.max(1,Math.round(n*0.05)),k99=Math.max(1,Math.round(n*0.01));const st=i<k99?'background:#fecaca':i<k95?'background:#fde68a':'';return '<span style=\"padding:2px 5px;border-radius:4px;'+st+'\">'+(i+1)+') '+f(x*100,2)+'%</span>';}).join(' ');\n // histogram\n const bins=12,lo=S[0],hi=S[n-1],w=(hi-lo)/bins||1,c=Array(bins).fill(0);R.forEach(x=>c[Math.min(bins-1,Math.floor((x-lo)/w))]++);\n const mx=Math.max(...c),X=x=>20+420*(x-lo)/(hi-lo||1),H=170;\n let g='';c.forEach((k,i)=>{const x0=X(lo+i*w),x1=X(lo+(i+1)*w);g+='<rect x=\"'+x0+'\" y=\"'+(H-150*k/mx)+'\" width=\"'+Math.max(1,x1-x0-2)+'\" height=\"'+(150*k/mx)+'\" fill=\"#fcd34d\"/>';});\n let pth='';for(let i=0;i<=80;i++){const x=lo+(hi-lo)*i/80,y=Math.exp(-((x-m)**2)/(2*s*s))/(s*Math.sqrt(2*Math.PI))*n*w;pth+=(i?'L':'M')+X(x)+' '+(H-150*y/mx);}\n g+='<path d=\"'+pth+'\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2\"/>';\n [[p95,'#1d4ed8','P95'],[h95,'#b91c1c','H95']].forEach(([v,col,lab],j)=>{if(v>=lo&&v<=hi)g+='<line x1=\"'+X(v)+'\" x2=\"'+X(v)+'\" y1=\"10\" y2=\"'+H+'\" stroke=\"'+col+'\" stroke-dasharray=\"4 3\"/><text x=\"'+X(v)+'\" y=\"'+(22+j*14)+'\" font-size=\"11\" fill=\"'+col+'\" text-anchor=\"middle\">'+lab+'</text>';});\n g+='<line x1=\"20\" x2=\"440\" y1=\"'+H+'\" y2=\"'+H+'\" stroke=\"#94a3b8\"/><text x=\"20\" y=\"'+(H+16)+'\" font-size=\"11\">'+f(lo*100,1)+'%</text><text x=\"440\" y=\"'+(H+16)+'\" font-size=\"11\" text-anchor=\"end\">'+f(hi*100,1)+'%</text><text x=\"230\" y=\"'+(H+32)+'\" font-size=\"11\" text-anchor=\"middle\" fill=\"#475569\">istogramma (giallo) · normale con μ, σ (blu)</text>';\n $('h').innerHTML=g;\n}\n$('rnd').onclick=()=>{const a=[];for(let i=0;i<100;i++){let u=0;for(let j=0;j<6;j++)u+=Math.random();u=(u-3)*0.9;if(Math.random()<0.06)u*=3;a.push(f(0.05+u,2));}$('r').value=a.join(' ');run();};\n$('ex').onclick=()=>{$('r').value=EX;run();};\ndocument.querySelectorAll('input,select,textarea').forEach(x=>x.addEventListener('input',run));run();\n</script>\n</body></html>",
+        "widgetType": "simulation"
+      },
+      "actions": [
+        {
+          "id": "a-9c",
+          "type": "speech",
+          "text": "Ecco il laboratorio. Parti dall'esercizio uno del riassunto, poi genera cento rendimenti con code grasse e osserva come lo storico al novantanove per cento supera il parametrico."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Tre metodi a confronto",
+      "order": 5,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-a6",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-9d",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b45309"
+            },
+            {
+              "id": "t-9e",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#b45309;font-weight:bold\">TEMA 3 · RIESGO DE MERCADO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-9f",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Tre metodi a confronto</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-9g",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 140,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b45309",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\"></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9h",
+              "type": "shape",
+              "left": 180,
+              "top": 112,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b45309",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Histórico</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9i",
+              "type": "shape",
+              "left": 440,
+              "top": 112,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b45309",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Paramétrico (V-CV)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9j",
+              "type": "shape",
+              "left": 700,
+              "top": 112,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b45309",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Montecarlo</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9k",
+              "type": "shape",
+              "left": 40,
+              "top": 158,
+              "width": 140,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Idea</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9l",
+              "type": "shape",
+              "left": 180,
+              "top": 158,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Applica i rendimenti realmente osservati e prende il percentile</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9m",
+              "type": "shape",
+              "left": 440,
+              "top": 158,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Normalità: VaR da μ, σ e correlazioni</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9n",
+              "type": "shape",
+              "left": 700,
+              "top": 158,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Migliaia di scenari casuali</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9o",
+              "type": "shape",
+              "left": 40,
+              "top": 204,
+              "width": 140,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Ipotesi</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9p",
+              "type": "shape",
+              "left": 180,
+              "top": 204,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Nessuna distribuzione</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9q",
+              "type": "shape",
+              "left": 440,
+              "top": 204,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Normale e indipendente</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9r",
+              "type": "shape",
+              "left": 700,
+              "top": 204,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Flessibile (dipende dal modello)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9s",
+              "type": "shape",
+              "left": 40,
+              "top": 250,
+              "width": 140,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Pro</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9t",
+              "type": "shape",
+              "left": 180,
+              "top": 250,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Realista, cattura asimmetria e code; ok per opzioni</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9u",
+              "type": "shape",
+              "left": 440,
+              "top": 250,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Rapidissimo, semplice, si aggrega facilmente</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9v",
+              "type": "shape",
+              "left": 700,
+              "top": 250,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Il più potente per strumenti non lineari</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9w",
+              "type": "shape",
+              "left": 40,
+              "top": 296,
+              "width": 140,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Contro</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9x",
+              "type": "shape",
+              "left": 180,
+              "top": 296,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Dipende dal passato; al 99% poche osservazioni</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9y",
+              "type": "shape",
+              "left": 440,
+              "top": 296,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Sottostima le code grasse; male con opzioni</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9z",
+              "type": "shape",
+              "left": 700,
+              "top": 296,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Costoso, complesso, dipende dalle ipotesi</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-a0",
+              "type": "shape",
+              "left": 40,
+              "top": 342,
+              "width": 140,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Esame</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-a1",
+              "type": "shape",
+              "left": 180,
+              "top": 342,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Calcolo (tabella ordinata)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-a2",
+              "type": "shape",
+              "left": 440,
+              "top": 342,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Calcolo (μ, σ, z)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-a3",
+              "type": "shape",
+              "left": 700,
+              "top": 342,
+              "width": 260,
+              "height": 46,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Solo teoria</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-a4",
+              "type": "shape",
+              "left": 40,
+              "top": 402,
+              "width": 920,
+              "height": 110,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdf4",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#86efac"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#15803d;margin-bottom:6px\">✍️ COME RISPONDERE</p><p style=\"font-size:13.5px\">Nessun metodo è migliore in assoluto. Se lo storico supera il parametrico in coda → distribuzione non normale (code grasse, asimmetria negativa): più prudente lo storico. Se la serie è corta o tranquilla, lo storico dipende da pochi giorni. Calcolare entrambi + <b>stress test</b> + <b>backtesting</b>.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-a5",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 3 · Riesgo de mercado</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-a7",
+          "type": "spotlight",
+          "elementId": "s-a3",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-a8",
+          "type": "speech",
+          "text": "Questa tabella è la traccia tre della domanda aperta, e la base della domanda di confronto."
+        },
+        {
+          "id": "a-a9",
+          "type": "spotlight",
+          "elementId": "s-a4",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-aa",
+          "type": "speech",
+          "text": "La risposta da trenta: non esiste un metodo migliore in assoluto. Dipende dai dati: con code grasse lo storico è più realistico; con pochi dati il parametrico è più stabile; con opzioni serve lo storico o Monte Carlo. E si completa con stress test e backtesting."
+        }
+      ]
+    },
+    {
+      "type": "interactive",
+      "title": "Allenamento: interpretare il VaR",
+      "order": 6,
+      "content": {
+        "type": "interactive",
+        "html": "<!doctype html>\n<html lang=\"it\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Allenamento: interpretare il VaR</title>\n<style>\n:root{--a:#b45309;--ink:#1f2937;--mut:#64748b;--line:#e2e8f0}\n*{box-sizing:border-box}\nbody{margin:0;font-family:Inter,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#f1f5f9;padding:18px;line-height:1.45}\nh1{font-size:22px;margin:0 0 6px;color:#0f2a4a;border-left:6px solid var(--a);padding-left:10px}\nh2{font-size:17px;margin:4px 0 10px;color:#0f2a4a}\n.lead{color:#334155;margin:4px 0 14px}\n.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}\n.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}\n.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}\n.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}\nlabel{display:block;font-size:13px;color:#334155;margin:6px 0}\ninput,select,textarea{display:block;width:100%;margin-top:3px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;font-size:14px;background:#fff}\ntextarea{font-family:Menlo,Consolas,monospace;font-size:13px}\n.inline input,.inline select{display:inline-block;width:auto}\n.btn{background:var(--a);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer;font-size:14px;margin-top:8px}\n.btn.ghost{background:#fff;color:var(--a);border:1.5px solid var(--a)}\n.opt{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:8px;padding:9px;cursor:pointer;font:inherit;font-size:14px;text-align:center}\n.opt:hover{border-color:var(--a)}\n.opt.right{background:#dcfce7;border-color:#16a34a}.opt.wrong{background:#fee2e2;border-color:#dc2626}\n.pill{background:#e2e8f0;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}.pill.ok{background:#dcfce7;color:#166534}\n.res{padding:7px 10px;border-radius:8px;background:#f8fafc;margin:5px 0;font-size:14px;border:1px solid var(--line)}\n.good{background:#f0fdf4;border-color:#86efac;color:#14532d}.bad{background:#fef2f2;border-color:#fca5a5;color:#7f1d1d}\n.fb .good,.fb .bad{padding:10px;border-radius:8px;border:1px solid;margin-top:10px}\n.tip{background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:9px 11px;margin-top:10px;font-size:13.5px}\n.big{font-size:26px;font-weight:800}\ntable{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:5px 7px;text-align:right}th{background:#f1f5f9}\ntd.l,th.l{text-align:left}\n.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tab{border:1.5px solid var(--a);background:#fff;color:var(--a);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}.tab.on{background:var(--a);color:#fff}\n.hide{display:none}\nsvg text{font-family:inherit}\n</style></head><body>\n<h1>Allenamento: interpretare il VaR</h1>\n\n<p class=\"lead\">Il professore chiede quasi sempre di <b>interpretare</b>. Scegli la frase corretta.</p>\n<div class=\"card\" id=\"g\"><div class=\"row between\"><span class=\"pill\" id=\"pr\"></span><span class=\"pill ok\" id=\"sc\"></span></div><h2 id=\"q\"></h2><div id=\"o\"></div><div class=\"fb\" id=\"fb\"></div><button class=\"btn\" id=\"nx\" style=\"display:none\">Prossima ➜</button></div>\n<script>\nconst Q=[\n['Un\\'impresa ha un VaR al 95% a 1 giorno di 1.900 €. Cosa significa?',['Non perderà mai più di 1.900 € in un giorno','Con il 95% di confidenza la perdita in un giorno non supererà 1.900 €; c\\'è un 5% di probabilità di perdere 1.900 € o più','La perdita media giornaliera è 1.900 €','Il 95% dei giorni perde 1.900 €'],1,'Il VaR NON è la perdita massima assoluta: è la soglia superata con probabilità 1 − confidenza.'],\n['VaR al 99% a 1 giorno = 2 M€. In un anno di 250 giorni quante volte ti aspetti di perdere più di 2 M€?',['Mai','2–3 volte','12–13 volte','25 volte'],1,'1% × 250 = 2,5 superamenti attesi. Al 95% sarebbero 12–13. Se succede molto più spesso, il backtesting dice che il modello sottostima.'],\n['Al 99% il VaR storico (3.730 €) supera il parametrico (2.471 €). Perché?',['Errore di calcolo','La distribuzione ha code più grasse/asimmetria negativa rispetto alla normale','Il parametrico usa più dati','Lo storico ipotizza la normalità'],1,'Il parametrico assume normalità e sottostima le perdite estreme quando curtosi > 0 o asimmetria < 0 (Redeia, Tarea 5).'],\n['Per passare da VaR a 1 giorno a VaR a 10 giorni (senza media) si moltiplica per:',['10','√10 ≈ 3,16','1/10','100'],1,'σ_T = σ_1·√T (rendimenti indipendenti).'],\n['Quale metodo NON entra negli esercizi ma va saputo in teoria?',['Storico','Parametrico','Monte Carlo','Nessuno'],2,'Monte Carlo: migliaia di scenari casuali; il più flessibile per strumenti non lineari (opzioni), ma costoso e dipendente dalle ipotesi.'],\n['Basilea / Banco de España chiedono il VaR con:',['95% e 1 giorno','99%, 10 giorni di mantenimento, calcolo giornaliero, ≥ 1 anno di dati','90% e 1 mese','Solo Monte Carlo'],1,'Percentil 99, horizonte 10 días, cálculo diario, observación ≥ 1 año.'],\n];\nlet i=0,ok=0,d=false;const $=x=>document.getElementById(x);\nfunction r(){d=false;$('pr').textContent=(i+1)+' / '+Q.length;$('sc').textContent='Punti: '+ok;$('q').textContent=Q[i][0];$('fb').innerHTML='';$('nx').style.display='none';$('o').innerHTML='';Q[i][1].forEach((c,j)=>{const b=document.createElement('button');b.className='opt';b.style.cssText='display:block;width:100%;text-align:left;margin:6px 0';b.textContent=c;b.onclick=()=>{if(d)return;d=true;$('o').children[Q[i][2]].classList.add('right');if(j===Q[i][2]){ok++;$('fb').innerHTML='<div class=\"good\">✅ '+Q[i][3]+'</div>'}else{b.classList.add('wrong');$('fb').innerHTML='<div class=\"bad\">❌ '+Q[i][3]+'</div>'}$('sc').textContent='Punti: '+ok;$('nx').style.display='inline-block'};$('o').appendChild(b)})}\n$('nx').onclick=()=>{i++;if(i<Q.length)r();else $('g').innerHTML='<h2>Risultato: '+ok+' / '+Q.length+'</h2><button class=\"btn\" onclick=\"location.reload()\">Ricomincia</button>'};r();\n</script>\n</body></html>",
+        "widgetType": "simulation"
+      },
+      "actions": [
+        {
+          "id": "a-ab",
+          "type": "speech",
+          "text": "Sei domande di interpretazione, come quelle che seguono il calcolo all'esame."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Portafoglio, CeR, RORAC, stress e back test",
+      "order": 7,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-ak",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-ac",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b45309"
+            },
+            {
+              "id": "t-ad",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#b45309;font-weight:bold\">TEMA 3 · RIESGO DE MERCADO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-ae",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Portafoglio, CeR, RORAC, stress e back test</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-af",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 453,
+              "height": 193,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b45309;margin-bottom:6px\">VaR di portafoglio</p><p style=\"font-size:14px\">VaR_p = √(VaR_A² + VaR_B² + 2ρ·VaR_A·VaR_B)</p><p style=\"font-size:14px\">Repsol 1.431 € + Telefónica 1.760 €, ρ = 0,5 → 2.769 €: <b>beneficio de la diversificación</b> 422 €.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ag",
+              "type": "shape",
+              "left": 507,
+              "top": 112,
+              "width": 453,
+              "height": 193,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#1d4ed8;margin-bottom:6px\">CeR e RORAC</p><p style=\"font-size:14px\">CeR = (VeR + costes fin.) / (1 + i_LR·t)</p><p style=\"font-size:14px\">RORAC = (Resultados − costes + comp.)·(1 − t) / CeR</p><p style=\"font-size:14px\">UNIMAR: CeR = 0,2398 M€; RORAC = 5,18</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ah",
+              "type": "shape",
+              "left": 40,
+              "top": 319,
+              "width": 453,
+              "height": 193,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fef2f2",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fca5a5"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b91c1c;margin-bottom:6px\">Stress test</p><p style=\"font-size:14px\">Risultato sotto movimenti <b>estremi</b> fissati a priori (crisi poco probabili ma possibili). Copre ciò che il VaR non vede.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ai",
+              "type": "shape",
+              "left": 507,
+              "top": 319,
+              "width": 453,
+              "height": 193,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdf4",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#86efac"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#15803d;margin-bottom:6px\">Back test</p><p style=\"font-size:14px\">Confronta perdite reali e VaR previsto. VaR 95%: ~12–13 superamenti l'anno; 99%: 2–3. Molti di più → modello sospetto.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-aj",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 3 · Riesgo de mercado</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-al",
+          "type": "spotlight",
+          "elementId": "s-af",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-am",
+          "type": "speech",
+          "text": "Per un portafoglio, i VaR non si sommano: si combinano con la correlazione. La differenza è il beneficio della diversificazione."
+        },
+        {
+          "id": "a-an",
+          "type": "spotlight",
+          "elementId": "s-ah",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-ao",
+          "type": "speech",
+          "text": "E ricorda i due complementi del VaR: lo stress test, che simula crisi estreme, e il backtesting, che verifica il modello confrontando perdite reali e previste."
+        }
+      ]
+    },
+    {
+      "type": "interactive",
+      "title": "Calcolatori: VaR di portafoglio, CeR e RORAC",
+      "order": 8,
+      "content": {
+        "type": "interactive",
+        "html": "<!doctype html>\n<html lang=\"it\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Calcolatori: VaR di portafoglio, CeR e RORAC</title>\n<style>\n:root{--a:#b45309;--ink:#1f2937;--mut:#64748b;--line:#e2e8f0}\n*{box-sizing:border-box}\nbody{margin:0;font-family:Inter,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#f1f5f9;padding:18px;line-height:1.45}\nh1{font-size:22px;margin:0 0 6px;color:#0f2a4a;border-left:6px solid var(--a);padding-left:10px}\nh2{font-size:17px;margin:4px 0 10px;color:#0f2a4a}\n.lead{color:#334155;margin:4px 0 14px}\n.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}\n.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}\n.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}\n.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}\nlabel{display:block;font-size:13px;color:#334155;margin:6px 0}\ninput,select,textarea{display:block;width:100%;margin-top:3px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;font-size:14px;background:#fff}\ntextarea{font-family:Menlo,Consolas,monospace;font-size:13px}\n.inline input,.inline select{display:inline-block;width:auto}\n.btn{background:var(--a);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer;font-size:14px;margin-top:8px}\n.btn.ghost{background:#fff;color:var(--a);border:1.5px solid var(--a)}\n.opt{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:8px;padding:9px;cursor:pointer;font:inherit;font-size:14px;text-align:center}\n.opt:hover{border-color:var(--a)}\n.opt.right{background:#dcfce7;border-color:#16a34a}.opt.wrong{background:#fee2e2;border-color:#dc2626}\n.pill{background:#e2e8f0;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}.pill.ok{background:#dcfce7;color:#166534}\n.res{padding:7px 10px;border-radius:8px;background:#f8fafc;margin:5px 0;font-size:14px;border:1px solid var(--line)}\n.good{background:#f0fdf4;border-color:#86efac;color:#14532d}.bad{background:#fef2f2;border-color:#fca5a5;color:#7f1d1d}\n.fb .good,.fb .bad{padding:10px;border-radius:8px;border:1px solid;margin-top:10px}\n.tip{background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:9px 11px;margin-top:10px;font-size:13.5px}\n.big{font-size:26px;font-weight:800}\ntable{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:5px 7px;text-align:right}th{background:#f1f5f9}\ntd.l,th.l{text-align:left}\n.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tab{border:1.5px solid var(--a);background:#fff;color:var(--a);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}.tab.on{background:var(--a);color:#fff}\n.hide{display:none}\nsvg text{font-family:inherit}\n</style></head><body>\n<h1>Calcolatori: VaR di portafoglio, CeR e RORAC</h1>\n\n<div class=\"grid2\">\n<div class=\"card\"><h2>VaR di un portafoglio di 2 titoli</h2>\n <label>VaR titolo A (€) <input id=\"va\" type=\"number\" value=\"1431\"></label>\n <label>VaR titolo B (€) <input id=\"vb\" type=\"number\" value=\"1760\"></label>\n <label>Correlazione ρ <input id=\"rho\" type=\"number\" value=\"0.5\" step=\"0.1\" min=\"-1\" max=\"1\"></label>\n <div id=\"o1\"></div></div>\n<div class=\"card\"><h2>CeR e RORAC (caso UNIMAR)</h2>\n <label>VeR (M€) <input id=\"ver\" type=\"number\" value=\"0.16\" step=\"0.01\"></label>\n <label>Costes financieros (M€) <input id=\"cf\" type=\"number\" value=\"0.087\" step=\"0.001\"></label>\n <label>Tasa libre de riesgo i_LR (punti base) <input id=\"ilr\" type=\"number\" value=\"300\"></label>\n <label>t (anni) <input id=\"tt\" type=\"number\" value=\"1\"></label>\n <label>Resultados (M€) <input id=\"res\" type=\"number\" value=\"1.86\" step=\"0.01\"></label>\n <label>Tipo impositivo (%) <input id=\"tax\" type=\"number\" value=\"30\"></label>\n <div id=\"o2\"></div></div>\n</div>\n<script>\nconst $=id=>document.getElementById(id),v=id=>parseFloat($(id).value)||0;\nconst f=(x,d=2)=>Number(x).toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d});\nfunction go(){\n const a=v('va'),b=v('vb'),r=v('rho'),p=Math.sqrt(a*a+b*b+2*r*a*b);\n $('o1').innerHTML='<div class=\"res\">VaR_p = √(VaR_A² + VaR_B² + 2ρ·VaR_A·VaR_B) = <b>'+f(p,0)+' €</b></div><div class=\"res\">Somma dei VaR = '+f(a+b,0)+' €</div><div class=\"res good\">Beneficio de la diversificación = <b>'+f(a+b-p,0)+' €</b></div><div class=\"tip\">Con ρ = 1 non c\\'è beneficio; più ρ è bassa (o negativa), più la diversificazione riduce il rischio.</div>';\n const i=v('ilr')/10000,cer=(v('ver')+v('cf'))/(1+i*v('tt')),ror=(v('res')-v('cf'))*(1-v('tax')/100)/cer;\n $('o2').innerHTML='<div class=\"res\">CeR = (VeR + costes) / (1 + i_LR·t) = <b>'+f(cer,4)+' M€</b></div><div class=\"res\">RORAC = (Resultados − costes)·(1 − t) / CeR = <b>'+f(ror,2)+'</b> ('+f(ror*100,1)+'%)</div><div class=\"tip\">⚠️ 300 pb = 3% = 0,03 (non 30%). Lettura: per ogni € di capitale a rischio genera '+f(ror,2)+' € di utile netto.</div>';\n}\ndocument.querySelectorAll('input').forEach(x=>x.oninput=go);go();\n</script>\n</body></html>",
+        "widgetType": "simulation"
+      },
+      "actions": [
+        {
+          "id": "a-ap",
+          "type": "speech",
+          "text": "Prova a portare la correlazione a uno: il beneficio della diversificazione sparisce."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Protección frente al riesgo de mercado",
+      "order": 9,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-az",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-aq",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b45309"
+            },
+            {
+              "id": "t-ar",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#b45309;font-weight:bold\">TEMA 3 · RIESGO DE MERCADO</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-as",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Protección frente al riesgo de mercado</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-at",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 219.5,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdf4",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#86efac"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#15803d;margin-bottom:6px\">1 · Diversificación</p><p style=\"font-size:15px\">Attivi con correlazione bassa o negativa compensano le perdite.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-au",
+              "type": "shape",
+              "left": 273.5,
+              "top": 112,
+              "width": 219.5,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#1d4ed8;margin-bottom:6px\">2 · Cobertura con derivados</p><p style=\"font-size:15px\">Temo che le azioni scendano → compro <b>put</b>.</p><p style=\"font-size:15px\">Temo che salgano (devo comprarle) → compro <b>call</b>.</p><p style=\"font-size:15px\">Futuros, swaps.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-av",
+              "type": "shape",
+              "left": 507,
+              "top": 112,
+              "width": 219.5,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b45309;margin-bottom:6px\">3 · Límites</p><p style=\"font-size:15px\">VeR massimo per unità (es. mesa de renta variable ≤ 2 M€/giorno).</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-aw",
+              "type": "shape",
+              "left": 740.5,
+              "top": 112,
+              "width": 219.5,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f5f3ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#c4b5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#6d28d9;margin-bottom:6px\">4 · Ajuste</p><p style=\"font-size:15px\">Ridurre le posizioni rischiose nei periodi di alta volatilità.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ax",
+              "type": "shape",
+              "left": 40,
+              "top": 406,
+              "width": 920,
+              "height": 106,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#1d4ed8;margin-bottom:6px\">🧮 CASO SVOLTO</p><p style=\"font-size:15px\">Codex Alimentarius compra cacao, zucchero e avena: teme il <b>rialzo</b> dei prezzi → comprar futuros, comprar call, contratti a prezzo fisso, diversificare fornitori.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-ay",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 3 · Riesgo de mercado</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-b0",
+          "type": "speech",
+          "text": "Infine le quattro protezioni: diversificare, coprirsi con derivati, fissare limiti di VaR, e adattare l'esposizione alla volatilità. Chi teme un rialzo di prezzo compra call o futures; chi teme un ribasso compra put."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Verifica Tema 3 · stile esame",
+      "order": 10,
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "q1",
+            "type": "single",
+            "question": "Verdadero o falso? «Un VaR de 2 M€ a 1 día al 99% significa que nunca se perderán más de 2 M€ en un día.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "FALSO. Significa che la perdita supererà 2 M€ nell'1% dei giorni; il VaR non è la perdita massima assoluta.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q2",
+            "type": "single",
+            "question": "Verdadero o falso? «El riesgo específico puede eliminarse mediante la diversificación.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "analysis": "VERDADERO. Aumentando i titoli sparisce il rischio proprio di ogni impresa; resta solo il sistematico.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q3",
+            "type": "single",
+            "question": "Verdadero o falso? «El VaR paramétrico es siempre más fiable que el histórico.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "FALSO. Assume normalità; con colas pesadas o asimetría negativa sottostima le perdite estreme, dove lo storico è più realistico.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q4",
+            "type": "single",
+            "question": "Con R = 0,1%, σ = 2% y P = 100.000 €, el VaR paramétrico diario al 95% es aproximadamente:",
+            "options": [
+              {
+                "label": "2.000 €",
+                "value": "A"
+              },
+              {
+                "label": "3.190 €",
+                "value": "B"
+              },
+              {
+                "label": "4.650 €",
+                "value": "C"
+              },
+              {
+                "label": "1.645 €",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "(0,001 − 1,645 × 0,02) × 100.000 = −3.190 €.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q5",
+            "type": "single",
+            "question": "Para pasar el VaR de 1 a 10 días se multiplica (sin media) por:",
+            "options": [
+              {
+                "label": "10",
+                "value": "A"
+              },
+              {
+                "label": "√10 ≈ 3,16",
+                "value": "B"
+              },
+              {
+                "label": "1/10",
+                "value": "C"
+              },
+              {
+                "label": "10²",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "σ_T = σ_1·√T.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q6",
+            "type": "single",
+            "question": "Basilea exige calcular el VaR con:",
+            "options": [
+              {
+                "label": "Percentil 95 y 1 día",
+                "value": "A"
+              },
+              {
+                "label": "Percentil 99, 10 días, cálculo diario y al menos 1 año de datos",
+                "value": "B"
+              },
+              {
+                "label": "Percentil 90 y 1 mes",
+                "value": "C"
+              },
+              {
+                "label": "Solo Montecarlo",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "Requisiti regolamentari BdE/Basilea.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q7",
+            "type": "single",
+            "question": "Un inversor español con acciones de General Motors: el tipo de cambio EUR/USD es un riesgo:",
+            "options": [
+              {
+                "label": "Específico",
+                "value": "A"
+              },
+              {
+                "label": "Sistemático (de mercado)",
+                "value": "B"
+              },
+              {
+                "label": "Operativo",
+                "value": "C"
+              },
+              {
+                "label": "De crédito",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "Non dipende da GM: è sistematico.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q8",
+            "type": "single",
+            "question": "Con 200 rendimientos ordenados de peor a mejor, el VaR histórico al 95% corresponde aproximadamente a:",
+            "options": [
+              {
+                "label": "El peor resultado",
+                "value": "A"
+              },
+              {
+                "label": "El 10º peor resultado",
+                "value": "B"
+              },
+              {
+                "label": "El 20º peor resultado",
+                "value": "C"
+              },
+              {
+                "label": "La mediana",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "5% di 200 = 10 osservazioni nella coda.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q9",
+            "type": "single",
+            "question": "¿Qué método es más adecuado para una cartera con muchas opciones (no lineal)?",
+            "options": [
+              {
+                "label": "Paramétrico",
+                "value": "A"
+              },
+              {
+                "label": "Montecarlo",
+                "value": "B"
+              },
+              {
+                "label": "Ninguno",
+                "value": "C"
+              },
+              {
+                "label": "Media de rendimientos",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "Monte Carlo (o storico con full valuation) gestisce strumenti non lineari; il parametrico no.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q10",
+            "type": "short_answer",
+            "question": "Un VaR histórico al 99% resulta mayor que el paramétrico al 99%. ¿Por qué y cuál usarías?",
+            "analysis": "Porque la distribución real tiene colas más pesadas (curtosis > 0) o asimetría negativa: hay más pérdidas extremas de las que supone la normal, y el paramétrico las infravalora. Usaría el histórico, más prudente y realista en la cola, comprobando que haya suficientes datos (con pocos datos el percentil 1% depende de 1-2 observaciones) y lo completaría con stress testing y backtesting.",
+            "commentPrompt": "Porque la distribución real tiene colas más pesadas (curtosis > 0) o asimetría negativa: hay más pérdidas extremas de las que supone la normal, y el paramétrico las infravalora. Usaría el histórico, más prudente y realista en la cola, comprobando que haya suficientes datos (con pocos datos el percentil 1% depende de 1-2 observaciones) y lo completaría con stress testing y backtesting.",
+            "hasAnswer": false,
+            "points": 2
+          },
+          {
+            "id": "q11",
+            "type": "short_answer",
+            "question": "¿Conoces otro método de cálculo del VaR además del histórico y el paramétrico?",
+            "analysis": "Sí, la simulación de Montecarlo: genera miles de escenarios aleatorios de los factores de riesgo con modelos estocásticos (volatilidades y correlaciones), valora la cartera en cada uno y toma el percentil. Es el más flexible y adecuado para instrumentos no lineales (opciones), pero tiene alto coste computacional y depende de las hipótesis del modelo.",
+            "commentPrompt": "Sí, la simulación de Montecarlo: genera miles de escenarios aleatorios de los factores de riesgo con modelos estocásticos (volatilidades y correlaciones), valora la cartera en cada uno y toma el percentil. Es el más flexible y adecuado para instrumentos no lineales (opciones), pero tiene alto coste computacional y depende de las hipótesis del modelo.",
+            "hasAnswer": false,
+            "points": 2
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "a-b1",
+          "type": "speech",
+          "text": "Verifica finale sul VaR. Ricorda: calcolo, interpretazione, confronto."
+        }
+      ]
+    }
+  ],
+  "mediaIndex": {}
+}

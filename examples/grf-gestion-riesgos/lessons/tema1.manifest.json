@@ -1,0 +1,3441 @@
+{
+  "formatVersion": 1,
+  "exportedAt": "2026-12-19T12:00:00.000Z",
+  "appVersion": "grf-lessons-1.0",
+  "stage": {
+    "name": "GRF · Tema 1 · Fundamentos para la gestión del riesgo financiero",
+    "description": "Rischio vs incertezza, classificazioni dei rischi, cigni neri/grigi/verdi, processo di gestione, Basilea I-II-III, avversione al rischio e misure di rendimento e rischio. Con giochi, calcolatori e domande tipo esame.",
+    "language": "Italiano, con i termini tecnici in spagnolo usati all'esame",
+    "createdAt": 1797681600000,
+    "updatedAt": 1797681600000
+  },
+  "agents": [
+    {
+      "name": "Prof. Riesgos",
+      "role": "teacher",
+      "persona": "Docente di Gestión de Riesgos Financieros (Universidad de León). Spiega in italiano usando i termini spagnoli dell'esame, insiste su calcolo + interpretazione e sulle trappole tipiche.",
+      "avatar": "/avatars/teacher.png",
+      "color": "#1d4ed8",
+      "priority": 10
+    },
+    {
+      "name": "Compagno curioso",
+      "role": "student",
+      "persona": "Studente che prepara lo stesso esame e fa le domande che farebbe chi studia per la prima volta.",
+      "avatar": "/avatars/curious.png",
+      "color": "#0284c7",
+      "priority": 5
+    }
+  ],
+  "scenes": [
+    {
+      "type": "slide",
+      "title": "Fundamentos para la gestión del riesgo financiero",
+      "order": 0,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-a",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-1",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 562.5,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f2a4a"
+            },
+            {
+              "id": "s-2",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 14,
+              "height": 562.5,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8"
+            },
+            {
+              "id": "t-3",
+              "type": "text",
+              "left": 70,
+              "top": 60,
+              "width": 860,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:15px;letter-spacing:3px;color:#93c5fd;font-weight:bold\">GESTIÓN DE RIESGOS FINANCIEROS · TEMA 1</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-4",
+              "type": "text",
+              "left": 70,
+              "top": 100,
+              "width": 860,
+              "height": 120,
+              "rotate": 0,
+              "content": "<p style=\"font-size:44px;font-weight:bold;line-height:1.15\">Fundamentos para la gestión del riesgo financiero</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-5",
+              "type": "text",
+              "left": 70,
+              "top": 230,
+              "width": 860,
+              "height": 60,
+              "rotate": 0,
+              "content": "<p style=\"font-size:19px;color:#cbd5e1\">Il tema che collega tutti gli altri: cosa è un rischio, come si classifica, come si gestisce e come lo regola Basilea.</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "s-6",
+              "type": "shape",
+              "left": 70,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">V/F quasi certo</p><p style=\"font-size:14px;color:#e2e8f0\">Riesgo vs incertidumbre · Solvencia vs liquidez</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-7",
+              "type": "shape",
+              "left": 288.5,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Domande brevi</p><p style=\"font-size:14px;color:#e2e8f0\">Estratégico vs negocio vs reputacional · Cisne verde · Basilea I/II/III</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-8",
+              "type": "shape",
+              "left": 507,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Test / Relacionar</p><p style=\"font-size:14px;color:#e2e8f0\">Volatilidad = desviación típica · categorie di rischio</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-9",
+              "type": "shape",
+              "left": 725.5,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Domanda aperta</p><p style=\"font-size:14px;color:#e2e8f0\">Traccia 1: classificazione dei rischi · Traccia 6: Basilea</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-b",
+          "type": "speech",
+          "text": "Benvenuto alla lezione sul Tema 1, i fondamenti della gestione del rischio finanziario."
+        },
+        {
+          "id": "a-c",
+          "type": "spotlight",
+          "elementId": "s-6",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-d",
+          "type": "speech",
+          "text": "Da questo tema arriva quasi sicuramente una domanda vero o falso: rischio contro incertezza, oppure solvibilità contro liquidità."
+        },
+        {
+          "id": "a-e",
+          "type": "spotlight",
+          "elementId": "s-7",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-f",
+          "type": "speech",
+          "text": "Il professore ama anche le domande brevi: la differenza tra rischio strategico, di business e reputazionale, cos'è un cigno verde, e cosa cambia tra Basilea uno, due e tre."
+        },
+        {
+          "id": "a-g",
+          "type": "spotlight",
+          "elementId": "s-9",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-h",
+          "type": "speech",
+          "text": "Due delle sei tracce possibili per la domanda aperta vengono da qui. Iniziamo."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Riesgo vs incertidumbre",
+      "order": 1,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-p",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-i",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8"
+            },
+            {
+              "id": "t-j",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#1d4ed8;font-weight:bold\">TEMA 1 · FUNDAMENTOS</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-k",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Riesgo vs incertidumbre</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "t-l",
+              "type": "text",
+              "left": 40,
+              "top": 112,
+              "width": 540,
+              "height": 400,
+              "rotate": 0,
+              "content": "<p style=\"font-size:17px;margin-bottom:8px\"><span style=\"color:#94a3b8\">●</span>&nbsp; <b>Incertidumbre</b>: non sapere cosa succederà.</p><p style=\"font-size:17px;margin-bottom:8px\"><span style=\"color:#94a3b8\">●</span>&nbsp; <b>Riesgo</b>: incertezza che ha <b>consecuencias</b> per qualcuno (possibile perdita economica) e che di solito si può <b>medir</b> con probabilità (Knight).</p><p style=\"font-size:17px;margin-bottom:8px\"><span style=\"color:#94a3b8\">●</span>&nbsp; Il rischio è “l'incertezza che conta” (Bodie, 1998). Lo stesso evento (la pioggia) è rischio per un agricoltore o un venditore all'aperto, non per una banca.</p><p style=\"font-size:17px;margin-bottom:8px\"><span style=\"color:#94a3b8\">●</span>&nbsp; <b>Riesgo financiero</b>: possibilità di perdere denaro o non raggiungere i risultati attesi. Il <b>no financiero</b> può non avere conseguenze monetarie.</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "s-m",
+              "type": "shape",
+              "left": 600,
+              "top": 112,
+              "width": 360,
+              "height": 250,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f5f3ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#c4b5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#6d28d9;margin-bottom:6px\">🎯 ALL'ESAME</p><p style=\"font-size:15px\">«Todas las situaciones de riesgo implican incertidumbre, pero no todas las situaciones de incertidumbre implican riesgo» → <b>VERDADERO</b>.</p><p style=\"font-size:15px\">Giustifica sempre: se il risultato è certo non c'è rischio; ma un'incertezza che non tocca i miei interessi (pioverà?) non è rischio.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-n",
+              "type": "shape",
+              "left": 600,
+              "top": 376,
+              "width": 360,
+              "height": 136,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fef2f2",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fca5a5"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#b91c1c;margin-bottom:6px\">⚠️ TRAPPOLA</p><p style=\"font-size:15px\">Se leggi «certidumbre» al posto di «incertidumbre» la frase è FALSA. Leggi parola per parola!</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-o",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 1 · Fundamentos</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-q",
+          "type": "spotlight",
+          "elementId": "t-l",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-r",
+          "type": "speech",
+          "text": "Partiamo dalla distinzione più famosa del corso. L'incertezza è semplicemente non sapere cosa succederà. Il rischio è un'incertezza che ha conseguenze economiche per qualcuno e che, di solito, possiamo misurare con delle probabilità."
+        },
+        {
+          "id": "a-s",
+          "type": "spotlight",
+          "elementId": "s-m",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-t",
+          "type": "speech",
+          "text": "Ecco la frase che il professore ha detto in aula: ogni situazione di rischio implica incertezza, ma non ogni incertezza implica rischio. È vera. E ricorda: senza giustificazione vale zero. Usa l'esempio della pioggia: è incerto se pioverà, ma se non ho un'attività esposta, non ho rischio."
+        },
+        {
+          "id": "a-u",
+          "type": "spotlight",
+          "elementId": "s-n",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-v",
+          "type": "speech",
+          "text": "Attenzione alla trappola: se nel testo c'è scritto certidumbre invece di incertidumbre, la frase diventa falsa."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Classificazione 1 · Según la influencia de la empresa",
+      "order": 2,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-15",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-w",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8"
+            },
+            {
+              "id": "t-x",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#1d4ed8;font-weight:bold\">TEMA 1 · FUNDAMENTOS</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-y",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Classificazione 1 · Según la influencia de la empresa</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-z",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 453,
+              "height": 133,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fef2f2",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fca5a5"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b91c1c;margin-bottom:6px\">🚫 Estructurales (non influenzabili)</p><p style=\"font-size:15px\">Inflación, política gubernamental, evolución de la tecnología (IA), coyuntura económica (crisi, COVID), estrategia de la competencia, transición ecológica.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-10",
+              "type": "shape",
+              "left": 507,
+              "top": 112,
+              "width": 453,
+              "height": 133,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fef2f2",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fca5a5"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b91c1c;margin-bottom:6px\">🚫 De mercado (non influenzabili)</p><p style=\"font-size:15px\"><b>Tipo de interés</b> (costo di finanziarsi nei paesi dove opera) e <b>tipo de cambio</b> (evoluzione e volatilità delle valute).</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-11",
+              "type": "shape",
+              "left": 40,
+              "top": 259,
+              "width": 453,
+              "height": 133,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdf4",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#86efac"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#15803d;margin-bottom:6px\">✅ Económicos – lato ACTIVO</p><p style=\"font-size:15px\">Inversiones (luogo, periodo, rendimento atteso, finalità) e acciones – valor bursátil (volatilità del titolo).</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-12",
+              "type": "shape",
+              "left": 507,
+              "top": 259,
+              "width": 453,
+              "height": 133,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdf4",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#86efac"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#15803d;margin-bottom:6px\">✅ Financieros – lato PASIVO</p><p style=\"font-size:15px\">Tipo de financiación (emissione di debito o banca) e <b>coste de deuda = gastos financieros / deuda total</b>.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-13",
+              "type": "shape",
+              "left": 40,
+              "top": 406,
+              "width": 920,
+              "height": 106,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fef2f2",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fca5a5"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#b91c1c;margin-bottom:6px\">⚠️ TRAPPOLA</p><p style=\"font-size:15px\">Questi fattori vanno analizzati <b>en todos los países donde opere la empresa</b>: scrivilo nella domanda aperta.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-14",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 1 · Fundamentos</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-16",
+          "type": "speech",
+          "text": "La prima classificazione da sapere a memoria divide i rischi secondo la capacità dell'impresa di influire su di essi."
+        },
+        {
+          "id": "a-17",
+          "type": "spotlight",
+          "elementId": "s-z",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-18",
+          "type": "speech",
+          "text": "Su quelli strutturali, come inflazione, politica, tecnologia o la congiuntura, l'impresa non può fare nulla. Lo stesso vale per i rischi di mercato: tassi di interesse e tipo di cambio."
+        },
+        {
+          "id": "a-19",
+          "type": "spotlight",
+          "elementId": "s-11",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-1a",
+          "type": "speech",
+          "text": "Invece può influire sui rischi economici, legati all'attivo, cioè investimenti e valore in borsa, e su quelli finanziari, legati al passivo: come si finanzia e quanto le costa il debito."
+        },
+        {
+          "id": "a-1b",
+          "type": "spotlight",
+          "elementId": "s-13",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-1c",
+          "type": "speech",
+          "text": "E un dettaglio che fa guadagnare punti: vanno analizzati in tutti i paesi dove opera l'impresa."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Classificazione 2 · Según su naturaleza",
+      "order": 3,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-2b",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-1d",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8"
+            },
+            {
+              "id": "t-1e",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#1d4ed8;font-weight:bold\">TEMA 1 · FUNDAMENTOS</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-1f",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Classificazione 2 · Según su naturaleza</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-1g",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 150,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Rischio</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1h",
+              "type": "shape",
+              "left": 190,
+              "top": 112,
+              "width": 470,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Definizione (da slide)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1i",
+              "type": "shape",
+              "left": 660,
+              "top": 112,
+              "width": 300,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Esempio / sottotipi</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1j",
+              "type": "shape",
+              "left": 40,
+              "top": 153,
+              "width": 150,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold\">Crédito</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1k",
+              "type": "shape",
+              "left": 190,
+              "top": 153,
+              "width": 470,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">Il prestatario incumple totalmente o parzialmente i pagamenti</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1l",
+              "type": "shape",
+              "left": 660,
+              "top": 153,
+              "width": 300,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">contraparte, sustitución, país, liquidación</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1m",
+              "type": "shape",
+              "left": 40,
+              "top": 194,
+              "width": 150,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold\">Mercado</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1n",
+              "type": "shape",
+              "left": 190,
+              "top": 194,
+              "width": 470,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">Perdite per variaciones adversas en los precios</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1o",
+              "type": "shape",
+              "left": 660,
+              "top": 194,
+              "width": 300,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">interés, cambio, cotizaciones, materias primas</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1p",
+              "type": "shape",
+              "left": 40,
+              "top": 235,
+              "width": 150,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold\">Liquidez</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1q",
+              "type": "shape",
+              "left": 190,
+              "top": 235,
+              "width": 470,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">De mercado: difficile vendere un attivo · De financiación: desfase de flujos de caja</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1r",
+              "type": "shape",
+              "left": 660,
+              "top": 235,
+              "width": 300,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">horquilla bid-ask ampia · cassa insufficiente</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1s",
+              "type": "shape",
+              "left": 40,
+              "top": 276,
+              "width": 150,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold\">Operativo</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1t",
+              "type": "shape",
+              "left": 190,
+              "top": 276,
+              "width": 470,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">Personas, procesos, tecnología (interni) o eventi esterni</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1u",
+              "type": "shape",
+              "left": 660,
+              "top": 276,
+              "width": 300,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">frode, guasti, catastrofi, terceros (Tema 5)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1v",
+              "type": "shape",
+              "left": 40,
+              "top": 317,
+              "width": 150,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold\">Legal</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1w",
+              "type": "shape",
+              "left": 190,
+              "top": 317,
+              "width": 470,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">Documentación, legislación de cada país, capacidad de las contrapartes</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1x",
+              "type": "shape",
+              "left": 660,
+              "top": 317,
+              "width": 300,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">contratto nullo, cambio normativo</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1y",
+              "type": "shape",
+              "left": 40,
+              "top": 358,
+              "width": 150,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold\">Estratégico</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-1z",
+              "type": "shape",
+              "left": 190,
+              "top": 358,
+              "width": 470,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">Cambios inesperados en el contexto económico o político</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-20",
+              "type": "shape",
+              "left": 660,
+              "top": 358,
+              "width": 300,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">dazi, cambio di governo</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-21",
+              "type": "shape",
+              "left": 40,
+              "top": 399,
+              "width": 150,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold\">De negocio</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-22",
+              "type": "shape",
+              "left": 190,
+              "top": 399,
+              "width": 470,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">Calo del volumen de negocio o dei márgenes (producto-mercado)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-23",
+              "type": "shape",
+              "left": 660,
+              "top": 399,
+              "width": 300,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">concorrente con prodotto migliore</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-24",
+              "type": "shape",
+              "left": 40,
+              "top": 440,
+              "width": 150,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold\">Reputacional</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-25",
+              "type": "shape",
+              "left": 190,
+              "top": 440,
+              "width": 470,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">Danno al prestigio / imagen corporativa</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-26",
+              "type": "shape",
+              "left": 660,
+              "top": 440,
+              "width": 300,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">fake news sui social</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-27",
+              "type": "shape",
+              "left": 40,
+              "top": 481,
+              "width": 150,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold\">Ambiental</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-28",
+              "type": "shape",
+              "left": 190,
+              "top": 481,
+              "width": 470,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">Danno finanziario da daño al medioambiente · Cisne verde</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-29",
+              "type": "shape",
+              "left": 660,
+              "top": 481,
+              "width": 300,
+              "height": 41,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px\">cadmio nei fanghi, emissioni CO₂</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-2a",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 1 · Fundamentos</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-2c",
+          "type": "spotlight",
+          "elementId": "s-29",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-2d",
+          "type": "speech",
+          "text": "La seconda classificazione è per natura: nove rischi. È la base del blocco relacionar, dove colleghi rischi e definizioni: sono punti facili e sicuri."
+        },
+        {
+          "id": "a-2e",
+          "type": "speech",
+          "text": "Credito, mercato e liquidità sono i rischi finanziari. Operativo, legale, strategico, di business, reputazionale e ambientale sono i non finanziari. Ripeti questa tabella finché la sai scrivere da solo."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Le differenze che il professore chiede",
+      "order": 4,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-2n",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-2f",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8"
+            },
+            {
+              "id": "t-2g",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#1d4ed8;font-weight:bold\">TEMA 1 · FUNDAMENTOS</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-2h",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Le differenze che il professore chiede</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-2i",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f5f3ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#c4b5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#6d28d9;margin-bottom:6px\">Estratégico</p><p style=\"font-size:15px\"><b>Origine</b>: cambi inattesi nel contesto economico/politico (fuori dall'impresa).</p><p style=\"font-size:15px\"><b>Colpisce</b>: decisioni di lungo periodo, dove e come competere.</p><p style=\"font-size:15px\"><i>Es.: nuovi dazi USA-UE.</i></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-2j",
+              "type": "shape",
+              "left": 351.3333333333333,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#1d4ed8;margin-bottom:6px\">De negocio</p><p style=\"font-size:15px\"><b>Origine</b>: relazione producto–mercado.</p><p style=\"font-size:15px\"><b>Colpisce</b>: volumen de negocio e márgenes, il giorno per giorno.</p><p style=\"font-size:15px\"><i>Es.: un concorrente lancia un prodotto migliore.</i></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-2k",
+              "type": "shape",
+              "left": 662.6666666666666,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b45309;margin-bottom:6px\">Reputacional</p><p style=\"font-size:15px\"><b>Origine</b>: percezione di clienti, investitori, società.</p><p style=\"font-size:15px\"><b>Colpisce</b>: prestigio e imagen corporativa; spesso è <b>conseguenza</b> di un altro rischio.</p><p style=\"font-size:15px\"><i>Es.: fake news sui social.</i></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-2l",
+              "type": "shape",
+              "left": 40,
+              "top": 406,
+              "width": 920,
+              "height": 106,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f5f3ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#c4b5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#6d28d9;margin-bottom:6px\">🎯 ALL'ESAME</p><p style=\"font-size:15px\"><b>Solvencia vs liquidez</b>: «Una empresa con patrimonio neto muy positivo no puede sufrir problemas de liquidez» → <b>FALSO</b>. Patrimonio positivo = solvibilità di lungo periodo; ma se gli attivi sono immobilizzati può mancare la cassa per pagare a tempo.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-2m",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 1 · Fundamentos</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-2o",
+          "type": "spotlight",
+          "elementId": "s-2i",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-2p",
+          "type": "speech",
+          "text": "Domanda breve classica: differenza tra rischio strategico e di business. Lo strategico riguarda le decisioni di lungo periodo davanti a cambi del contesto economico o politico. Quello di business riguarda il funzionamento commerciale quotidiano: vendite e margini."
+        },
+        {
+          "id": "a-2q",
+          "type": "spotlight",
+          "elementId": "s-2k",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-2r",
+          "type": "speech",
+          "text": "Il reputazionale colpisce l'immagine, e spesso è la conseguenza di un altro rischio: operativo, legale o ambientale. Ricorda che Basilea esclude strategico e reputazionale dal rischio operativo."
+        },
+        {
+          "id": "a-2s",
+          "type": "spotlight",
+          "elementId": "s-2l",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-2t",
+          "type": "speech",
+          "text": "E il secondo vero o falso del professore: un'impresa con patrimonio netto molto positivo può avere problemi di liquidità? Sì. Quindi la frase è falsa: può avere immobili per dieci milioni e non avere la cassa per pagare una fattura domani."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Cisne negro, gris y verde",
+      "order": 5,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-32",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-2u",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8"
+            },
+            {
+              "id": "t-2v",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#1d4ed8;font-weight:bold\">TEMA 1 · FUNDAMENTOS</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-2w",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Cisne negro, gris y verde</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-2x",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f8fafc",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#cbd5e1"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#334155;margin-bottom:6px\">🦢 Cisne negro (Taleb, 2007)</p><p style=\"font-size:15px\">Evento <b>improbabile e imprevedibile</b> con i dati del passato, impatto <b>estremo</b>, spiegato a posteriori come se fosse prevedibile.</p><p style=\"font-size:15px\"><i>Crisi 2008, Lehman, 11 settembre.</i></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-2y",
+              "type": "shape",
+              "left": 351.3333333333333,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#1d4ed8;margin-bottom:6px\">🩶 Cisne gris</p><p style=\"font-size:15px\">Evento <b>poco probabile ma conosciuto e previsibile</b>: si sa che può succedere.</p><p style=\"font-size:15px\"><i>Una pandemia (prima del COVID-19).</i></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-2z",
+              "type": "shape",
+              "left": 662.6666666666666,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdf4",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#86efac"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#15803d;margin-bottom:6px\">🌿 Cisne verde (BIS, 2020)</p><p style=\"font-size:15px\">Il cigno nero del <b>clima</b>: crisi finanziaria originata dalla crisi climatica; quasi certa nel lungo periodo, impatti difficilissimi da stimare.</p><p style=\"font-size:15px\"><i>Perdita di valore degli attivi fossili.</i></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-30",
+              "type": "shape",
+              "left": 40,
+              "top": 406,
+              "width": 920,
+              "height": 106,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#b45309;margin-bottom:6px\">⭐ DA RICORDARE</p><p style=\"font-size:15px\">I cigni neri vivono nelle <b>colas</b> della distribuzione: il VaR paramétrico (normalità) li sottostima → servono stress test e planes de contingencia. Il cigno verde è la “domanda difficile” citata dal professore.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-31",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 1 · Fundamentos</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-33",
+          "type": "spotlight",
+          "elementId": "s-2x",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-34",
+          "type": "speech",
+          "text": "Il cigno nero di Taleb: un evento raro, imprevedibile, dall'impatto enorme, che dopo cerchiamo di spiegare come se fosse stato ovvio."
+        },
+        {
+          "id": "a-35",
+          "type": "spotlight",
+          "elementId": "s-2z",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-36",
+          "type": "speech",
+          "text": "Il professore ha detto che il cigno verde è un ottimo esempio di domanda difficile: è l'equivalente del cigno nero, ma legato al rischio climatico e ambientale."
+        },
+        {
+          "id": "a-37",
+          "type": "spotlight",
+          "elementId": "s-30",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-38",
+          "type": "speech",
+          "text": "Collega sempre: questi eventi vivono nelle code della distribuzione, quindi il VaR parametrico li sottostima. Questo collegamento tra temi è proprio quello che il professore premia."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Processo di gestione: eliminar, ceder, asignar",
+      "order": 6,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-3i",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-39",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8"
+            },
+            {
+              "id": "t-3a",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#1d4ed8;font-weight:bold\">TEMA 1 · FUNDAMENTOS</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-3b",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Processo di gestione: eliminar, ceder, asignar</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-3c",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 219.5,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#1d4ed8;margin-bottom:6px\">1 · Identificación</p><p style=\"font-size:15px\">Fattori di rischio: crédito (ipotecario, imprese), mercado (interés, acciones), legal (cambio normativo).</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-3d",
+              "type": "shape",
+              "left": 273.5,
+              "top": 112,
+              "width": 219.5,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f5f3ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#c4b5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#6d28d9;margin-bottom:6px\">2 · Toma de decisiones</p><p style=\"font-size:15px\"><b>Eliminar/evitar</b>, <b>ceder</b> o <b>asignar</b> (absorber/gestionar).</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-3e",
+              "type": "shape",
+              "left": 507,
+              "top": 112,
+              "width": 219.5,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdfa",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#5eead4"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#0f766e;margin-bottom:6px\">3 · Instrumentos</p><p style=\"font-size:15px\">Eliminar → vender, diversificar.</p><p style=\"font-size:15px\">Ceder → asegurar.</p><p style=\"font-size:15px\">Asignar → políticas de bajo riesgo, reserva de capital.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-3f",
+              "type": "shape",
+              "left": 740.5,
+              "top": 112,
+              "width": 219.5,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b45309;margin-bottom:6px\">4 · Ejecución</p><p style=\"font-size:15px\">Criterios de aceptación → análisis → planes de actuación → implantación → evaluación → comunicación.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-3g",
+              "type": "shape",
+              "left": 40,
+              "top": 406,
+              "width": 920,
+              "height": 106,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#1d4ed8;margin-bottom:6px\">🧮 CASO SVOLTO</p><p style=\"font-size:13px\">CaixaBank presta solo con garanzie al 300% → <b>asignar</b> (política de bajo riesgo) · Unicaja assicura 5 M€ di bond → <b>ceder</b> · Sabadell vende cartolarizzazioni → <b>eliminar</b> (vender) · BBVA usa 359 M€ di capitale → <b>asignar</b> (reserva) · Santander: nessun collettivo oltre il 5% → <b>eliminar</b> parte (diversificar).</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-3h",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 1 · Fundamentos</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-3j",
+          "type": "speech",
+          "text": "Il processo di gestione del rischio ha quattro fasi: identificare, decidere, scegliere lo strumento, eseguire."
+        },
+        {
+          "id": "a-3k",
+          "type": "spotlight",
+          "elementId": "s-3d",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-3l",
+          "type": "speech",
+          "text": "Le decisioni possibili sono tre: eliminare o evitare, cedere, oppure assegnare, cioè assorbire il rischio e gestirlo."
+        },
+        {
+          "id": "a-3m",
+          "type": "spotlight",
+          "elementId": "s-3g",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-3n",
+          "type": "speech",
+          "text": "Ecco gli esempi della slide 45. Se la banca vende i crediti elimina il rischio; se lo assicura lo cede; se accantona capitale o adotta una politica prudente lo assegna. In un caso pratico, indica sempre decisione e strumento."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Basilea I → II → III",
+      "order": 7,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-45",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-3o",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8"
+            },
+            {
+              "id": "t-3p",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#1d4ed8;font-weight:bold\">TEMA 1 · FUNDAMENTOS</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-3q",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Basilea I → II → III</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-3r",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 150,
+              "height": 74,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Accordo</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-3s",
+              "type": "shape",
+              "left": 190,
+              "top": 112,
+              "width": 470,
+              "height": 74,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Cosa introduce</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-3t",
+              "type": "shape",
+              "left": 660,
+              "top": 112,
+              "width": 300,
+              "height": 74,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Da scrivere all'esame</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-3u",
+              "type": "shape",
+              "left": 40,
+              "top": 186,
+              "width": 150,
+              "height": 74,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Basilea I (1988)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-3v",
+              "type": "shape",
+              "left": 190,
+              "top": 186,
+              "width": 470,
+              "height": 74,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Primo requisito di capitale: <b>8% degli activos de riesgo</b>; centrato sul <b>credito</b> (ponderazioni 0-10-20-50-100%), poi integrato col mercato.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-3w",
+              "type": "shape",
+              "left": 660,
+              "top": 186,
+              "width": 300,
+              "height": 74,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Capital regulatorio in due tiers</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-3x",
+              "type": "shape",
+              "left": 40,
+              "top": 260,
+              "width": 150,
+              "height": 74,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Basilea II (2004)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-3y",
+              "type": "shape",
+              "left": 190,
+              "top": 260,
+              "width": 470,
+              "height": 74,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\"><b>Tre pilastri</b>: I requisiti minimi (8% di credito + mercato + <b>operacional</b>, la novità; PD, EAD, LGD, modelli interni) · II supervisione · III disciplina de mercado.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-3z",
+              "type": "shape",
+              "left": 660,
+              "top": 260,
+              "width": 300,
+              "height": 74,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Novità chiave: rischio operativo nel Pilar I</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-40",
+              "type": "shape",
+              "left": 40,
+              "top": 334,
+              "width": 150,
+              "height": 74,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px;font-weight:bold\">Basilea III (post 2008)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-41",
+              "type": "shape",
+              "left": 190,
+              "top": 334,
+              "width": 470,
+              "height": 74,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Più qualità e quantità del capitale: CET1 ≥ 4,5%, Tier 1 ≥ 6%, total ≥ 8%; <b>colchón de conservación 2,5%</b> e <b>contracíclico 0-2,5%</b>; <b>apalancamiento ≥ 3%</b>; liquidità: <b>LCR ≥ 1, NSFR ≥ 1</b>.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-42",
+              "type": "shape",
+              "left": 660,
+              "top": 334,
+              "width": 300,
+              "height": 74,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:13px\">Prima volta requisiti di liquidità e leva</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-43",
+              "type": "shape",
+              "left": 40,
+              "top": 422,
+              "width": 920,
+              "height": 90,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#b45309;margin-bottom:6px\">⭐ DA RICORDARE</p><p style=\"font-size:15px\">CET1 4,5% + colchón de conservación 2,5% = <b>7%</b> di CET1 “effettivo”. LCR = HQLA / (salidas − entradas a 30 giorni).</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-44",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 1 · Fundamentos</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-46",
+          "type": "spotlight",
+          "elementId": "s-42",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-47",
+          "type": "speech",
+          "text": "Basilea è una domanda breve molto probabile, e la traccia sei della domanda aperta. Basilea uno, nel 1988, introduce il requisito dell'otto per cento sugli attivi ponderati, quasi solo per il rischio di credito."
+        },
+        {
+          "id": "a-48",
+          "type": "speech",
+          "text": "Basilea due introduce i tre pilastri, e la grande novità è il requisito di capitale per il rischio operativo. Basilea tre, dopo la crisi del 2008, alza qualità e quantità del capitale, aggiunge i cuscinetti, il limite di leva e, per la prima volta, i requisiti di liquidità LCR e NSFR."
+        },
+        {
+          "id": "a-49",
+          "type": "spotlight",
+          "elementId": "s-43",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-4a",
+          "type": "speech",
+          "text": "Nel prossimo laboratorio calcolerai tu i ratio di una banca."
+        }
+      ]
+    },
+    {
+      "type": "interactive",
+      "title": "Laboratorio Basilea III",
+      "order": 8,
+      "content": {
+        "type": "interactive",
+        "html": "<!doctype html>\n<html lang=\"it\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Laboratorio Basilea III</title>\n<style>\n:root{--a:#1d4ed8;--ink:#1f2937;--mut:#64748b;--line:#e2e8f0}\n*{box-sizing:border-box}\nbody{margin:0;font-family:Inter,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#f1f5f9;padding:18px;line-height:1.45}\nh1{font-size:22px;margin:0 0 6px;color:#0f2a4a;border-left:6px solid var(--a);padding-left:10px}\nh2{font-size:17px;margin:4px 0 10px;color:#0f2a4a}\n.lead{color:#334155;margin:4px 0 14px}\n.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}\n.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}\n.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}\n.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}\nlabel{display:block;font-size:13px;color:#334155;margin:6px 0}\ninput,select,textarea{display:block;width:100%;margin-top:3px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;font-size:14px;background:#fff}\ntextarea{font-family:Menlo,Consolas,monospace;font-size:13px}\n.inline input,.inline select{display:inline-block;width:auto}\n.btn{background:var(--a);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer;font-size:14px;margin-top:8px}\n.btn.ghost{background:#fff;color:var(--a);border:1.5px solid var(--a)}\n.opt{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:8px;padding:9px;cursor:pointer;font:inherit;font-size:14px;text-align:center}\n.opt:hover{border-color:var(--a)}\n.opt.right{background:#dcfce7;border-color:#16a34a}.opt.wrong{background:#fee2e2;border-color:#dc2626}\n.pill{background:#e2e8f0;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}.pill.ok{background:#dcfce7;color:#166534}\n.res{padding:7px 10px;border-radius:8px;background:#f8fafc;margin:5px 0;font-size:14px;border:1px solid var(--line)}\n.good{background:#f0fdf4;border-color:#86efac;color:#14532d}.bad{background:#fef2f2;border-color:#fca5a5;color:#7f1d1d}\n.fb .good,.fb .bad{padding:10px;border-radius:8px;border:1px solid;margin-top:10px}\n.tip{background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:9px 11px;margin-top:10px;font-size:13.5px}\n.big{font-size:26px;font-weight:800}\ntable{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:5px 7px;text-align:right}th{background:#f1f5f9}\ntd.l,th.l{text-align:left}\n.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tab{border:1.5px solid var(--a);background:#fff;color:var(--a);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}.tab.on{background:var(--a);color:#fff}\n.hide{display:none}\nsvg text{font-family:inherit}\n</style></head><body>\n<h1>Laboratorio Basilea III</h1>\n\n<p class=\"lead\">Inserisci i dati della banca (in M€) e verifica se <b>cumple</b> i requisiti. I valori iniziali sono il caso svolto della slide 66.</p>\n<div class=\"grid2\">\n <div class=\"card\">\n  <label>CET1 <input id=\"cet1\" type=\"number\" value=\"6000\"></label>\n  <label>Tier 1 <input id=\"t1\" type=\"number\" value=\"6800\"></label>\n  <label>Capital total <input id=\"tot\" type=\"number\" value=\"8200\"></label>\n  <label>APR / RWA (activos ponderados por riesgo) <input id=\"rwa\" type=\"number\" value=\"80000\"></label>\n  <label>Exposición total (per il ratio de apalancamiento) <input id=\"exp\" type=\"number\" value=\"190000\"></label>\n  <label>Activos líquidos de alta calidad (HQLA) <input id=\"hqla\" type=\"number\" value=\"15000\"></label>\n  <label>Salidas a 30 días <input id=\"out\" type=\"number\" value=\"20000\"></label>\n  <label>Entradas a 30 días <input id=\"in\" type=\"number\" value=\"5000\"></label>\n  <label>Financiación estable disponible <input id=\"fsd\" type=\"number\" value=\"100000\"></label>\n  <label>Financiación estable requerida <input id=\"fsr\" type=\"number\" value=\"90000\"></label>\n </div>\n <div class=\"card\" id=\"res\"></div>\n</div>\n<script>\nconst v=id=>parseFloat(document.getElementById(id).value)||0;\nconst f=(x,d=2)=>x.toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d});\nfunction row(name,formula,val,min,isPct){\n  const okk=val>=min; const shown=isPct?f(val*100)+'%':f(val);\n  return '<div class=\"res '+(okk?'good':'bad')+'\"><b>'+name+'</b> = '+formula+' = <b>'+shown+'</b> '+(okk?'✅ cumple':'❌ no cumple')+' (mín. '+(isPct?f(min*100,1)+'%':f(min,0))+')</div>';\n}\nfunction calc(){\n  const rwa=v('rwa'); const net=v('out')-v('in');\n  let h='<h2>Risultati</h2>';\n  h+=row('Ratio CET1','CET1 / APR',v('cet1')/rwa,0.045,true);\n  h+=row('CET1 + colchón de conservación','CET1 / APR ≥ 4,5% + 2,5%',v('cet1')/rwa,0.07,true);\n  h+=row('Ratio Tier 1','Tier 1 / APR',v('t1')/rwa,0.06,true);\n  h+=row('Ratio capital total','Capital total / APR',v('tot')/rwa,0.08,true);\n  h+=row('Apalancamiento','Tier 1 / Exposición total',v('t1')/v('exp'),0.03,true);\n  h+=row('LCR','HQLA / (Salidas − Entradas)',v('hqla')/net,1,false);\n  h+=row('NSFR','FE disponible / FE requerida',v('fsd')/v('fsr'),1,false);\n  h+='<div class=\"tip\">⚠️ <b>Trappola LCR</b>: al denominatore vanno le <b>salidas netas</b> (uscite − entrate). Con le uscite lorde verrebbe '+f(v('hqla')/v('out'))+' e la conclusione sarebbe sbagliata.</div>';\n  h+='<div class=\"tip\">✍️ <b>Conclusione da scrivere</b>: «La entidad cumple / no cumple con el requisito mínimo…» + indica il punto debole e cosa faresti (aumentare HQLA, capitale, ridurre RWA).</div>';\n  document.getElementById('res').innerHTML=h;\n}\ndocument.querySelectorAll('input').forEach(x=>x.oninput=calc); calc();\n</script>\n</body></html>",
+        "widgetType": "simulation"
+      },
+      "actions": [
+        {
+          "id": "a-4b",
+          "type": "speech",
+          "text": "Modifica i numeri e osserva quando la banca smette di rispettare i requisiti. Fai attenzione al denominatore dell'LCR."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Avversione al rischio e misure di rischio",
+      "order": 9,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-4i",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-4c",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#1d4ed8"
+            },
+            {
+              "id": "t-4d",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#1d4ed8;font-weight:bold\">TEMA 1 · FUNDAMENTOS</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-4e",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Avversione al rischio e misure di rischio</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-4f",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 430,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#0f172a",
+              "text": {
+                "content": "<p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">RENDIMENTO</p><p style=\"font-size:18px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">R = (V_fin − V_ini) / V_ini</p><p style=\"font-size:18px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">R_anual = (1 + R_d)^252 − 1</p><p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">VOLATILIDAD = DESVIACIÓN TÍPICA</p><p style=\"font-size:18px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">σ = √[ Σ(R_t − R̄)² / (n−1) ]</p><p style=\"font-size:18px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">σ_anual = σ_d · √252</p><p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">UTILIDAD ESPERADA</p><p style=\"font-size:18px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">E[U] = p·ln(x₁) + (1−p)·ln(x₂)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#e2e8f0",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-4g",
+              "type": "shape",
+              "left": 490,
+              "top": 112,
+              "width": 470,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#1d4ed8;margin-bottom:6px\">🧮 CASO SVOLTO</p><p style=\"font-size:14px\"><b>Averso</b> = utilità <b>cóncava</b> · <b>Propenso</b> = convexa · <b>Neutral</b> = lineal.</p><p style=\"font-size:14px\">Ricchezza 150 o 50, p = 0,5: E = 100. E[U] = 0,5·ln150 + 0,5·ln50 = <b>4,461</b> < ln100 = 4,605 → averso.</p><p style=\"font-size:14px\">Equivalente cierto = e^4,461 = 86,6 · <b>Prima de riesgo</b> = 100 − 86,6 = 13,4.</p><p style=\"font-size:14px\"><b>Asimetría</b> &lt; 0: cola izquierda, più forti perdite. <b>Curtosis</b> &gt; 0: leptocúrtica, <b>colas gruesas</b> → investimento più rischioso di uno normale.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-4h",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 1 · Fundamentos</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-4j",
+          "type": "spotlight",
+          "elementId": "s-4f",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-4k",
+          "type": "speech",
+          "text": "Domanda di test regalata: la volatilità si misura con la deviazione standard dei rendimenti, non con la media."
+        },
+        {
+          "id": "a-4l",
+          "type": "spotlight",
+          "elementId": "s-4g",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-4m",
+          "type": "speech",
+          "text": "Per l'avversione al rischio: l'avverso ha una funzione di utilità concava e preferisce il valore atteso certo alla lotteria. E ricorda asimmetria e curtosi: code spesse significano più eventi estremi, quindi più rischio. È una domanda breve citata dal professore."
+        }
+      ]
+    },
+    {
+      "type": "interactive",
+      "title": "Laboratorio: volatilità e utilità",
+      "order": 10,
+      "content": {
+        "type": "interactive",
+        "html": "<!doctype html>\n<html lang=\"it\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Laboratorio: volatilità e avversione al rischio</title>\n<style>\n:root{--a:#1d4ed8;--ink:#1f2937;--mut:#64748b;--line:#e2e8f0}\n*{box-sizing:border-box}\nbody{margin:0;font-family:Inter,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#f1f5f9;padding:18px;line-height:1.45}\nh1{font-size:22px;margin:0 0 6px;color:#0f2a4a;border-left:6px solid var(--a);padding-left:10px}\nh2{font-size:17px;margin:4px 0 10px;color:#0f2a4a}\n.lead{color:#334155;margin:4px 0 14px}\n.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}\n.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}\n.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}\n.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}\nlabel{display:block;font-size:13px;color:#334155;margin:6px 0}\ninput,select,textarea{display:block;width:100%;margin-top:3px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;font-size:14px;background:#fff}\ntextarea{font-family:Menlo,Consolas,monospace;font-size:13px}\n.inline input,.inline select{display:inline-block;width:auto}\n.btn{background:var(--a);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer;font-size:14px;margin-top:8px}\n.btn.ghost{background:#fff;color:var(--a);border:1.5px solid var(--a)}\n.opt{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:8px;padding:9px;cursor:pointer;font:inherit;font-size:14px;text-align:center}\n.opt:hover{border-color:var(--a)}\n.opt.right{background:#dcfce7;border-color:#16a34a}.opt.wrong{background:#fee2e2;border-color:#dc2626}\n.pill{background:#e2e8f0;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}.pill.ok{background:#dcfce7;color:#166534}\n.res{padding:7px 10px;border-radius:8px;background:#f8fafc;margin:5px 0;font-size:14px;border:1px solid var(--line)}\n.good{background:#f0fdf4;border-color:#86efac;color:#14532d}.bad{background:#fef2f2;border-color:#fca5a5;color:#7f1d1d}\n.fb .good,.fb .bad{padding:10px;border-radius:8px;border:1px solid;margin-top:10px}\n.tip{background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:9px 11px;margin-top:10px;font-size:13.5px}\n.big{font-size:26px;font-weight:800}\ntable{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:5px 7px;text-align:right}th{background:#f1f5f9}\ntd.l,th.l{text-align:left}\n.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tab{border:1.5px solid var(--a);background:#fff;color:var(--a);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}.tab.on{background:var(--a);color:#fff}\n.hide{display:none}\nsvg text{font-family:inherit}\n</style></head><body>\n<h1>Laboratorio: volatilità e avversione al rischio</h1>\n\n<div class=\"grid2\">\n<div class=\"card\">\n <h2>1 · Rendimento e volatilità</h2>\n <p>Incolla i prezzi (uno per riga o separati da spazio). Calcolo i rendimenti semplici, la media, la <b>desviación típica</b> (= volatilidad), asimmetria e curtosi.</p>\n <textarea id=\"px\" rows=\"5\">97.5 98.3 97.9 99.1 98.4 96.2 97.0 98.8 99.5 97.7 98.9</textarea>\n <div id=\"out1\"></div>\n</div>\n<div class=\"card\">\n <h2>2 · Utilità attesa (ln)</h2>\n <label>Esito favorevole <input id=\"g\" type=\"number\" value=\"150\"></label>\n <label>Esito sfavorevole <input id=\"b\" type=\"number\" value=\"50\"></label>\n <label>Probabilità esito favorevole p <input id=\"p\" type=\"number\" value=\"0.5\" step=\"0.05\"></label>\n <div id=\"out2\"></div>\n</div>\n</div>\n<script>\nconst f=(x,d=4)=>Number(x).toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d});\nfunction stats(){\n  const P=document.getElementById('px').value.trim().split(/[\\s;]+/).map(s=>parseFloat(s.replace(',','.'))).filter(x=>!isNaN(x));\n  if(P.length<4){document.getElementById('out1').innerHTML='<p class=\"bad\">Servono almeno 4 prezzi.</p>';return;}\n  const R=[];for(let i=1;i<P.length;i++)R.push((P[i]-P[i-1])/P[i-1]);\n  const n=R.length,m=R.reduce((a,b)=>a+b,0)/n;\n  const s=Math.sqrt(R.reduce((a,r)=>a+(r-m)**2,0)/(n-1));\n  const sk=n/((n-1)*(n-2))*R.reduce((a,r)=>a+((r-m)/s)**3,0);\n  const ku=R.reduce((a,r)=>a+((r-m)/s)**4,0)/n-3;\n  document.getElementById('out1').innerHTML=\n   '<div class=\"res\">n rendimenti = '+n+'</div>'+\n   '<div class=\"res\">Media diaria R̄ = <b>'+f(m*100,3)+'%</b></div>'+\n   '<div class=\"res\">σ diaria = <b>'+f(s*100,3)+'%</b> → σ anual = σ·√252 = <b>'+f(s*Math.sqrt(252)*100,2)+'%</b></div>'+\n   '<div class=\"res\">Rendimiento anual = (1+R̄)^252 − 1 = <b>'+f((Math.pow(1+m,252)-1)*100,2)+'%</b></div>'+\n   '<div class=\"res\">Asimetría = <b>'+f(sk,2)+'</b> '+(sk<0?'(cola izquierda: più rischio di forti perdite)':'(cola derecha)')+'</div>'+\n   '<div class=\"res\">Curtosis (exceso) = <b>'+f(ku,2)+'</b> '+(ku>0?'(leptocúrtica: colas gruesas → il VaR paramétrico sottostima)':'(platicúrtica / ~normale)')+'</div>';\n}\nfunction util(){\n  const g=+document.getElementById('g').value,b=+document.getElementById('b').value,p=+document.getElementById('p').value;\n  const ev=p*g+(1-p)*b, eu=p*Math.log(g)+(1-p)*Math.log(b), ce=Math.exp(eu);\n  document.getElementById('out2').innerHTML=\n   '<div class=\"res\">Valor esperado = '+f(ev,2)+'</div>'+\n   '<div class=\"res\">E[U] = p·ln('+g+') + (1−p)·ln('+b+') = <b>'+f(eu,3)+'</b></div>'+\n   '<div class=\"res\">U(valor esperado) = ln('+f(ev,2)+') = <b>'+f(Math.log(ev),3)+'</b></div>'+\n   '<div class=\"res '+(Math.log(ev)>eu?'good':'')+'\">'+(Math.log(ev)>eu?'U(E) > E[U] → <b>averso al riesgo</b> (utilità cóncava)':'neutral')+'</div>'+\n   '<div class=\"res\">Equivalente cierto = e^E[U] = <b>'+f(ce,2)+'</b></div>'+\n   '<div class=\"res\">Prima de riesgo = '+f(ev,2)+' − '+f(ce,2)+' = <b>'+f(ev-ce,2)+'</b></div>'+\n   '<div class=\"tip\">Cóncava = averso · Convexa = propenso · Lineal = neutral.</div>';\n}\ndocument.querySelectorAll('input,textarea').forEach(x=>x.oninput=()=>{stats();util();}); stats(); util();\n</script>\n</body></html>",
+        "widgetType": "simulation"
+      },
+      "actions": [
+        {
+          "id": "a-4n",
+          "type": "speech",
+          "text": "Prova a cambiare i prezzi: inserisci un crollo improvviso e guarda come cambiano asimmetria e curtosi."
+        }
+      ]
+    },
+    {
+      "type": "interactive",
+      "title": "Gioco: che rischio è?",
+      "order": 11,
+      "content": {
+        "type": "interactive",
+        "html": "<!doctype html>\n<html lang=\"it\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Gioco: che rischio è?</title>\n<style>\n:root{--a:#1d4ed8;--ink:#1f2937;--mut:#64748b;--line:#e2e8f0}\n*{box-sizing:border-box}\nbody{margin:0;font-family:Inter,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#f1f5f9;padding:18px;line-height:1.45}\nh1{font-size:22px;margin:0 0 6px;color:#0f2a4a;border-left:6px solid var(--a);padding-left:10px}\nh2{font-size:17px;margin:4px 0 10px;color:#0f2a4a}\n.lead{color:#334155;margin:4px 0 14px}\n.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}\n.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}\n.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}\n.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}\nlabel{display:block;font-size:13px;color:#334155;margin:6px 0}\ninput,select,textarea{display:block;width:100%;margin-top:3px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;font-size:14px;background:#fff}\ntextarea{font-family:Menlo,Consolas,monospace;font-size:13px}\n.inline input,.inline select{display:inline-block;width:auto}\n.btn{background:var(--a);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer;font-size:14px;margin-top:8px}\n.btn.ghost{background:#fff;color:var(--a);border:1.5px solid var(--a)}\n.opt{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:8px;padding:9px;cursor:pointer;font:inherit;font-size:14px;text-align:center}\n.opt:hover{border-color:var(--a)}\n.opt.right{background:#dcfce7;border-color:#16a34a}.opt.wrong{background:#fee2e2;border-color:#dc2626}\n.pill{background:#e2e8f0;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}.pill.ok{background:#dcfce7;color:#166534}\n.res{padding:7px 10px;border-radius:8px;background:#f8fafc;margin:5px 0;font-size:14px;border:1px solid var(--line)}\n.good{background:#f0fdf4;border-color:#86efac;color:#14532d}.bad{background:#fef2f2;border-color:#fca5a5;color:#7f1d1d}\n.fb .good,.fb .bad{padding:10px;border-radius:8px;border:1px solid;margin-top:10px}\n.tip{background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:9px 11px;margin-top:10px;font-size:13.5px}\n.big{font-size:26px;font-weight:800}\ntable{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:5px 7px;text-align:right}th{background:#f1f5f9}\ntd.l,th.l{text-align:left}\n.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tab{border:1.5px solid var(--a);background:#fff;color:var(--a);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}.tab.on{background:var(--a);color:#fff}\n.hide{display:none}\nsvg text{font-family:inherit}\n</style></head><body>\n<h1>Gioco: che rischio è?</h1>\n\n<p class=\"lead\">Leggi la situazione e scegli la <b>categoria di rischio según su naturaleza</b>. È esattamente il blocco <b>“Unir conceptos”</b> e l'esercizio “origen y categoría” delle slide.</p>\n<div class=\"card\" id=\"game\">\n  <div class=\"row between\"><span class=\"pill\" id=\"prog\"></span><span class=\"pill ok\" id=\"score\"></span></div>\n  <h2 id=\"q\"></h2>\n  <div class=\"grid3\" id=\"opts\"></div>\n  <div id=\"fb\" class=\"fb\"></div>\n  <button class=\"btn\" id=\"next\" style=\"display:none\">Prossima ➜</button>\n</div>\n<div class=\"card\" id=\"end\" style=\"display:none\"></div>\n<script>\nconst CATS = ['Crédito','Mercado','Liquidez','Operativo','Legal','Estratégico','De negocio','Reputacional','Ambiental'];\nconst Q = [\n ['Un fondo deve vendere d\\'urgenza bond di una piccola impresa e trova a malapena compratori (forte sconto sul prezzo).','Liquidez','Liquidez de mercado: non si riesce a vendere un attivo rapidamente senza perdere sul prezzo (horquilla bid-ask ampia). Esempio del professore.'],\n ['Un\\'impresa con 10 M€ di immobili e 50.000 € in cassa non riesce a pagare domani una fattura da 300.000 €.','Liquidez','Liquidez de financiación: desfase temporal de flujos de caja. Solvente ≠ liquida!'],\n ['Un cliente della banca smette di pagare le rate del mutuo.','Crédito','Incumplimiento del prestatario: rischio di credito (contraparte).'],\n ['Il prezzo delle azioni in portafoglio scende del 12% in una settimana.','Mercado','Variaciones adversas en los precios (cotizaciones): rischio di mercato.'],\n ['La piattaforma di pagamento cade per un attacco informatico durante il Black Friday.','Operativo','Fallo de sistemas / evento externo: rischio operativo (caso Redsys). Conseguenze: legale e reputazionale.'],\n ['Un contratto risulta nullo perché la controparte non aveva capacità legale di firmarlo.','Legal','Riesgo legal: documentación, legislación, capacidad de las contrapartes.'],\n ['Nuovi dazi USA–UE rendono inutile il piano di espansione dell\\'impresa negli Stati Uniti.','Estratégico','Cambios inesperados en el contexto económico o político che colpiscono le decisioni di lungo periodo.'],\n ['Un concorrente lancia un prodotto migliore e le vendite calano del 20%.','De negocio','Relazione producto–mercado: cala il volumen de negocio / márgenes.'],\n ['Una notizia falsa sui social sulla banca fa scappare clienti e depositi.','Reputacional','Danno al prestigio / imagen corporativa, anche causato da terzi.'],\n ['Si scopre cadmio nei fanghi scaricati dallo stabilimento: multe e bonifica.','Ambiental','Danno finanziario derivante da un daño al medioambiente.'],\n ['Il Paese del debitore non ha più dollari e il debitore non può pagare nella valuta del contratto.','Crédito','È rischio di credito, sottotipo riesgo país – de transferencia (Tema 2).'],\n ['Un dipendente nasconde per mesi le perdite delle sue operazioni di trading.','Operativo','Fraude interno: rischio operativo (persone). Categoria 1 di Basilea.'],\n];\nlet i=0, ok=0, done=false;\nconst $=id=>document.getElementById(id);\nfunction render(){\n  done=false; const [txt]=Q[i];\n  $('prog').textContent='Situazione '+(i+1)+' di '+Q.length; $('score').textContent='Punti: '+ok;\n  $('q').textContent=txt; $('fb').innerHTML=''; $('next').style.display='none';\n  $('opts').innerHTML=''; CATS.forEach(c=>{const b=document.createElement('button');b.className='opt';b.textContent=c;b.onclick=()=>pick(b,c);$('opts').appendChild(b);});\n}\nfunction pick(btn,c){\n  if(done)return; done=true; const [,ans,why]=Q[i];\n  [...$('opts').children].forEach(b=>{if(b.textContent===ans)b.classList.add('right');});\n  if(c===ans){ok++;$('fb').innerHTML='<div class=\"good\">✅ Giusto! '+why+'</div>';}\n  else{btn.classList.add('wrong');$('fb').innerHTML='<div class=\"bad\">❌ Era <b>'+ans+'</b>. '+why+'</div>';}\n  $('score').textContent='Punti: '+ok; $('next').style.display='inline-block';\n}\n$('next').onclick=()=>{i++; if(i<Q.length)render(); else {$('game').style.display='none';$('end').style.display='block';$('end').innerHTML='<h2>Risultato: '+ok+' / '+Q.length+'</h2><p>'+(ok>=10?'Ottimo: il blocco “Relacionar” è punti sicuri.':'Ripassa la tabella “según su naturaleza” e riprova.')+'</p><button class=\"btn\" onclick=\"location.reload()\">Ricomincia</button>';}};\nrender();\n</script>\n</body></html>",
+        "widgetType": "simulation"
+      },
+      "actions": [
+        {
+          "id": "a-4o",
+          "type": "speech",
+          "text": "Ora tocca a te: dodici situazioni, nove categorie. Punta ad almeno dieci risposte giuste."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Verifica Tema 1 · stile esame",
+      "order": 12,
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "q1",
+            "type": "single",
+            "question": "Verdadero o falso? «Todas las situaciones de riesgo implican incertidumbre, pero no todas las situaciones de incertidumbre implican riesgo.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "analysis": "VERDADERO. Il rischio richiede incertezza (se il risultato è certo non c'è rischio), ma un'incertezza che non tocca i nostri interessi economici non è rischio (es. pioggia senza attività esposta).",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q2",
+            "type": "single",
+            "question": "Verdadero o falso? «Una empresa con un patrimonio neto muy positivo no puede sufrir un problema de liquidez.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "FALSO. Solvencia ≠ liquidez: può avere molti attivi immobilizzati e non avere tesorería per pagare a tempo (desfase de flujos de caja).",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q3",
+            "type": "single",
+            "question": "Verdadero o falso? «La volatilidad de un activo se mide mediante su rentabilidad media.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "FALSO. Si misura con la desviación típica dei rendimenti; la media misura il rendimento, non la dispersione.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q4",
+            "type": "single",
+            "question": "Verdadero o falso? «Basilea II introduce por primera vez requerimientos de capital por riesgo operacional.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "analysis": "VERDADERO. Basilea I copriva solo credito (poi mercato); Basilea II aggiunge l'operacional nel Pilar I.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q5",
+            "type": "single",
+            "question": "Verdadero o falso? «Un inversor averso al riesgo tiene una función de utilidad convexa.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "FALSO. È cóncava: preferisce il valore atteso certo alla lotteria con lo stesso valore atteso. La convessa è del propenso.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q6",
+            "type": "single",
+            "question": "La volatilidad de un activo se mide mediante:",
+            "options": [
+              {
+                "label": "La media de los rendimientos",
+                "value": "A"
+              },
+              {
+                "label": "La desviación típica de los rendimientos",
+                "value": "B"
+              },
+              {
+                "label": "El coeficiente de asimetría",
+                "value": "C"
+              },
+              {
+                "label": "El rendimiento máximo observado",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "Volatilidad = desviación típica (σ) dei rendimenti. Esempio dato dal professore.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q7",
+            "type": "single",
+            "question": "Un fondo necesita vender con urgencia obligaciones de una pequeña empresa y apenas encuentra compradores. ¿Qué riesgo es?",
+            "options": [
+              {
+                "label": "Liquidez de mercado",
+                "value": "A"
+              },
+              {
+                "label": "Liquidez de financiación",
+                "value": "B"
+              },
+              {
+                "label": "Crédito",
+                "value": "C"
+              },
+              {
+                "label": "Operacional",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "analysis": "Liquidez de mercado: impossibilità di vendere rapidamente un attivo senza un forte sconto.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q8",
+            "type": "single",
+            "question": "Según Basilea III, el ratio CET1 mínimo (sin colchones) es:",
+            "options": [
+              {
+                "label": "8%",
+                "value": "A"
+              },
+              {
+                "label": "6%",
+                "value": "B"
+              },
+              {
+                "label": "4,5%",
+                "value": "C"
+              },
+              {
+                "label": "3%",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "analysis": "CET1 ≥ 4,5%; Tier 1 ≥ 6%; capital total ≥ 8%; apalancamiento ≥ 3%.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q9",
+            "type": "single",
+            "question": "Una distribución con curtosis positiva (en exceso) es:",
+            "options": [
+              {
+                "label": "Platicúrtica",
+                "value": "A"
+              },
+              {
+                "label": "Mesocúrtica",
+                "value": "B"
+              },
+              {
+                "label": "Leptocúrtica, con colas pesadas",
+                "value": "C"
+              },
+              {
+                "label": "Simétrica por definición",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "analysis": "Curtosi > 0 → leptocúrtica: più eventi estremi della normale.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q10",
+            "type": "single",
+            "question": "CaixaBank solo presta si el préstamo se devuelve en 3 años y con garantías del 300%. ¿Qué decisión toma?",
+            "options": [
+              {
+                "label": "Eliminar (vender)",
+                "value": "A"
+              },
+              {
+                "label": "Ceder (asegurar)",
+                "value": "B"
+              },
+              {
+                "label": "Asignar (política de bajo riesgo)",
+                "value": "C"
+              },
+              {
+                "label": "Diversificar",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "analysis": "Accetta il rischio ma lo limita con una política de bajo riesgo → asignar.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q11",
+            "type": "short_answer",
+            "question": "¿Qué es un cisne verde?",
+            "analysis": "Es el equivalente del cisne negro (evento raro, inesperado y de impacto enorme) pero asociado al riesgo climático/ambiental: una crisis financiera originada por la crisis climática (BIS, 2020), casi segura a largo plazo y con impactos muy difíciles de estimar.",
+            "commentPrompt": "Es el equivalente del cisne negro (evento raro, inesperado y de impacto enorme) pero asociado al riesgo climático/ambiental: una crisis financiera originada por la crisis climática (BIS, 2020), casi segura a largo plazo y con impactos muy difíciles de estimar.",
+            "hasAnswer": false,
+            "points": 2
+          },
+          {
+            "id": "q12",
+            "type": "short_answer",
+            "question": "Diferencia entre riesgo estratégico y riesgo de negocio.",
+            "analysis": "El estratégico nace de cambios inesperados en el contexto económico o político y afecta a las decisiones de largo plazo (dónde y cómo competir; ej. aranceles). El de negocio es la caída del volumen o de los márgenes por la relación producto-mercado (competencia, demanda) en el día a día. Basilea excluye el estratégico del riesgo operacional.",
+            "commentPrompt": "El estratégico nace de cambios inesperados en el contexto económico o político y afecta a las decisiones de largo plazo (dónde y cómo competir; ej. aranceles). El de negocio es la caída del volumen o de los márgenes por la relación producto-mercado (competencia, demanda) en el día a día. Basilea excluye el estratégico del riesgo operacional.",
+            "hasAnswer": false,
+            "points": 2
+          },
+          {
+            "id": "q13",
+            "type": "short_answer",
+            "question": "¿Qué añadió Basilea II respecto a Basilea I? ¿Y Basilea III?",
+            "analysis": "Basilea II: tres pilares (I requisitos mínimos de capital más sensibles al riesgo e inclusión del riesgo operacional y modelos internos PD/EAD/LGD; II supervisión; III disciplina de mercado). Basilea III (tras 2008): más calidad y cantidad de capital (CET1 4,5%), colchones de conservación (2,5%) y contracíclico, ratio de apalancamiento (3%) y por primera vez requisitos de liquidez (LCR y NSFR).",
+            "commentPrompt": "Basilea II: tres pilares (I requisitos mínimos de capital más sensibles al riesgo e inclusión del riesgo operacional y modelos internos PD/EAD/LGD; II supervisión; III disciplina de mercado). Basilea III (tras 2008): más calidad y cantidad de capital (CET1 4,5%), colchones de conservación (2,5%) y contracíclico, ratio de apalancamiento (3%) y por primera vez requisitos de liquidez (LCR y NSFR).",
+            "hasAnswer": false,
+            "points": 2
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "a-4p",
+          "type": "speech",
+          "text": "Ultima prova: vero o falso con giustificazione, test e domande brevi. Nel test vero, ricorda che le risposte sbagliate tolgono punti."
+        }
+      ]
+    }
+  ],
+  "mediaIndex": {}
+}

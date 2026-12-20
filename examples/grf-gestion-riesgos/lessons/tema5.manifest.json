@@ -1,0 +1,2449 @@
+{
+  "formatVersion": 1,
+  "exportedAt": "2026-12-19T12:00:00.000Z",
+  "appVersion": "grf-lessons-1.0",
+  "stage": {
+    "name": "GRF · Tema 5 · Gestión del riesgo operacional",
+    "description": "Definizione di Basilea, in cosa si differenzia dagli altri rischi, quattro fonti, sette categorie di Basilea, perdite attese/inattese/stress, metodi BIA, Standard e AMA, e il caso integrato Redsys. Con gioco di classificazione e calcolatore del capitale.",
+    "language": "Italiano, con i termini tecnici in spagnolo usati all'esame",
+    "createdAt": 1797681600000,
+    "updatedAt": 1797681600000
+  },
+  "agents": [
+    {
+      "name": "Prof. Riesgos",
+      "role": "teacher",
+      "persona": "Docente di Gestión de Riesgos Financieros (Universidad de León). Spiega in italiano usando i termini spagnoli dell'esame, insiste su calcolo + interpretazione e sulle trappole tipiche.",
+      "avatar": "/avatars/teacher.png",
+      "color": "#1d4ed8",
+      "priority": 10
+    },
+    {
+      "name": "Compagno curioso",
+      "role": "student",
+      "persona": "Studente che prepara lo stesso esame e fa le domande che farebbe chi studia per la prima volta.",
+      "avatar": "/avatars/curious.png",
+      "color": "#0284c7",
+      "priority": 5
+    }
+  ],
+  "scenes": [
+    {
+      "type": "slide",
+      "title": "Gestión del riesgo operacional",
+      "order": 0,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-ef",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-e6",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 562.5,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#0f2a4a"
+            },
+            {
+              "id": "s-e7",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 14,
+              "height": 562.5,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b91c1c"
+            },
+            {
+              "id": "t-e8",
+              "type": "text",
+              "left": 70,
+              "top": 60,
+              "width": 860,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:15px;letter-spacing:3px;color:#93c5fd;font-weight:bold\">GESTIÓN DE RIESGOS FINANCIEROS · TEMA 5</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-e9",
+              "type": "text",
+              "left": 70,
+              "top": 100,
+              "width": 860,
+              "height": 120,
+              "rotate": 0,
+              "content": "<p style=\"font-size:44px;font-weight:bold;line-height:1.15\">Gestión del riesgo operacional</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-ea",
+              "type": "text",
+              "left": 70,
+              "top": 230,
+              "width": 860,
+              "height": 60,
+              "rotate": 0,
+              "content": "<p style=\"font-size:19px;color:#cbd5e1\">Cosa può andare storto dentro (e fuori) l'azienda: persone, processi, sistemi ed eventi esterni.</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#ffffff",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "s-eb",
+              "type": "shape",
+              "left": 70,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Domanda breve sicura</p><p style=\"font-size:14px;color:#e2e8f0\">In cosa si differenzia dagli altri rischi? (ripetuto 4 volte in aula)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ec",
+              "type": "shape",
+              "left": 288.5,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Definizione</p><p style=\"font-size:14px;color:#e2e8f0\">Basilea II, da scrivere parola per parola</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ed",
+              "type": "shape",
+              "left": 507,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Classificazione</p><p style=\"font-size:14px;color:#e2e8f0\">4 fonti · 7 categorie di Basilea</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ee",
+              "type": "shape",
+              "left": 725.5,
+              "top": 330,
+              "width": 204.5,
+              "height": 150,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#13365e",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#2b5687"
+              },
+              "text": {
+                "content": "<p style=\"font-size:15px;font-weight:bold;color:#fcd34d;margin-bottom:6px\">Caso pratico</p><p style=\"font-size:14px;color:#e2e8f0\">Cyberattacco a Redsys: operativo → legale → reputazionale</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-eg",
+          "type": "speech",
+          "text": "Ultimo tema: il rischio operativo."
+        },
+        {
+          "id": "a-eh",
+          "type": "spotlight",
+          "elementId": "s-eb",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-ei",
+          "type": "speech",
+          "text": "Il professore ha ripetuto quattro volte in aula la sua caratteristica unica: lo assumi, ma non ti dà aspettative di guadagno, e le assicurazioni non lo coprono. Sarà quasi certamente una domanda breve."
+        },
+        {
+          "id": "a-ej",
+          "type": "spotlight",
+          "elementId": "s-ee",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-ek",
+          "type": "speech",
+          "text": "E il caso Redsys è il modello di caso pratico integrato che collega più rischi."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Definizione e cosa include",
+      "order": 1,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-es",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-el",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b91c1c"
+            },
+            {
+              "id": "t-em",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#b91c1c;font-weight:bold\">TEMA 5 · RIESGO OPERACIONAL</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-en",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Definizione e cosa include</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "t-eo",
+              "type": "text",
+              "left": 40,
+              "top": 112,
+              "width": 540,
+              "height": 400,
+              "rotate": 0,
+              "content": "<p style=\"font-size:17px;margin-bottom:8px\"><span style=\"color:#94a3b8\">●</span>&nbsp; <b>Basilea II</b>: «Riesgo de pérdida debido a la inadecuación o a fallos de los <b>procesos</b>, el <b>personal</b> y los <b>sistemas internos</b> o bien a causa de <b>acontecimientos externos</b>».</p><p style=\"font-size:17px;margin-bottom:8px\"><span style=\"color:#94a3b8\">●</span>&nbsp; <b>Incluye</b> el riesgo <b>legal</b>; <b>excluye</b> el <b>estratégico</b> y el <b>reputacional</b> (non per motivi concettuali: sono difficili da misurare e modellare).</p><p style=\"font-size:17px;margin-bottom:8px\"><span style=\"color:#94a3b8\">●</span>&nbsp; Un evento deve generare una pérdida con <b>reflejo contable</b>; se non c'è perdita (rapina fallita) è una <b>cuasi-pérdida</b> (near miss).</p><p style=\"font-size:17px;margin-bottom:8px\"><span style=\"color:#94a3b8\">●</span>&nbsp; Due dimensioni: <b>severidad</b> (impatto) e <b>frecuencia</b>. Factor de riesgo = punto debole che può favorire un evento.</p><p style=\"font-size:17px;margin-bottom:8px\"><span style=\"color:#94a3b8\">●</span>&nbsp; Inerente a <b>tutti</b> i prodotti, attività, processi e sistemi: ogni dipendente ne è responsabile. Oggi cresce il <b>ciberriesgo</b>.</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "s-ep",
+              "type": "shape",
+              "left": 600,
+              "top": 112,
+              "width": 360,
+              "height": 170,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f5f3ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#c4b5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#6d28d9;margin-bottom:6px\">🎯 ALL'ESAME</p><p style=\"font-size:15px\">La grande novità di <b>Basilea II</b> rispetto al 1988 è proprio il <b>requisito di capitale per il rischio operativo</b> (Pilar I).</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-eq",
+              "type": "shape",
+              "left": 600,
+              "top": 296,
+              "width": 360,
+              "height": 216,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fef2f2",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fca5a5"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#b91c1c;margin-bottom:6px\">⚠️ TRAPPOLA</p><p style=\"font-size:15px\">«El riesgo operacional incluye el reputacional» → <b>FALSO</b>. Include il legale, esclude strategico e reputazionale.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-er",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 5 · Riesgo operacional</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-et",
+          "type": "spotlight",
+          "elementId": "t-eo",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-eu",
+          "type": "speech",
+          "text": "La definizione di Basilea due va scritta parola per parola: perdite dovute a processi, personale e sistemi interni inadeguati o falliti, oppure a eventi esterni."
+        },
+        {
+          "id": "a-ev",
+          "type": "spotlight",
+          "elementId": "s-eq",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-ew",
+          "type": "speech",
+          "text": "Include il rischio legale, ma esclude strategico e reputazionale, perché sono difficili da misurare. È un vero o falso molto probabile."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "In cosa si differenzia dagli altri rischi",
+      "order": 2,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-f5",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-ex",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b91c1c"
+            },
+            {
+              "id": "t-ey",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#b91c1c;font-weight:bold\">TEMA 5 · RIESGO OPERACIONAL</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-ez",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">In cosa si differenzia dagli altri rischi</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-f0",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 250,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fef2f2",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fca5a5"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b91c1c;margin-bottom:6px\">💰 Nessun rendimento atteso</p><p style=\"font-size:15px\">Credito e mercato si assumono <b>volontariamente</b> in cambio di un rendimento (riesgos remunerados).</p><p style=\"font-size:15px\">L'operativo è <b>inerente</b> all'attività: porta solo perdite possibili.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-f1",
+              "type": "shape",
+              "left": 351.3333333333333,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 250,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b45309;margin-bottom:6px\">🛡️ Poco assicurabile</p><p style=\"font-size:15px\">Nel 2015 solo ~<b>1%</b> delle perdite operative era coperto da polizze.</p><p style=\"font-size:15px\">Assicurarlo disincentiverebbe i controlli interni.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-f2",
+              "type": "shape",
+              "left": 662.6666666666666,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 250,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#1d4ed8;margin-bottom:6px\">📊 Difficile da misurare</p><p style=\"font-size:15px\">Molti eventi piccoli e frequenti + pochi eventi rari e gravissimi; poche serie di dati.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-f3",
+              "type": "shape",
+              "left": 40,
+              "top": 376,
+              "width": 920,
+              "height": 136,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdf4",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#86efac"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#15803d;margin-bottom:6px\">✍️ COME RISPONDERE</p><p style=\"font-size:14px\">«A diferencia de los riesgos de crédito y de mercado, el riesgo operacional <b>no se asume a cambio de una rentabilidad esperada</b>: es inherente a la actividad, solo genera pérdidas potenciales y <b>las aseguradoras apenas lo cubren</b>.» Si può solo ridurre (controlli) o trasferire in parte.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-f4",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 5 · Riesgo operacional</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-f6",
+          "type": "spotlight",
+          "elementId": "s-f0",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-f7",
+          "type": "speech",
+          "text": "Ecco la risposta che vuole il professore. Gli altri rischi li assumi aspettandoti un guadagno: presti per incassare interessi, compri azioni per guadagnare. Il rischio operativo no: lo hai per il solo fatto di operare."
+        },
+        {
+          "id": "a-f8",
+          "type": "spotlight",
+          "elementId": "s-f1",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-f9",
+          "type": "speech",
+          "text": "E normalmente non viene coperto dalle assicurazioni, perché toglierebbe alla banca l'incentivo a fare buoni controlli interni."
+        },
+        {
+          "id": "a-fa",
+          "type": "spotlight",
+          "elementId": "s-f3",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-fb",
+          "type": "speech",
+          "text": "Impara questa frase in spagnolo: è pronta da scrivere all'esame."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Quattro fonti e sette categorie di Basilea",
+      "order": 3,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-g5",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-fc",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b91c1c"
+            },
+            {
+              "id": "t-fd",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#b91c1c;font-weight:bold\">TEMA 5 · RIESGO OPERACIONAL</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-fe",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Quattro fonti e sette categorie di Basilea</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-ff",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 50,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b91c1c",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">#</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fg",
+              "type": "shape",
+              "left": 90,
+              "top": 112,
+              "width": 360,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b91c1c",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Categoría</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fh",
+              "type": "shape",
+              "left": 450,
+              "top": 112,
+              "width": 510,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b91c1c",
+              "text": {
+                "content": "<p style=\"font-size:14px;font-weight:bold\">Esempi</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#ffffff",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fi",
+              "type": "shape",
+              "left": 40,
+              "top": 148,
+              "width": 50,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px;font-weight:bold\">1</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fj",
+              "type": "shape",
+              "left": 90,
+              "top": 148,
+              "width": 360,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Fraude interno</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fk",
+              "type": "shape",
+              "left": 450,
+              "top": 148,
+              "width": 510,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">operazioni non autorizzate, malversazione, furto, sobornos (almeno una parte interna)</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fl",
+              "type": "shape",
+              "left": 40,
+              "top": 184,
+              "width": 50,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px;font-weight:bold\">2</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fm",
+              "type": "shape",
+              "left": 90,
+              "top": 184,
+              "width": 360,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Fraude externo</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fn",
+              "type": "shape",
+              "left": 450,
+              "top": 184,
+              "width": 510,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">furto, falsificazione, ataques informáticos, robo de información</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fo",
+              "type": "shape",
+              "left": 40,
+              "top": 220,
+              "width": 50,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px;font-weight:bold\">3</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fp",
+              "type": "shape",
+              "left": 90,
+              "top": 220,
+              "width": 360,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Relaciones laborales y seguridad</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fq",
+              "type": "shape",
+              "left": 450,
+              "top": 220,
+              "width": 510,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">retribuzioni, licenziamenti, incidenti, discriminazione</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fr",
+              "type": "shape",
+              "left": 40,
+              "top": 256,
+              "width": 50,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px;font-weight:bold\">4</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fs",
+              "type": "shape",
+              "left": 90,
+              "top": 256,
+              "width": 360,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Clientes, productos y prácticas</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-ft",
+              "type": "shape",
+              "left": 450,
+              "top": 256,
+              "width": 510,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">dati confidenziali, manipolazione del mercato, blanqueo, vendita inadeguata</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fu",
+              "type": "shape",
+              "left": 40,
+              "top": 292,
+              "width": 50,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px;font-weight:bold\">5</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fv",
+              "type": "shape",
+              "left": 90,
+              "top": 292,
+              "width": 360,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Daños a activos materiales</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fw",
+              "type": "shape",
+              "left": 450,
+              "top": 292,
+              "width": 510,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">disastri naturali, terrorismo, vandalismo</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fx",
+              "type": "shape",
+              "left": 40,
+              "top": 328,
+              "width": 50,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px;font-weight:bold\">6</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fy",
+              "type": "shape",
+              "left": 90,
+              "top": 328,
+              "width": 360,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Incidencias y fallos en sistemas</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-fz",
+              "type": "shape",
+              "left": 450,
+              "top": 328,
+              "width": 510,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#ffffff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">hardware, software, telecomunicazioni, interruzione forniture</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-g0",
+              "type": "shape",
+              "left": 40,
+              "top": 364,
+              "width": 50,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px;font-weight:bold\">7</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-g1",
+              "type": "shape",
+              "left": 90,
+              "top": 364,
+              "width": 360,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">Ejecución, entrega y gestión de procesos</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-g2",
+              "type": "shape",
+              "left": 450,
+              "top": 364,
+              "width": 510,
+              "height": 36,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#f1f5f9",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#e2e8f0"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12.5px\">errori di inserimento dati, report inesatti, documentazione mancante</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "middle",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-g3",
+              "type": "shape",
+              "left": 40,
+              "top": 414,
+              "width": 920,
+              "height": 98,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#b45309;margin-bottom:6px\">⭐ DA RICORDARE</p><p style=\"font-size:14px\"><b>4 fonti</b>: personas (frode, incompetenza) · procesos (modelli, esecuzione, controlli) · sistemas (guasti IT) · externos. Santander: i <b>processi</b> (cat. 7) sono il 52% degli eventi ma il 17% delle perdite; le <b>prácticas con clientes</b> (cat. 4) l'11% degli eventi ma il <b>59% delle perdite</b>.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-g4",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 5 · Riesgo operacional</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-g6",
+          "type": "spotlight",
+          "elementId": "s-g2",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-g7",
+          "type": "speech",
+          "text": "Le sette categorie di Basilea si chiedono quasi sempre. Impara a riconoscerle da un esempio."
+        },
+        {
+          "id": "a-g8",
+          "type": "spotlight",
+          "elementId": "s-g3",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-g9",
+          "type": "speech",
+          "text": "E ricorda i dati del Santander: gli errori di processo sono frequentissimi ma costano poco; le pratiche scorrette con i clienti sono rare ma causano la maggior parte delle perdite. È la differenza tra frequenza e severità."
+        }
+      ]
+    },
+    {
+      "type": "interactive",
+      "title": "Gioco: le 7 categorie di Basilea",
+      "order": 4,
+      "content": {
+        "type": "interactive",
+        "html": "<!doctype html>\n<html lang=\"it\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Gioco: le 7 categorie di Basilea</title>\n<style>\n:root{--a:#b91c1c;--ink:#1f2937;--mut:#64748b;--line:#e2e8f0}\n*{box-sizing:border-box}\nbody{margin:0;font-family:Inter,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#f1f5f9;padding:18px;line-height:1.45}\nh1{font-size:22px;margin:0 0 6px;color:#0f2a4a;border-left:6px solid var(--a);padding-left:10px}\nh2{font-size:17px;margin:4px 0 10px;color:#0f2a4a}\n.lead{color:#334155;margin:4px 0 14px}\n.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}\n.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}\n.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}\n.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}\nlabel{display:block;font-size:13px;color:#334155;margin:6px 0}\ninput,select,textarea{display:block;width:100%;margin-top:3px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;font-size:14px;background:#fff}\ntextarea{font-family:Menlo,Consolas,monospace;font-size:13px}\n.inline input,.inline select{display:inline-block;width:auto}\n.btn{background:var(--a);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer;font-size:14px;margin-top:8px}\n.btn.ghost{background:#fff;color:var(--a);border:1.5px solid var(--a)}\n.opt{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:8px;padding:9px;cursor:pointer;font:inherit;font-size:14px;text-align:center}\n.opt:hover{border-color:var(--a)}\n.opt.right{background:#dcfce7;border-color:#16a34a}.opt.wrong{background:#fee2e2;border-color:#dc2626}\n.pill{background:#e2e8f0;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}.pill.ok{background:#dcfce7;color:#166534}\n.res{padding:7px 10px;border-radius:8px;background:#f8fafc;margin:5px 0;font-size:14px;border:1px solid var(--line)}\n.good{background:#f0fdf4;border-color:#86efac;color:#14532d}.bad{background:#fef2f2;border-color:#fca5a5;color:#7f1d1d}\n.fb .good,.fb .bad{padding:10px;border-radius:8px;border:1px solid;margin-top:10px}\n.tip{background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:9px 11px;margin-top:10px;font-size:13.5px}\n.big{font-size:26px;font-weight:800}\ntable{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:5px 7px;text-align:right}th{background:#f1f5f9}\ntd.l,th.l{text-align:left}\n.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tab{border:1.5px solid var(--a);background:#fff;color:var(--a);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}.tab.on{background:var(--a);color:#fff}\n.hide{display:none}\nsvg text{font-family:inherit}\n</style></head><body>\n<h1>Gioco: le 7 categorie di Basilea</h1>\n\n<p class=\"lead\">Classifica ogni evento nella <b>categoría de Basilea</b> giusta. Il feedback ti dice anche l'origine e una misura di mitigazione.</p>\n<div class=\"card\" id=\"g\"><div class=\"row between\"><span class=\"pill\" id=\"pr\"></span><span class=\"pill ok\" id=\"sc\"></span></div><h2 id=\"q\"></h2><div class=\"grid3\" id=\"o\"></div><div class=\"fb\" id=\"fb\"></div><button class=\"btn\" id=\"nx\" style=\"display:none\">Prossima ➜</button></div>\n<script>\nconst C=['1 Fraude interno','2 Fraude externo','3 Relaciones laborales y seguridad','4 Clientes, productos y prácticas','5 Daños a activos materiales','6 Incidencias y fallos en sistemas','7 Ejecución, entrega y gestión de procesos'];\nconst Q=[\n['Un dipendente nasconde per mesi le perdite delle sue operazioni di trading.',0,'Interno · segregazione delle funzioni, controlli.'],\n['Campagna di phishing: truffatori chiamano i clienti fingendosi la banca.',1,'Esterno · ciberseguridad, formazione clienti.'],\n['Il fornitore cloud ha un blackout globale e l\\'app della banca resta ferma per ore.',5,'Esterno (terceros) · piano di continuità, fornitori alternativi.'],\n['Un\\'alluvione distrugge la sede di una filiale.',4,'Esterno · assicurazione, piano di contingenza.'],\n['Un errore di caricamento massivo di dati duplica migliaia di bonifici.',6,'Interno · doppio controllo, test.'],\n['Si vendono prodotti complessi a clienti non idonei: multe e risarcimenti.',3,'Interno · test di idoneità (MiFID), compliance. Pochi eventi ma la maggior parte delle perdite!'],\n['Causa per discriminazione e licenziamento ingiusto.',2,'Interno · politiche HR, formazione.'],\n['Attacco hacker che ruba dati di mezzo milione di carte (caso Redsys).',1,'Esterno · fraude externo / robo de información; poi legale e reputazionale.'],\n['Blanqueo de capitales attraverso conti della banca.',3,'Clientes, productos y prácticas empresariales.'],\n['Documentazione di un prestito mancante: la garanzia non è escutibile.',6,'Ejecución, entrega y gestión de procesos.'],\n];\nlet i=0,ok=0,d=false;const $=x=>document.getElementById(x);\nfunction r(){d=false;$('pr').textContent=(i+1)+' / '+Q.length;$('sc').textContent='Punti: '+ok;$('q').textContent=Q[i][0];$('fb').innerHTML='';$('nx').style.display='none';$('o').innerHTML='';C.forEach((c,j)=>{const b=document.createElement('button');b.className='opt';b.textContent=c;b.onclick=()=>{if(d)return;d=true;$('o').children[Q[i][1]].classList.add('right');if(j===Q[i][1]){ok++;$('fb').innerHTML='<div class=\"good\">✅ '+Q[i][2]+'</div>'}else{b.classList.add('wrong');$('fb').innerHTML='<div class=\"bad\">❌ Era <b>'+C[Q[i][1]]+'</b>. '+Q[i][2]+'</div>'}$('sc').textContent='Punti: '+ok;$('nx').style.display='inline-block'};$('o').appendChild(b)})}\n$('nx').onclick=()=>{i++;if(i<Q.length)r();else $('g').innerHTML='<h2>Risultato: '+ok+' / '+Q.length+'</h2><button class=\"btn\" onclick=\"location.reload()\">Ricomincia</button>'};r();\n</script>\n</body></html>",
+        "widgetType": "simulation"
+      },
+      "actions": [
+        {
+          "id": "a-ga",
+          "type": "speech",
+          "text": "Classifica dieci eventi reali nelle categorie di Basilea."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Perdite attese, inattese e di stress",
+      "order": 5,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-gj",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-gb",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b91c1c"
+            },
+            {
+              "id": "t-gc",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#b91c1c;font-weight:bold\">TEMA 5 · RIESGO OPERACIONAL</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-gd",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Perdite attese, inattese e di stress</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-ge",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdf4",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#86efac"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#15803d;margin-bottom:6px\">Pérdida esperada</p><p style=\"font-size:15px\"><b>Alta frecuencia, baja severidad</b>.</p><p style=\"font-size:15px\">Si copre come costo corrente, con <b>controles internos</b>.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-gf",
+              "type": "shape",
+              "left": 351.3333333333333,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b45309;margin-bottom:6px\">Pérdida inesperada</p><p style=\"font-size:15px\"><b>Baja frecuencia, alta severidad</b> (scarto tra attesa e quantile).</p><p style=\"font-size:15px\">Si copre con <b>reservas de capital</b> o <b>seguros</b>.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-gg",
+              "type": "shape",
+              "left": 662.6666666666666,
+              "top": 112,
+              "width": 297.3333333333333,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fef2f2",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fca5a5"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b91c1c;margin-bottom:6px\">Stress loss</p><p style=\"font-size:15px\">Rarissime, estremamente dannose (oltre l'inattesa).</p><p style=\"font-size:15px\"><b>Planes de contingencia</b>; non si coprono del tutto.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-gh",
+              "type": "shape",
+              "left": 40,
+              "top": 406,
+              "width": 920,
+              "height": 106,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#b45309;margin-bottom:6px\">⭐ DA RICORDARE</p><p style=\"font-size:15px\">Matrice probabilità × impatto (Tema 1): alta frequenza e bassa severità → ridurre con controlli; bassa frequenza e alta severità → trasferire (assicurazione) + capitale; alta e alta → evitare l'attività.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-gi",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 5 · Riesgo operacional</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-gk",
+          "type": "speech",
+          "text": "Come per il credito, distinguiamo perdite attese, coperte con i controlli; inattese, coperte con capitale o assicurazione; e di stress, per cui servono piani di contingenza. Collega questa tabella con la matrice probabilità per impatto del Tema 1."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Tre metodi di Basilea II per il capitale",
+      "order": 6,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-gr",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-gl",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b91c1c"
+            },
+            {
+              "id": "t-gm",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#b91c1c;font-weight:bold\">TEMA 5 · RIESGO OPERACIONAL</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-gn",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Tre metodi di Basilea II per il capitale</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-go",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 430,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#0f172a",
+              "text": {
+                "content": "<p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">1 · INDICADOR BÁSICO (BIA)</p><p style=\"font-size:17px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">RC = Σ(IB⁺ × 15%) / n</p><p style=\"font-size:14px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">n = anni con IB positivo</p><p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">2 · ESTÁNDAR (SA)</p><p style=\"font-size:15px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">RC = Σ_3años max[Σ IB_i·β_i, 0] / 3</p><p style=\"font-size:14px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">β = 18% / 15% / 12% (8 líneas)</p><p style=\"font-size:12px;letter-spacing:1px;color:#93c5fd;font-weight:bold;margin-bottom:2px\">3 · AVANZADOS (AMA)</p><p style=\"font-size:15px;font-family:Menlo,Consolas,monospace;color:#fde68a;margin-bottom:12px\">modello interno approvato</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#e2e8f0",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-gp",
+              "type": "shape",
+              "left": 490,
+              "top": 112,
+              "width": 470,
+              "height": 400,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#1d4ed8;margin-bottom:6px\">🧮 CASO SVOLTO</p><p style=\"font-size:13.5px\"><b>BIA</b>: IB = 120, 150, −20 M€ → escludo l'anno negativo, n = 2 → RC = (120 + 150) × 0,15 / 2 = <b>20,25 M€</b>. ⚠️ Non dividere per 3!</p><p style=\"font-size:13.5px\"><b>SA</b> (un anno): minorista 200 × 12% = 24; comercial 100 × 15% = 15; negociación 50 × 18% = 9 → 48 M€. Si divide <b>sempre per 3</b>.</p><p style=\"font-size:13.5px\"><b>AMA</b>: 4 elementi obbligatori: <b>datos internos</b> (pietra angolare), <b>datos externos</b>, <b>análisis de escenarios</b>, <b>factores de entorno y control interno</b>.</p><p style=\"font-size:13.5px\">Più sofisticato il metodo → in genere meno capitale richiesto.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-gq",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 5 · Riesgo operacional</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-gs",
+          "type": "spotlight",
+          "elementId": "s-go",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-gt",
+          "type": "speech",
+          "text": "Tre metodi per calcolare il capitale. Il metodo dell'indicatore base applica il quindici per cento alla media dei ricavi lordi positivi."
+        },
+        {
+          "id": "a-gu",
+          "type": "spotlight",
+          "elementId": "s-gp",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-gv",
+          "type": "speech",
+          "text": "La trappola: con un anno negativo, lo escludi e dividi per due, non per tre. Nel metodo standard invece un anno negativo vale zero ma dividi sempre per tre. E per gli AMA ricorda i quattro elementi: dati interni, dati esterni, scenari e fattori di contesto e controllo interno."
+        }
+      ]
+    },
+    {
+      "type": "interactive",
+      "title": "Calcolatore: capitale per rischio operativo",
+      "order": 7,
+      "content": {
+        "type": "interactive",
+        "html": "<!doctype html>\n<html lang=\"it\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Calcolatore: capitale per rischio operativo</title>\n<style>\n:root{--a:#b91c1c;--ink:#1f2937;--mut:#64748b;--line:#e2e8f0}\n*{box-sizing:border-box}\nbody{margin:0;font-family:Inter,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#f1f5f9;padding:18px;line-height:1.45}\nh1{font-size:22px;margin:0 0 6px;color:#0f2a4a;border-left:6px solid var(--a);padding-left:10px}\nh2{font-size:17px;margin:4px 0 10px;color:#0f2a4a}\n.lead{color:#334155;margin:4px 0 14px}\n.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}\n.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}\n.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}\n.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}\nlabel{display:block;font-size:13px;color:#334155;margin:6px 0}\ninput,select,textarea{display:block;width:100%;margin-top:3px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;font-size:14px;background:#fff}\ntextarea{font-family:Menlo,Consolas,monospace;font-size:13px}\n.inline input,.inline select{display:inline-block;width:auto}\n.btn{background:var(--a);color:#fff;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer;font-size:14px;margin-top:8px}\n.btn.ghost{background:#fff;color:var(--a);border:1.5px solid var(--a)}\n.opt{background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:8px;padding:9px;cursor:pointer;font:inherit;font-size:14px;text-align:center}\n.opt:hover{border-color:var(--a)}\n.opt.right{background:#dcfce7;border-color:#16a34a}.opt.wrong{background:#fee2e2;border-color:#dc2626}\n.pill{background:#e2e8f0;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}.pill.ok{background:#dcfce7;color:#166534}\n.res{padding:7px 10px;border-radius:8px;background:#f8fafc;margin:5px 0;font-size:14px;border:1px solid var(--line)}\n.good{background:#f0fdf4;border-color:#86efac;color:#14532d}.bad{background:#fef2f2;border-color:#fca5a5;color:#7f1d1d}\n.fb .good,.fb .bad{padding:10px;border-radius:8px;border:1px solid;margin-top:10px}\n.tip{background:#fffbeb;border:1px solid #fcd34d;border-radius:8px;padding:9px 11px;margin-top:10px;font-size:13.5px}\n.big{font-size:26px;font-weight:800}\ntable{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid var(--line);padding:5px 7px;text-align:right}th{background:#f1f5f9}\ntd.l,th.l{text-align:left}\n.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.tab{border:1.5px solid var(--a);background:#fff;color:var(--a);border-radius:999px;padding:6px 14px;cursor:pointer;font-weight:600;font-size:13px}.tab.on{background:var(--a);color:#fff}\n.hide{display:none}\nsvg text{font-family:inherit}\n</style></head><body>\n<h1>Calcolatore: capitale per rischio operativo</h1>\n\n<div class=\"grid2\">\n<div class=\"card\"><h2>Método del indicador básico (BIA)</h2>\n <p>Ingresos brutos (IB) degli ultimi 3 anni (M€). Esempio: 120, 150, −20.</p>\n <div class=\"row\"><label style=\"flex:1\">Anno 1 <input id=\"b1\" type=\"number\" value=\"120\"></label><label style=\"flex:1\">Anno 2 <input id=\"b2\" type=\"number\" value=\"150\"></label><label style=\"flex:1\">Anno 3 <input id=\"b3\" type=\"number\" value=\"-20\"></label></div>\n <div id=\"o1\"></div></div>\n<div class=\"card\"><h2>Método estándar (SA)</h2>\n <p>IB per linea di business (M€) per ognuno dei 3 anni.</p>\n <table id=\"t\"><tr><th class=\"l\">Línea</th><th>β</th><th>Anno 1</th><th>Anno 2</th><th>Anno 3</th></tr></table>\n <div id=\"o2\"></div></div>\n</div>\n<script>\nconst $=id=>document.getElementById(id),v=id=>parseFloat($(id).value)||0;\nconst f=(x,d=2)=>Number(x).toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d});\nconst L=[['Finanzas corporativas',18],['Negociación y ventas',18,[50,40,-80]],['Liquidación y pagos',18],['Banca comercial',15,[100,90,60]],['Servicios de agencia',15],['Banca minorista',12,[200,210,10]],['Administración de activos',12],['Intermediación minorista',12]];\nL.forEach((l,i)=>{const d=l[2]||[0,0,0];$('t').insertAdjacentHTML('beforeend','<tr><td class=\"l\">'+l[0]+'</td><td>'+l[1]+'%</td>'+[0,1,2].map(y=>'<td><input id=\"s'+i+'_'+y+'\" type=\"number\" value=\"'+d[y]+'\" style=\"width:70px;display:inline\"></td>').join('')+'</tr>');});\nfunction go(){\n const ib=[v('b1'),v('b2'),v('b3')],pos=ib.filter(x=>x>0),n=pos.length,rc=n?pos.reduce((a,b)=>a+b,0)*0.15/n:0;\n $('o1').innerHTML='<div class=\"res\">Anni con IB positivo: n = <b>'+n+'</b> ('+pos.join(' + ')+')</div><div class=\"res good\">RC = Σ(IB⁺ × 15%) / n = <span class=\"big\">'+f(rc)+' M€</span></div><div class=\"tip\">⚠️ Si escludono gli anni negativi e si divide per <b>n anni positivi</b>, non per 3.</div>';\n let tot=0,rows='';\n for(let y=0;y<3;y++){let s=0;L.forEach((l,i)=>s+=v('s'+i+'_'+y)*l[1]/100);const used=Math.max(s,0);tot+=used;rows+='<div class=\"res\">Anno '+(y+1)+': Σ IB×β = '+f(s)+(s<0?' → vale 0':'')+'</div>';}\n $('o2').innerHTML=rows+'<div class=\"res good\">RC = Σ max(…, 0) / 3 = <span class=\"big\">'+f(tot/3)+' M€</span></div><div class=\"tip\">Nello SA un anno con somma negativa vale 0 ma si divide <b>sempre per 3</b> (differenza chiave con il BIA).</div>';\n}\ndocument.querySelectorAll('input').forEach(x=>x.oninput=go);go();\n</script>\n</body></html>",
+        "widgetType": "simulation"
+      },
+      "actions": [
+        {
+          "id": "a-gw",
+          "type": "speech",
+          "text": "Prova a rendere negativo un anno e confronta come reagiscono i due metodi."
+        }
+      ]
+    },
+    {
+      "type": "slide",
+      "title": "Caso integrato: cyberattacco a Redsys (Black Friday)",
+      "order": 8,
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "slide-h6",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#0f2a4a",
+              "#1d4ed8"
+            ],
+            "fontColor": "#1f2937",
+            "fontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif"
+          },
+          "elements": [
+            {
+              "id": "s-gx",
+              "type": "shape",
+              "left": 0,
+              "top": 0,
+              "width": 1000,
+              "height": 6,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 0 0 L 200 0 L 200 200 L 0 200 Z",
+              "fixedRatio": false,
+              "fill": "#b91c1c"
+            },
+            {
+              "id": "t-gy",
+              "type": "text",
+              "left": 40,
+              "top": 22,
+              "width": 920,
+              "height": 30,
+              "rotate": 0,
+              "content": "<p style=\"font-size:13px;letter-spacing:2px;color:#b91c1c;font-weight:bold\">TEMA 5 · RIESGO OPERACIONAL</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            },
+            {
+              "id": "t-gz",
+              "type": "text",
+              "left": 40,
+              "top": 46,
+              "width": 920,
+              "height": 56,
+              "rotate": 0,
+              "content": "<p style=\"font-size:30px;font-weight:bold;color:#0f2a4a\">Caso integrato: cyberattacco a Redsys (Black Friday)</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6,
+              "name": "title"
+            },
+            {
+              "id": "s-h0",
+              "type": "shape",
+              "left": 40,
+              "top": 112,
+              "width": 219.5,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fef2f2",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fca5a5"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b91c1c;margin-bottom:6px\">1 · Operativo</p><p style=\"font-size:14px\">Origine: attacco hacker esterno / fallo de sistemas; ~mezzo milione di carte compromesse.</p><p style=\"font-size:14px\"><i>Fraude externo (cat. 2).</i></p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-h1",
+              "type": "shape",
+              "left": 273.5,
+              "top": 112,
+              "width": 219.5,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f5f3ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#c4b5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#6d28d9;margin-bottom:6px\">2 · Legal / compliance</p><p style=\"font-size:14px\">Notifica della violazione entro <b>48 ore</b>; comunicata dopo <b>14 giorni</b> → sanzioni e responsabilità.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-h2",
+              "type": "shape",
+              "left": 507,
+              "top": 112,
+              "width": 219.5,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#fffbeb",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#fcd34d"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#b45309;margin-bottom:6px\">3 · Reputacional</p><p style=\"font-size:14px\">Redsys è partecipata dalle grandi banche: la notizia danneggia la fiducia nell'intero sistema bancario.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-h3",
+              "type": "shape",
+              "left": 740.5,
+              "top": 112,
+              "width": 219.5,
+              "height": 280,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#eff6ff",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#93c5fd"
+              },
+              "text": {
+                "content": "<p style=\"font-size:17px;font-weight:bold;color:#1d4ed8;margin-bottom:6px\">4 · Effetti a catena</p><p style=\"font-size:14px\">Comunicazione scomposta → panico e <b>phishing</b> (falsi operatori della banca) → nuovo rischio operativo e reputazionale.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "s-h4",
+              "type": "shape",
+              "left": 40,
+              "top": 406,
+              "width": 920,
+              "height": 106,
+              "rotate": 0,
+              "viewBox": [
+                200,
+                200
+              ],
+              "path": "M 12 0 L 188 0 Q 200 0 200 12 L 200 188 Q 200 200 188 200 L 12 200 Q 0 200 0 188 L 0 12 Q 0 0 12 0 Z",
+              "fixedRatio": false,
+              "fill": "#f0fdf4",
+              "outline": {
+                "style": "solid",
+                "width": 1.5,
+                "color": "#86efac"
+              },
+              "text": {
+                "content": "<p style=\"font-size:12px;font-weight:bold;letter-spacing:1px;color:#15803d;margin-bottom:6px\">✍️ COME RISPONDERE</p><p style=\"font-size:15px\">Schema per il caso pratico: identifica il rischio d'<b>origine</b> (termine spagnolo esatto) → <b>conseguenze</b> e rischi di secondo livello → <b>misure</b>: ciberseguridad, plan de continuidad, comunicación rápida y ordenada, seguro, controles.</p>",
+                "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+                "defaultColor": "#1f2937",
+                "align": "top",
+                "lineHeight": 1.4,
+                "paragraphSpace": 5
+              }
+            },
+            {
+              "id": "t-h5",
+              "type": "text",
+              "left": 40,
+              "top": 528,
+              "width": 920,
+              "height": 28,
+              "rotate": 0,
+              "content": "<p style=\"font-size:11px;color:#94a3b8\">Gestión de Riesgos Financieros · Tema 5 · Riesgo operacional</p>",
+              "defaultFontName": "Inter, \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+              "defaultColor": "#1f2937",
+              "lineHeight": 1.4,
+              "paragraphSpace": 6
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "actions": [
+        {
+          "id": "a-h7",
+          "type": "spotlight",
+          "elementId": "s-h0",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-h8",
+          "type": "speech",
+          "text": "Il professore ha portato il caso Redsys come esempio ideale di caso pratico. L'origine è un rischio operativo: un attacco informatico."
+        },
+        {
+          "id": "a-h9",
+          "type": "spotlight",
+          "elementId": "s-h1",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-ha",
+          "type": "speech",
+          "text": "Da lì nasce un rischio legale, perché la violazione andava notificata entro quarantotto ore e invece sono passati quattordici giorni."
+        },
+        {
+          "id": "a-hb",
+          "type": "spotlight",
+          "elementId": "s-h2",
+          "dimOpacity": 0.4
+        },
+        {
+          "id": "a-hc",
+          "type": "speech",
+          "text": "Poi il rischio reputazionale per tutto il sistema bancario, e gli effetti a catena: phishing e panico. Saper collegare così i rischi è quello che il professore valuta di più."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "title": "Verifica Tema 5 · stile esame",
+      "order": 9,
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "q1",
+            "type": "single",
+            "question": "Verdadero o falso? «El riesgo operacional incluye el riesgo reputacional.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "FALSO. Basilea include il legale ma esclude strategico e reputazionale, per la difficoltà di misurarli.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q2",
+            "type": "single",
+            "question": "Verdadero o falso? «El riesgo operacional se asume a cambio de una rentabilidad esperada.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "FALSO. È inerente all'attività, non genera aspettativa di guadagno e le assicurazioni lo coprono appena.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q3",
+            "type": "single",
+            "question": "Verdadero o falso? «En el método del indicador básico se excluyen los años con ingresos brutos negativos.»",
+            "options": [
+              {
+                "label": "Verdadero",
+                "value": "A"
+              },
+              {
+                "label": "Falso",
+                "value": "B"
+              }
+            ],
+            "answer": [
+              "A"
+            ],
+            "analysis": "VERDADERO. Si media solo sugli anni positivi (n = anni positivi), con α = 15%.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q4",
+            "type": "single",
+            "question": "Un empleado que oculta pérdidas de trading es:",
+            "options": [
+              {
+                "label": "Fraude externo",
+                "value": "A"
+              },
+              {
+                "label": "Fraude interno",
+                "value": "B"
+              },
+              {
+                "label": "Ejecución de procesos",
+                "value": "C"
+              },
+              {
+                "label": "Prácticas con clientes",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "Almeno una parte interna: fraude interno (cat. 1).",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q5",
+            "type": "single",
+            "question": "En el método del indicador básico α vale:",
+            "options": [
+              {
+                "label": "12%",
+                "value": "A"
+              },
+              {
+                "label": "15%",
+                "value": "B"
+              },
+              {
+                "label": "18%",
+                "value": "C"
+              },
+              {
+                "label": "8%",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "α = 15%. Nel metodo standard β = 12/15/18% per linea.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q6",
+            "type": "single",
+            "question": "Los eventos de alta frecuencia y baja severidad se cubren con:",
+            "options": [
+              {
+                "label": "Capital",
+                "value": "A"
+              },
+              {
+                "label": "Seguros",
+                "value": "B"
+              },
+              {
+                "label": "Controles internos (pérdida esperada)",
+                "value": "C"
+              },
+              {
+                "label": "No se cubren",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "analysis": "Perdita attesa → costo corrente e controlli.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q7",
+            "type": "single",
+            "question": "Los métodos AMA exigen cuatro elementos:",
+            "options": [
+              {
+                "label": "PD, EAD, LGD, M",
+                "value": "A"
+              },
+              {
+                "label": "Datos internos, datos externos, análisis de escenarios y factores de entorno y control interno",
+                "value": "B"
+              },
+              {
+                "label": "VaR, CeR, RORAC, backtest",
+                "value": "C"
+              },
+              {
+                "label": "Los tres pilares de Basilea",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "I dati interni sono la pietra angolare.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q8",
+            "type": "single",
+            "question": "Ingresos brutos de 3 años: 120, 150 y −20 M€. Capital por BIA:",
+            "options": [
+              {
+                "label": "12,5 M€",
+                "value": "A"
+              },
+              {
+                "label": "20,25 M€",
+                "value": "B"
+              },
+              {
+                "label": "13,5 M€",
+                "value": "C"
+              },
+              {
+                "label": "40,5 M€",
+                "value": "D"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "(120 + 150) × 0,15 / 2 = 20,25 M€.",
+            "hasAnswer": true,
+            "points": 1
+          },
+          {
+            "id": "q9",
+            "type": "short_answer",
+            "question": "¿En qué se diferencia el riesgo operacional del resto de riesgos?",
+            "analysis": "Los riesgos de crédito y de mercado se asumen voluntariamente a cambio de una rentabilidad esperada. El operacional se asume por el simple hecho de operar (inherente a procesos, personas, sistemas y eventos externos): no genera expectativa de beneficio, solo pérdidas potenciales, y las aseguradoras apenas lo cubren (en 2015 solo ~1% de las pérdidas estaba asegurado; asegurarlo desincentivaría los controles internos). Además es difícil de medir.",
+            "commentPrompt": "Los riesgos de crédito y de mercado se asumen voluntariamente a cambio de una rentabilidad esperada. El operacional se asume por el simple hecho de operar (inherente a procesos, personas, sistemas y eventos externos): no genera expectativa de beneficio, solo pérdidas potenciales, y las aseguradoras apenas lo cubren (en 2015 solo ~1% de las pérdidas estaba asegurado; asegurarlo desincentivaría los controles internos). Además es difícil de medir.",
+            "hasAnswer": false,
+            "points": 2
+          },
+          {
+            "id": "q10",
+            "type": "short_answer",
+            "question": "Define el riesgo operacional y clasifica sus orígenes.",
+            "analysis": "Según Basilea II: riesgo de pérdida debido a la inadecuación o a fallos de los procesos, el personal y los sistemas internos o bien a causa de acontecimientos externos. Incluye el legal y excluye el estratégico y el reputacional. Orígenes: personas (fraude, incompetencia), procesos (errores en modelos, ejecución, controles), sistemas (fallos de hardware/software) y eventos externos.",
+            "commentPrompt": "Según Basilea II: riesgo de pérdida debido a la inadecuación o a fallos de los procesos, el personal y los sistemas internos o bien a causa de acontecimientos externos. Incluye el legal y excluye el estratégico y el reputacional. Orígenes: personas (fraude, incompetencia), procesos (errores en modelos, ejecución, controles), sistemas (fallos de hardware/software) y eventos externos.",
+            "hasAnswer": false,
+            "points": 2
+          },
+          {
+            "id": "q11",
+            "type": "short_answer",
+            "question": "Caso Redsys: ¿qué riesgos identificas y cómo se relacionan?",
+            "analysis": "Origen operacional (ciberataque externo, fallo de sistemas, fraude externo con robo de datos de ~500.000 tarjetas). Legal/cumplimiento normativo: obligación de notificar en 48 horas y retraso de 14 días → sanciones. Reputacional: daño a la confianza en Redsys y en los bancos accionistas. Efectos de segundo nivel: una comunicación desordenada en Black Friday genera pánico y phishing, que amplifica el riesgo operacional y reputacional. Medidas: ciberseguridad, plan de continuidad, comunicación rápida y ordenada, controles.",
+            "commentPrompt": "Origen operacional (ciberataque externo, fallo de sistemas, fraude externo con robo de datos de ~500.000 tarjetas). Legal/cumplimiento normativo: obligación de notificar en 48 horas y retraso de 14 días → sanciones. Reputacional: daño a la confianza en Redsys y en los bancos accionistas. Efectos de segundo nivel: una comunicación desordenada en Black Friday genera pánico y phishing, que amplifica el riesgo operacional y reputacional. Medidas: ciberseguridad, plan de continuidad, comunicación rápida y ordenada, controles.",
+            "hasAnswer": false,
+            "points": 2
+          }
+        ]
+      },
+      "actions": [
+        {
+          "id": "a-hd",
+          "type": "speech",
+          "text": "Verifica finale sul rischio operativo."
+        }
+      ]
+    }
+  ],
+  "mediaIndex": {}
+}

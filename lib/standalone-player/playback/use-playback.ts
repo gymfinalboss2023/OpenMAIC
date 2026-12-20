@@ -3,6 +3,8 @@ import type { ManifestScene } from '@/lib/export/classroom-zip-types';
 import { PlaybackController, type PlaybackState } from './controller';
 import { createMediaLibrary, firstLinkedImage, type MediaLibrary } from './media-library';
 import { NarrationPlayer, VideoRegistry, WidgetChannel } from './media-ports';
+import { BrowserSpeech } from './browser-speech';
+import type { StepControl } from './pause-gate';
 
 export interface Playback {
   state: PlaybackState;
@@ -26,15 +28,18 @@ export function usePlayback(
   scenes: readonly ManifestScene[],
   index: number,
   navigate: (index: number) => void,
+  /** Language for reading lines without narration audio aloud; absent = captions only. */
+  browserSpeechLang?: string,
 ): Playback {
   const navigateRef = useRef(navigate);
   useEffect(() => {
     navigateRef.current = navigate;
   }, [navigate]);
 
-  const { controller, media, narration, videos, widgets } = useMemo(() => {
+  const { controller, media, narration, voice, videos, widgets } = useMemo(() => {
     const media = createMediaLibrary(document, { linkedImage: firstLinkedImage(scenes) });
     const narration = new NarrationPlayer(media);
+    const voice = browserSpeechLang ? new BrowserSpeech(browserSpeechLang) : null;
     const videos = new VideoRegistry();
     const widgets = new WidgetChannel();
     const controller = new PlaybackController({
@@ -45,6 +50,14 @@ export function usePlayback(
           widgets.pauseMedia();
           return narration.play(ref, control);
         },
+        ...(voice
+          ? {
+              speak: (text: string, control: StepControl) => {
+                widgets.pauseMedia();
+                return voice.speak(text, control);
+              },
+            }
+          : {}),
         playVideo: (elementId, control) => videos.play(elementId, control),
         sendWidgetMessage: (type, payload) => widgets.send(type, payload),
       },
@@ -54,17 +67,18 @@ export function usePlayback(
       onUserPause: () => controller.pause(),
       onUserPlay: () => controller.play(),
     });
-    return { controller, media, narration, videos, widgets };
-  }, [scenes]);
+    return { controller, media, narration, voice, videos, widgets };
+  }, [scenes, browserSpeechLang]);
 
   useEffect(
     () => () => {
       widgets.attach(null);
       controller.dispose();
       narration.stop();
+      voice?.stop();
       media.dispose();
     },
-    [controller, media, narration, widgets],
+    [controller, media, narration, voice, widgets],
   );
 
   // Effects run after the commit, so the new scene's video elements and
@@ -79,16 +93,18 @@ export function usePlayback(
 
   const play = useCallback(() => {
     narration.prime();
+    voice?.prime();
     videos.pauseManual();
     widgets.pauseMedia();
     controller.play();
-  }, [controller, narration, videos, widgets]);
+  }, [controller, narration, voice, videos, widgets]);
   const toggle = useCallback(() => {
     narration.prime();
+    voice?.prime();
     videos.pauseManual();
     widgets.pauseMedia();
     controller.toggle();
-  }, [controller, narration, videos, widgets]);
+  }, [controller, narration, voice, videos, widgets]);
   const pause = useCallback(() => {
     videos.pauseManual();
     widgets.pauseMedia();

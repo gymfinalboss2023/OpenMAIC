@@ -19,7 +19,6 @@ import {
   type StandalonePlayerStrings,
 } from '@/lib/export/standalone-html/contract';
 import type { ClassroomManifest } from '@/lib/export/classroom-zip-types';
-// @ts-expect-error plain JS authoring kit
 import { buildManifest } from './kit.mjs';
 
 const here = __dirname;
@@ -97,7 +96,7 @@ async function main() {
     if (prepared.unresolved.length) console.warn(slug, 'unresolved media', prepared.unresolved);
     const html = assembleStandaloneHtml({
       manifest: prepared.manifest,
-      config: { strings: STRINGS },
+      config: { strings: STRINGS, browserSpeechLang: 'it-IT' },
       playerScript,
       playerStyle,
       lang: 'it',

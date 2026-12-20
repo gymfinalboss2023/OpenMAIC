@@ -58,6 +58,13 @@ export interface SequencerPorts {
    * which case the reading timer paces the speech instead.
    */
   playAudio(ref: string, control: StepControl): Promise<boolean>;
+  /**
+   * Read a line aloud without a narration file (the browser's speech
+   * synthesis, when the export enables it). Resolves `true` once it was
+   * spoken to its end (or the step was cancelled), `false` when no voice
+   * could speak it, in which case the reading timer paces the speech.
+   */
+  speak?(text: string, control: StepControl): Promise<boolean>;
   /** Play a slide video in place; resolves when it ends, fails, or hits its cap. */
   playVideo(elementId: string, control: StepControl): Promise<void>;
   /** Post a widget message to the interactive scene's iframe. */
@@ -142,9 +149,12 @@ export class SceneSequencer {
       case 'speech': {
         const text = typeof action.text === 'string' ? action.text : '';
         this.setView({ ...this.view, caption: text.trim() ? text : null });
-        const played = action.audioRef
+        let played = action.audioRef
           ? await this.ports.playAudio(action.audioRef, control).catch(() => false)
           : false;
+        if (!played && text.trim() && this.ports.speak && !control.signal.aborted) {
+          played = await this.ports.speak(text, control).catch(() => false);
+        }
         if (!played && !control.signal.aborted) {
           await pausableDelay(estimateSpeechDurationMs(text), control);
         }
